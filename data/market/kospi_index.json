@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29T06:59:19.983927Z",
+  "updated_at": "2026-11-30T07:46:31.793487Z",
   "provider": "Yahoo",
   "dataset": "kospi_index",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-11-27",
+        "trade_date": "2026-11-30",
         "metadata": {
           "symbol": "^KS11",
           "security_name": "KOSPI Composite Index",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/%5EKS11/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EKS11"
         },
-        "open": 4728.7998,
-        "high": 4922.9399,
-        "low": 4682.4302,
-        "close": 4915.6802,
-        "previous_close": 4711.21,
-        "change": 204.4702,
-        "change_percent": 4.3401,
-        "volume": 187600
+        "open": 5012.8701,
+        "high": 5221.1699,
+        "low": 5012.8701,
+        "close": 5221.1699,
+        "previous_close": 4915.6802,
+        "change": 305.4897,
+        "change_percent": 6.2146,
+        "volume": 232091
       }
     ]
   }
