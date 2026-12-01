@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T07:46:31.793487Z",
+  "updated_at": "2026-12-01T15:39:55.778662Z",
   "provider": "Yahoo",
   "dataset": "kospi_index",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 4915.6802,
         "change": 305.4897,
         "change_percent": 6.2146,
-        "volume": 232091
+        "volume": 255500
       }
     ]
   }
