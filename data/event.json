@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-01 15:37:54 UTC",
-  "updated_at_taipei": "2026-12-01 23:37:54 UTC+8",
+  "updated_at_utc": "2026-12-02 21:12:28 UTC",
+  "updated_at_taipei": "2026-12-03 05:12:28 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -111960,81 +111960,6 @@
       "cash_dividend": "0.09"
     },
     {
-      "stock_id": "3287",
-      "stock_name": "廣寰科",
-      "type": "disposition",
-      "title": "3287 廣寰科（處置中，預計出關 2026-12-01）",
-      "date": "2026-11-25",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-25",
-      "disposition_end_date": "2026-12-01"
-    },
-    {
-      "stock_id": "3443",
-      "stock_name": "創意",
-      "type": "disposition",
-      "title": "3443 創意（處置中，預計出關 2026-12-01）",
-      "date": "2026-11-25",
-      "source": "TWSE",
-      "url": "https://www.twse.com.tw/announcement/punish?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-25",
-      "disposition_end_date": "2026-12-01"
-    },
-    {
-      "stock_id": "3693",
-      "stock_name": "營邦",
-      "type": "disposition",
-      "title": "3693 營邦（處置中，預計出關 2026-12-01）",
-      "date": "2026-11-25",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-25",
-      "disposition_end_date": "2026-12-01"
-    },
-    {
-      "stock_id": "4716",
-      "stock_name": "大立",
-      "type": "disposition",
-      "title": "4716 大立（處置中，預計出關 2026-12-01）",
-      "date": "2026-11-25",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-25",
-      "disposition_end_date": "2026-12-01"
-    },
-    {
-      "stock_id": "6456",
-      "stock_name": "GIS-KY",
-      "type": "disposition",
-      "title": "6456 GIS-KY（處置中，預計出關 2026-12-01）",
-      "date": "2026-11-25",
-      "source": "TWSE",
-      "url": "https://www.twse.com.tw/announcement/punish?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-25",
-      "disposition_end_date": "2026-12-01"
-    },
-    {
       "stock_id": "009817",
       "stock_name": "國泰日本不動產",
       "type": "dividend",
@@ -112061,21 +111986,6 @@
       "cash_dividend": "0.02"
     },
     {
-      "stock_id": "3532",
-      "stock_name": "台勝科",
-      "type": "disposition",
-      "title": "3532 台勝科（處置中，預計出關 2026-12-02）",
-      "date": "2026-11-26",
-      "source": "TWSE",
-      "url": "https://www.twse.com.tw/announcement/punish?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-26",
-      "disposition_end_date": "2026-12-02"
-    },
-    {
       "stock_id": "3563",
       "stock_name": "牧德",
       "type": "dividend_payment",
@@ -112089,36 +111999,6 @@
       "cash_dividend": "1.00"
     },
     {
-      "stock_id": "3593",
-      "stock_name": "力銘",
-      "type": "disposition",
-      "title": "3593 力銘（處置中，預計出關 2026-12-02）",
-      "date": "2026-11-26",
-      "source": "TWSE",
-      "url": "https://www.twse.com.tw/announcement/punish?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-26",
-      "disposition_end_date": "2026-12-02"
-    },
-    {
-      "stock_id": "4577",
-      "stock_name": "達航科技",
-      "type": "disposition",
-      "title": "4577 達航科技（處置中，預計出關 2026-12-02）",
-      "date": "2026-11-26",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-26",
-      "disposition_end_date": "2026-12-02"
-    },
-    {
       "stock_id": "6523",
       "stock_name": "達爾膚",
       "type": "dividend",
@@ -112130,21 +112010,6 @@
       "ex_date": "2026-11-26",
       "pay_date": "2026-12-31",
       "cash_dividend": "4.00"
-    },
-    {
-      "stock_id": "6697",
-      "stock_name": "東捷資訊",
-      "type": "disposition",
-      "title": "6697 東捷資訊（處置中，預計出關 2026-12-02）",
-      "date": "2026-11-26",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-11-26",
-      "disposition_end_date": "2026-12-02"
     },
     {
       "stock_id": "7734",
@@ -112545,6 +112410,21 @@
       "cash_dividend": "3.50"
     },
     {
+      "stock_id": "6225",
+      "stock_name": "天瀚",
+      "type": "disposition",
+      "title": "6225 天瀚（處置中，預計出關 2026-12-08）",
+      "date": "2026-12-02",
+      "source": "TWSE",
+      "url": "https://www.twse.com.tw/announcement/punish?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-02",
+      "disposition_end_date": "2026-12-08"
+    },
+    {
       "stock_id": "00946",
       "stock_name": "群益科技高息成長",
       "type": "dividend",
@@ -112636,6 +112516,45 @@
       "cash_dividend": "0.49"
     },
     {
+      "stock_id": "1213",
+      "stock_name": "大飲",
+      "type": "earnings_call",
+      "title": "1213 大飲(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "1303",
+      "stock_name": "南亞",
+      "type": "earnings_call",
+      "title": "1303 南亞(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "09:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "1336",
+      "stock_name": "台翰",
+      "type": "earnings_call",
+      "title": "1336 台翰(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "1437",
       "stock_name": "勤益控",
       "type": "dividend",
@@ -112647,6 +112566,32 @@
       "ex_date": "2026-12-03",
       "pay_date": "2027-01-08",
       "cash_dividend": "0.62"
+    },
+    {
+      "stock_id": "1441",
+      "stock_name": "大東",
+      "type": "earnings_call",
+      "title": "1441 大東(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "1460",
+      "stock_name": "宏遠",
+      "type": "earnings_call",
+      "title": "1460 宏遠(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
     },
     {
       "stock_id": "1504",
@@ -112683,6 +112628,32 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "2248",
+      "stock_name": "華勝-KY",
+      "type": "earnings_call",
+      "title": "2248 華勝-KY(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "2312",
+      "stock_name": "金寶",
+      "type": "earnings_call",
+      "title": "2312 金寶(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -112727,6 +112698,32 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "2383",
+      "stock_name": "台光電",
+      "type": "earnings_call",
+      "title": "2383 台光電(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "2408",
+      "stock_name": "南亞科",
+      "type": "earnings_call",
+      "title": "2408 南亞科(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "09:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "2461",
       "stock_name": "光群雷",
       "type": "earnings_call",
@@ -112735,6 +112732,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "2498",
+      "stock_name": "宏達電",
+      "type": "earnings_call",
+      "title": "2498 宏達電(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -112757,6 +112767,19 @@
       "stock_name": "皇翔",
       "type": "earnings_call",
       "title": "2545 皇翔(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "2752",
+      "stock_name": "豆府",
+      "type": "earnings_call",
+      "title": "2752 豆府(法說會)",
       "date": "2026-12-03",
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
@@ -112883,6 +112906,60 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "3324",
+      "stock_name": "雙鴻",
+      "type": "earnings_call",
+      "title": "3324 雙鴻(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "08:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "3491",
+      "stock_name": "昇達科",
+      "type": "earnings_call",
+      "title": "3491 昇達科(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "09:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "3594",
+      "stock_name": "磐儀",
+      "type": "earnings_call",
+      "title": "3594 磐儀(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "3653",
+      "stock_name": "健策",
+      "type": "disposition",
+      "title": "3653 健策（處置中，預計出關 2026-12-09）",
+      "date": "2026-12-03",
+      "source": "TWSE",
+      "url": "https://www.twse.com.tw/announcement/punish?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-03",
+      "disposition_end_date": "2026-12-09"
+    },
+    {
       "stock_id": "3665",
       "stock_name": "貿聯-KY",
       "type": "earnings_call",
@@ -112922,6 +112999,34 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "3691",
+      "stock_name": "碩禾",
+      "type": "disposition",
+      "title": "3691 碩禾（處置中，預計出關 2026-12-09）",
+      "date": "2026-12-03",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-03",
+      "disposition_end_date": "2026-12-09"
+    },
+    {
+      "stock_id": "4543",
+      "stock_name": "萬在",
+      "type": "earnings_call",
+      "title": "4543 萬在(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "4764",
       "stock_name": "雙鍵",
       "type": "earnings_call",
@@ -112930,6 +113035,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "4961",
+      "stock_name": "天鈺",
+      "type": "earnings_call",
+      "title": "4961 天鈺(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "09:30",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -112948,6 +113066,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "5013",
+      "stock_name": "強新",
+      "type": "earnings_call",
+      "title": "5013 強新(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "5516",
       "stock_name": "雙喜",
       "type": "earnings_call",
@@ -112961,6 +113092,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6158",
+      "stock_name": "禾昌",
+      "type": "earnings_call",
+      "title": "6158 禾昌(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "16:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "6204",
       "stock_name": "艾華",
       "type": "earnings_call",
@@ -112969,6 +113113,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "15:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "6210",
+      "stock_name": "慶生",
+      "type": "earnings_call",
+      "title": "6210 慶生(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -113052,6 +113209,45 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6609",
+      "stock_name": "瀧澤科",
+      "type": "earnings_call",
+      "title": "6609 瀧澤科(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "6689",
+      "stock_name": "伊雲谷",
+      "type": "earnings_call",
+      "title": "6689 伊雲谷(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "6712",
+      "stock_name": "長聖",
+      "type": "earnings_call",
+      "title": "6712 長聖(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:40",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "6728",
       "stock_name": "上洋",
       "type": "earnings_call",
@@ -113065,6 +113261,32 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6872",
+      "stock_name": "浩宇生醫",
+      "type": "earnings_call",
+      "title": "6872 浩宇生醫(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "6937",
+      "stock_name": "天虹",
+      "type": "earnings_call",
+      "title": "6937 天虹(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:35",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "7765",
       "stock_name": "中華資安",
       "type": "earnings_call",
@@ -113073,6 +113295,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "15:10",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "7810",
+      "stock_name": "捷創科技",
+      "type": "earnings_call",
+      "title": "7810 捷創科技(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -113117,6 +113352,32 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "8227",
+      "stock_name": "巨有科技",
+      "type": "earnings_call",
+      "title": "8227 巨有科技(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:40",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "8466",
+      "stock_name": "美吉吉-KY",
+      "type": "earnings_call",
+      "title": "8466 美吉吉-KY(法說會)",
+      "date": "2026-12-03",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "8996",
       "stock_name": "高力",
       "type": "earnings_call",
@@ -113128,6 +113389,21 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
+    },
+    {
+      "stock_id": "9103",
+      "stock_name": "美德醫療-DR",
+      "type": "disposition",
+      "title": "9103 美德醫療-DR（處置中，預計出關 2026-12-09）",
+      "date": "2026-12-03",
+      "source": "TWSE",
+      "url": "https://www.twse.com.tw/announcement/punish?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-03",
+      "disposition_end_date": "2026-12-09"
     },
     {
       "stock_id": "9945",
@@ -113468,6 +113744,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "4609",
+      "stock_name": "唐鋒",
+      "type": "earnings_call",
+      "title": "4609 唐鋒(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "4749",
       "stock_name": "新應材",
       "type": "dividend",
@@ -113479,6 +113768,19 @@
       "ex_date": "2026-12-04",
       "pay_date": "2026-12-28",
       "cash_dividend": "4.50"
+    },
+    {
+      "stock_id": "5356",
+      "stock_name": "協益",
+      "type": "earnings_call",
+      "title": "5356 協益(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
     },
     {
       "stock_id": "5523",
@@ -113494,10 +113796,36 @@
       "cash_dividend": "0.50"
     },
     {
+      "stock_id": "6115",
+      "stock_name": "鎰勝",
+      "type": "earnings_call",
+      "title": "6115 鎰勝(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "6140",
       "stock_name": "訊達",
       "type": "earnings_call",
       "title": "6140 訊達(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "6245",
+      "stock_name": "立端",
+      "type": "earnings_call",
+      "title": "6245 立端(法說會)",
       "date": "2026-12-04",
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
@@ -113546,6 +113874,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6641",
+      "stock_name": "基士德-KY",
+      "type": "earnings_call",
+      "title": "6641 基士德-KY(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "6703",
       "stock_name": "軒郁",
       "type": "earnings_call",
@@ -113567,6 +113908,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "7556",
+      "stock_name": "意德士",
+      "type": "earnings_call",
+      "title": "7556 意德士(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -113624,6 +113978,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "9944",
+      "stock_name": "新麗",
+      "type": "earnings_call",
+      "title": "9944 新麗(法說會)",
+      "date": "2026-12-04",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "1560",
       "stock_name": "中砂",
       "type": "earnings_call",
@@ -113676,6 +114043,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "3081",
+      "stock_name": "聯亞",
+      "type": "earnings_call",
+      "title": "3081 聯亞(法說會)",
+      "date": "2026-12-07",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "3529",
       "stock_name": "力旺",
       "type": "earnings_call",
@@ -113715,6 +114095,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6462",
+      "stock_name": "神盾",
+      "type": "earnings_call",
+      "title": "6462 神盾(法說會)",
+      "date": "2026-12-07",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "6510",
       "stock_name": "精測",
       "type": "earnings_call",
@@ -113723,6 +114116,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "09:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "8054",
+      "stock_name": "安國",
+      "type": "earnings_call",
+      "title": "8054 安國(法說會)",
+      "date": "2026-12-07",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -113765,6 +114171,19 @@
       "ex_date": "2026-11-16",
       "pay_date": "2026-12-08",
       "cash_dividend": "0.15"
+    },
+    {
+      "stock_id": "1432",
+      "stock_name": "大魯閣",
+      "type": "earnings_call",
+      "title": "1432 大魯閣(法說會)",
+      "date": "2026-12-08",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
     },
     {
       "stock_id": "2006",
@@ -113814,6 +114233,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "3709",
+      "stock_name": "鑫聯大投控",
+      "type": "earnings_call",
+      "title": "3709 鑫聯大投控(法說會)",
+      "date": "2026-12-08",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -113869,6 +114301,19 @@
       "ex_date": "2026-11-02",
       "pay_date": "2026-12-08",
       "cash_dividend": "5.00"
+    },
+    {
+      "stock_id": "6191",
+      "stock_name": "精成科",
+      "type": "earnings_call",
+      "title": "6191 精成科(法說會)",
+      "date": "2026-12-08",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
     },
     {
       "stock_id": "6275",
@@ -113962,6 +114407,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "8464",
+      "stock_name": "億豐",
+      "type": "earnings_call",
+      "title": "8464 億豐(法說會)",
+      "date": "2026-12-08",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "00980D",
       "stock_name": "主動聯博投等入息",
       "type": "dividend_payment",
@@ -113973,6 +114431,19 @@
       "ex_date": "2026-11-17",
       "pay_date": "2026-12-09",
       "cash_dividend": "0.11"
+    },
+    {
+      "stock_id": "1201",
+      "stock_name": "味全",
+      "type": "earnings_call",
+      "title": "1201 味全(法說會)",
+      "date": "2026-12-09",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "16:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
     },
     {
       "stock_id": "1590",
@@ -114022,6 +114493,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "08:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "2327",
+      "stock_name": "國巨*",
+      "type": "earnings_call",
+      "title": "2327 國巨*(法說會)",
+      "date": "2026-12-09",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -114152,6 +114636,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "15:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "5272",
+      "stock_name": "笙科",
+      "type": "earnings_call",
+      "title": "5272 笙科(法說會)",
+      "date": "2026-12-09",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -114391,6 +114888,19 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "3095",
+      "stock_name": "及成",
+      "type": "earnings_call",
+      "title": "3095 及成(法說會)",
+      "date": "2026-12-10",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "3178",
       "stock_name": "公準",
       "type": "earnings_call",
@@ -114412,6 +114922,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
       "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "3527",
+      "stock_name": "聚積",
+      "type": "earnings_call",
+      "title": "3527 聚積(法說會)",
+      "date": "2026-12-10",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
@@ -115288,6 +115811,32 @@
       "cash_dividend": "0.20"
     },
     {
+      "stock_id": "00970B",
+      "stock_name": "台新BBB投等債20+",
+      "type": "dividend",
+      "title": "00970B 台新BBB投等債20+(除權息)",
+      "date": "2026-12-15",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-15",
+      "pay_date": "2027-01-06",
+      "cash_dividend": "0.05"
+    },
+    {
+      "stock_id": "00980B",
+      "stock_name": "台新特選IG債10+",
+      "type": "dividend",
+      "title": "00980B 台新特選IG債10+(除權息)",
+      "date": "2026-12-15",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-15",
+      "pay_date": "2027-01-06",
+      "cash_dividend": "0.05"
+    },
+    {
       "stock_id": "00981B",
       "stock_name": "第一金優選非投債",
       "type": "dividend_payment",
@@ -115470,6 +116019,32 @@
       "cash_dividend": "0.35"
     },
     {
+      "stock_id": "00772B",
+      "stock_name": "中信高評級公司債",
+      "type": "dividend",
+      "title": "00772B 中信高評級公司債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.14"
+    },
+    {
+      "stock_id": "00773B",
+      "stock_name": "中信優先金融債",
+      "type": "dividend",
+      "title": "00773B 中信優先金融債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.15"
+    },
+    {
       "stock_id": "00777B",
       "stock_name": "凱基AAA至A公司債",
       "type": "dividend",
@@ -115572,6 +116147,32 @@
       "ex_date": "2026-12-16",
       "pay_date": "2027-01-13",
       "cash_dividend": "0.53"
+    },
+    {
+      "stock_id": "00862B",
+      "stock_name": "中信投資級公司債",
+      "type": "dividend",
+      "title": "00862B 中信投資級公司債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.42"
+    },
+    {
+      "stock_id": "00863B",
+      "stock_name": "中信全球電信債",
+      "type": "dividend",
+      "title": "00863B 中信全球電信債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.42"
     },
     {
       "stock_id": "00881",
@@ -115756,6 +116357,19 @@
       "cash_dividend": "0.10"
     },
     {
+      "stock_id": "00948B",
+      "stock_name": "中信優息投資級債",
+      "type": "dividend",
+      "title": "00948B 中信優息投資級債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.05"
+    },
+    {
       "stock_id": "00952",
       "stock_name": "凱基台灣AI50",
       "type": "dividend",
@@ -115767,6 +116381,19 @@
       "ex_date": "2026-12-16",
       "pay_date": "2027-01-13",
       "cash_dividend": "0.12"
+    },
+    {
+      "stock_id": "00955",
+      "stock_name": "中信日本商社",
+      "type": "dividend",
+      "title": "00955 中信日本商社(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "1.10"
     },
     {
       "stock_id": "00957B",
@@ -115925,6 +116552,19 @@
       "cash_dividend": "0.47"
     },
     {
+      "stock_id": "00981D",
+      "stock_name": "主動中信非投等債",
+      "type": "dividend",
+      "title": "00981D 主動中信非投等債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.07"
+    },
+    {
       "stock_id": "00981T",
       "stock_name": "平衡凱基雙核收息",
       "type": "dividend",
@@ -115936,6 +116576,19 @@
       "ex_date": "2026-12-16",
       "pay_date": "2027-01-13",
       "cash_dividend": "0.08"
+    },
+    {
+      "stock_id": "00982B",
+      "stock_name": "FT投資級債20+",
+      "type": "dividend",
+      "title": "00982B FT投資級債20+(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-12",
+      "cash_dividend": "0.05"
     },
     {
       "stock_id": "00982D",
@@ -115964,6 +116617,19 @@
       "cash_dividend": "0.06"
     },
     {
+      "stock_id": "00985D",
+      "stock_name": "主動貝萊德優投等",
+      "type": "dividend",
+      "title": "00985D 主動貝萊德優投等(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.06"
+    },
+    {
       "stock_id": "00988B",
       "stock_name": "玉山嚴選非投債",
       "type": "dividend",
@@ -115975,6 +116641,32 @@
       "ex_date": "2026-12-16",
       "pay_date": "2027-01-08",
       "cash_dividend": "0.15"
+    },
+    {
+      "stock_id": "00991B",
+      "stock_name": "貝萊德A級公司債",
+      "type": "dividend",
+      "title": "00991B 貝萊德A級公司債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.07"
+    },
+    {
+      "stock_id": "00992B",
+      "stock_name": "街口優息非投債",
+      "type": "dividend",
+      "title": "00992B 街口優息非投債(除權息)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-16",
+      "pay_date": "2027-01-13",
+      "cash_dividend": "0.10"
     },
     {
       "stock_id": "00999A",
@@ -116016,6 +116708,32 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "5450",
+      "stock_name": "南良",
+      "type": "earnings_call",
+      "title": "5450 南良(法說會)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:30",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "5706",
+      "stock_name": "鳳凰",
+      "type": "earnings_call",
+      "title": "5706 鳳凰(法說會)",
+      "date": "2026-12-16",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "6285",
       "stock_name": "啟碁",
       "type": "earnings_call",
@@ -116042,6 +116760,84 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "00710B",
+      "stock_name": "復華彭博非投等債",
+      "type": "dividend",
+      "title": "00710B 復華彭博非投等債(除權息)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-17",
+      "pay_date": "2027-01-14",
+      "cash_dividend": "0.39"
+    },
+    {
+      "stock_id": "00711B",
+      "stock_name": "復華彭博新興債",
+      "type": "dividend",
+      "title": "00711B 復華彭博新興債(除權息)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-17",
+      "pay_date": "2027-01-14",
+      "cash_dividend": "0.20"
+    },
+    {
+      "stock_id": "00712",
+      "stock_name": "復華富時不動產",
+      "type": "dividend",
+      "title": "00712 復華富時不動產(除權息)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-17",
+      "pay_date": "2027-01-14",
+      "cash_dividend": "0.20"
+    },
+    {
+      "stock_id": "00929",
+      "stock_name": "復華台灣科技優息",
+      "type": "dividend",
+      "title": "00929 復華台灣科技優息(除權息)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-17",
+      "pay_date": "2027-01-14",
+      "cash_dividend": "0.38"
+    },
+    {
+      "stock_id": "00986D",
+      "stock_name": "主動復華金融債息",
+      "type": "dividend",
+      "title": "00986D 主動復華金融債息(除權息)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-17",
+      "pay_date": "2027-01-14",
+      "cash_dividend": "0.09"
+    },
+    {
+      "stock_id": "00998A",
+      "stock_name": "主動復華金融股息",
+      "type": "dividend",
+      "title": "00998A 主動復華金融股息(除權息)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-17",
+      "pay_date": "2027-01-14",
+      "cash_dividend": "0.38"
+    },
+    {
       "stock_id": "01010T",
       "stock_name": "京城樂富R1",
       "type": "dividend",
@@ -116053,6 +116849,19 @@
       "ex_date": "2026-12-17",
       "pay_date": "2027-01-07",
       "cash_dividend": "0.09"
+    },
+    {
+      "stock_id": "1341",
+      "stock_name": "富林-KY",
+      "type": "earnings_call",
+      "title": "1341 富林-KY(法說會)",
+      "date": "2026-12-17",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
     },
     {
       "stock_id": "2344",
@@ -116276,6 +117085,19 @@
       "cash_dividend": "0.49"
     },
     {
+      "stock_id": "3030",
+      "stock_name": "德律",
+      "type": "earnings_call",
+      "title": "3030 德律(法說會)",
+      "date": "2026-12-18",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "14:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
       "stock_id": "3680",
       "stock_name": "家登",
       "type": "dividend_payment",
@@ -116481,7 +117303,7 @@
       "time": "",
       "ex_date": "2026-12-21",
       "pay_date": "2027-01-15",
-      "cash_dividend": "1.29"
+      "cash_dividend": "1.25"
     },
     {
       "stock_id": "6488",
@@ -116549,6 +117371,45 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "00836B",
+      "stock_name": "永豐10年A公司債",
+      "type": "dividend",
+      "title": "00836B 永豐10年A公司債(除權息)",
+      "date": "2026-12-23",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-23",
+      "pay_date": "2027-01-19",
+      "cash_dividend": "0.39"
+    },
+    {
+      "stock_id": "00856B",
+      "stock_name": "永豐1-3年美公債",
+      "type": "dividend",
+      "title": "00856B 永豐1-3年美公債(除權息)",
+      "date": "2026-12-23",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-23",
+      "pay_date": "2027-01-19",
+      "cash_dividend": "0.34"
+    },
+    {
+      "stock_id": "00857B",
+      "stock_name": "永豐20年美公債",
+      "type": "dividend",
+      "title": "00857B 永豐20年美公債(除權息)",
+      "date": "2026-12-23",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-23",
+      "pay_date": "2027-01-19",
+      "cash_dividend": "0.26"
+    },
+    {
       "stock_id": "00907",
       "stock_name": "永豐優息存股",
       "type": "dividend",
@@ -116573,6 +117434,19 @@
       "ex_date": "2026-12-01",
       "pay_date": "2026-12-23",
       "cash_dividend": "0.15"
+    },
+    {
+      "stock_id": "00958B",
+      "stock_name": "永豐ESG銀行債15+",
+      "type": "dividend",
+      "title": "00958B 永豐ESG銀行債15+(除權息)",
+      "date": "2026-12-23",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-23",
+      "pay_date": "2027-01-19",
+      "cash_dividend": "0.04"
     },
     {
       "stock_id": "00984D",
@@ -116625,6 +117499,19 @@
       "ex_date": "2026-12-23",
       "pay_date": "2027-01-20",
       "cash_dividend": "4.95"
+    },
+    {
+      "stock_id": "6121",
+      "stock_name": "新普",
+      "type": "dividend",
+      "title": "6121 新普(除權息)",
+      "date": "2026-12-23",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/dividend",
+      "time": "",
+      "ex_date": "2026-12-23",
+      "pay_date": "2027-01-21",
+      "cash_dividend": "11.28"
     },
     {
       "stock_id": "6122",

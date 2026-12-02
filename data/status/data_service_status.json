@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T15:44:21+00:00",
+  "updated_at": "2026-12-02T21:15:02+00:00",
   "last_database_sync": "2026-12-01T15:44:21+00:00",
-  "database_sync_status": "success",
-  "universe_count": 2418,
+  "database_sync_status": "failed",
+  "universe_count": 2420,
   "api_version": "3.11.0"
 }

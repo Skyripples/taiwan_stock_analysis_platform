@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01T15:39:56.043603Z",
+  "updated_at": "2026-12-02T21:14:45.080769Z",
   "provider": "Yahoo",
   "dataset": "nvda_stock",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-11-30",
+        "trade_date": "2026-12-02",
         "metadata": {
           "symbol": "NVDA",
           "security_name": "NVIDIA Corporation",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/NVDA/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/NVDA"
         },
-        "open": 147.32,
-        "high": 153.47,
-        "low": 146.88,
-        "close": 152.55,
-        "previous_close": 150.49,
-        "change": 2.06,
-        "change_percent": 1.3689,
-        "volume": 281439000
+        "open": 153.07,
+        "high": 153.43,
+        "low": 149.22,
+        "close": 151.72,
+        "previous_close": 156.67,
+        "change": -4.95,
+        "change_percent": -3.1595,
+        "volume": 192834566
       }
     ]
   }
