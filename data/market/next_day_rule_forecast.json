@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-11-29T06:59:38.186739Z",
+  "updated_at": "2026-12-04T00:50:10.079162Z",
   "version": "1.0",
   "forecast_type": "statistical_next_day_rule_forecast",
-  "feature_date": "2026-11-27",
-  "target_date": "2026-11-30",
-  "feature_close": 39308.08,
+  "feature_date": "2026-12-03",
+  "target_date": "2026-12-04",
+  "feature_close": 42043.09,
   "score": 100.0,
   "max_score": 100,
   "direction": "Strong Bullish",
@@ -48,15 +48,15 @@
   },
   "contributions": {
     "night_futures_direction": {
-      "signal": 0,
+      "signal": 1,
       "weight": 25.107795545279593,
-      "weighted_vote": 0.0,
+      "weighted_vote": 25.107795545279593,
       "display_name": "夜盤方向"
     },
     "us_market_direction": {
-      "signal": 1,
+      "signal": 0,
       "weight": 27.518502499790177,
-      "weighted_vote": 27.518502499790177,
+      "weighted_vote": 0.0,
       "display_name": "美國市場方向"
     },
     "sox_tsm_adr_resonance": {
@@ -66,20 +66,20 @@
       "display_name": "SOX + TSM ADR 共振"
     },
     "vix_risk_off": {
-      "signal": 1,
+      "signal": 0,
       "weight": 21.170368970603594,
-      "weighted_vote": 21.170368970603594,
+      "weighted_vote": 0.0,
       "display_name": "VIX risk-off"
     }
   },
   "source_dates": {
-    "market": "2026-11-27",
-    "night": "2026-11-27",
-    "sp500": "2026-11-27",
-    "nasdaq": "2026-11-27",
-    "sox": "2026-11-27",
-    "tsm": "2026-11-27",
-    "vix": "2026-11-27"
+    "market": "2026-12-03",
+    "night": "2026-12-04",
+    "sp500": "2026-12-03",
+    "nasdaq": "2026-12-03",
+    "sox": "2026-12-03",
+    "tsm": "2026-12-03",
+    "vix": "2026-12-03"
   },
   "historical_validation": {
     "oos_samples": 472,

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-02T21:15:02+00:00",
+  "updated_at": "2026-12-04T00:50:09+00:00",
   "version": "2.0",
-  "active_count": 2420,
-  "company_count": 1996,
+  "active_count": 2418,
+  "company_count": 1995,
   "stocks": [
     {
       "symbol": "00400A",
@@ -230,7 +230,7 @@
       "market": "TWSE",
       "industry": "ETF／其他",
       "instrument_type": "ETF",
-      "active": true,
+      "active": false,
       "cached": true,
       "cache_status": "complete"
     },
@@ -3822,7 +3822,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "02001L",
@@ -3862,7 +3862,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020029",
@@ -3872,7 +3872,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020030",
@@ -3932,7 +3932,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020036",
@@ -3942,7 +3942,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020037",
@@ -3952,7 +3952,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020038",
@@ -7352,7 +7352,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "2349",
@@ -7950,7 +7950,7 @@
       "market": "TWSE",
       "industry": "電子零組件業",
       "instrument_type": "company",
-      "active": true,
+      "active": false,
       "cached": true,
       "cache_status": "partial"
     },
