@@ -1,24 +1,24 @@
 {
-  "updated_at": "2026-12-04T00:50:10.079162Z",
+  "updated_at": "2026-12-05T07:16:44.986915Z",
   "version": "1.0",
   "forecast_type": "statistical_next_day_rule_forecast",
-  "feature_date": "2026-12-03",
-  "target_date": "2026-12-04",
-  "feature_close": 42043.09,
-  "score": 100.0,
+  "feature_date": "2026-12-04",
+  "target_date": "2026-12-07",
+  "feature_close": 40963.46,
+  "score": 25.11445207125045,
   "max_score": 100,
-  "direction": "Strong Bullish",
-  "confidence_status": "extreme",
+  "direction": "Neutral",
+  "confidence_status": "low_confidence",
   "training": {
-    "sample_size": 756,
-    "latest_completed_target_date": "2026-10-30",
+    "sample_size": 757,
+    "latest_completed_target_date": "2026-12-04",
     "weight_method": "expanding history only; accuracy edge adjusted by yearly stability",
     "rule_quality": {
       "night_futures_direction": {
-        "sample_size": 753,
-        "accuracy": 0.7397078353253652,
-        "stability": 0.9230666247607876,
-        "raw_weight": 0.22126630248249957
+        "sample_size": 754,
+        "accuracy": 0.7387267904509284,
+        "stability": 0.9255609959436885,
+        "raw_weight": 0.22095620592820148
       },
       "us_market_direction": {
         "sample_size": 535,
@@ -27,10 +27,10 @@
         "raw_weight": 0.2425110275811826
       },
       "sox_tsm_adr_resonance": {
-        "sample_size": 524,
-        "accuracy": 0.7461832061068703,
-        "stability": 0.9380042529679287,
-        "raw_weight": 0.23092089433752447
+        "sample_size": 525,
+        "accuracy": 0.7447619047619047,
+        "stability": 0.9387191210120147,
+        "raw_weight": 0.22976268009532166
       },
       "vix_risk_off": {
         "sample_size": 534,
@@ -41,45 +41,45 @@
     }
   },
   "weights": {
-    "night_futures_direction": 25.107795545279593,
-    "us_market_direction": 27.518502499790177,
-    "sox_tsm_adr_resonance": 26.203332984326643,
-    "vix_risk_off": 21.170368970603594
+    "night_futures_direction": 25.114452071250447,
+    "us_market_direction": 27.56442867649706,
+    "sox_tsm_adr_resonance": 26.11541863137827,
+    "vix_risk_off": 21.205700620874218
   },
   "contributions": {
     "night_futures_direction": {
       "signal": 1,
-      "weight": 25.107795545279593,
-      "weighted_vote": 25.107795545279593,
+      "weight": 25.114452071250447,
+      "weighted_vote": 25.114452071250447,
       "display_name": "夜盤方向"
     },
     "us_market_direction": {
-      "signal": 0,
-      "weight": 27.518502499790177,
-      "weighted_vote": 0.0,
+      "signal": -1,
+      "weight": 27.56442867649706,
+      "weighted_vote": -27.56442867649706,
       "display_name": "美國市場方向"
     },
     "sox_tsm_adr_resonance": {
-      "signal": 1,
-      "weight": 26.203332984326643,
-      "weighted_vote": 26.203332984326643,
+      "signal": -1,
+      "weight": 26.11541863137827,
+      "weighted_vote": -26.11541863137827,
       "display_name": "SOX + TSM ADR 共振"
     },
     "vix_risk_off": {
-      "signal": 0,
-      "weight": 21.170368970603594,
-      "weighted_vote": 0.0,
+      "signal": -1,
+      "weight": 21.205700620874218,
+      "weighted_vote": -21.205700620874218,
       "display_name": "VIX risk-off"
     }
   },
   "source_dates": {
-    "market": "2026-12-03",
+    "market": "2026-12-04",
     "night": "2026-12-04",
-    "sp500": "2026-12-03",
-    "nasdaq": "2026-12-03",
-    "sox": "2026-12-03",
-    "tsm": "2026-12-03",
-    "vix": "2026-12-03"
+    "sp500": "2026-12-04",
+    "nasdaq": "2026-12-04",
+    "sox": "2026-12-04",
+    "tsm": "2026-12-04",
+    "vix": "2026-12-04"
   },
   "historical_validation": {
     "oos_samples": 472,

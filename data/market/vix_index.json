@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04T00:49:53.783856Z",
+  "updated_at": "2026-12-05T07:16:27.979772Z",
   "provider": "Yahoo",
   "dataset": "vix_index",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-03",
+        "trade_date": "2026-12-04",
         "metadata": {
           "symbol": "^VIX",
           "security_name": "CBOE Volatility Index",
@@ -17,13 +17,13 @@
           "source": "https://finance.yahoo.com/quote/%5EVIX/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX"
         },
-        "open": 18.61,
-        "high": 21.87,
-        "low": 18.06,
-        "close": 18.46,
-        "previous_close": 18.38,
-        "change": 0.08,
-        "change_percent": 0.4353,
+        "open": 21.49,
+        "high": 22.42,
+        "low": 18.98,
+        "close": 21.67,
+        "previous_close": 18.46,
+        "change": 3.21,
+        "change_percent": 17.3889,
         "volume": 0
       }
     ]
