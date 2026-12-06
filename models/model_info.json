@@ -55,7 +55,7 @@
     "vix_change_percent": -0.5927484392535628,
     "kospi_change_percent": 0.1876807625196392
   },
-  "trained_at": "2026-12-05T07:16:46.158255Z",
+  "trained_at": "2026-12-06T07:03:39.078811Z",
   "sample_count": 722,
   "training_sample_count": 577,
   "test_sample_count": 145,

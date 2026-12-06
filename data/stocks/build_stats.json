@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:16:44+00:00",
+  "updated_at": "2026-12-06T07:03:37+00:00",
   "mode": "daily",
   "selected": 2418,
   "universe": {
@@ -14,24 +14,24 @@
     "unchanged": 0
   },
   "source_timings_seconds": {
-    "tpex_profile": 3.301,
-    "latest_chips_twse_tpex": 2.52,
-    "twse_profile": 1.42,
-    "tpex_revenue": 0.765,
-    "tpex_quote": 0.659,
-    "tpex_valuation": 0.468,
-    "twse_revenue": 0.335,
-    "twse_quote": 0.31,
-    "twse_valuation": 0.295
+    "tpex_profile": 3.827,
+    "latest_chips_twse_tpex": 2.455,
+    "twse_profile": 1.151,
+    "tpex_valuation": 0.803,
+    "tpex_revenue": 0.78,
+    "tpex_quote": 0.71,
+    "twse_revenue": 0.344,
+    "twse_quote": 0.318,
+    "twse_valuation": 0.302
   },
   "storage": {
     "stock_json_files": 2418,
-    "total_bytes": 68901664,
-    "average_bytes": 28495.31,
-    "build_increment_bytes": 68901664,
+    "total_bytes": 68897297,
+    "average_bytes": 28493.51,
+    "build_increment_bytes": 68897297,
     "build_increment_files": 2418,
-    "estimated_annual_full_rewrite_upper_bound_bytes": 17225416000,
+    "estimated_annual_full_rewrite_upper_bound_bytes": 17224324250,
     "note": "Git delta compression normally uses less than the full-rewrite upper bound"
   },
-  "duration_seconds": 16.585
+  "duration_seconds": 16.404
 }
