@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-06 07:01:41 UTC",
-  "updated_at_taipei": "2026-12-06 15:01:41 UTC+8",
+  "updated_at_utc": "2026-12-07 07:38:32 UTC",
+  "updated_at_taipei": "2026-12-07 15:38:32 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -114420,6 +114420,21 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "3441",
+      "stock_name": "聯一光",
+      "type": "disposition",
+      "title": "3441 聯一光（處置中，預計出關 2026-12-15）",
+      "date": "2026-12-07",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-07",
+      "disposition_end_date": "2026-12-15"
+    },
+    {
       "stock_id": "3529",
       "stock_name": "力旺",
       "type": "earnings_call",
@@ -114524,6 +114539,21 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6870",
+      "stock_name": "騰雲",
+      "type": "disposition",
+      "title": "6870 騰雲（處置中，預計出關 2026-12-11）",
+      "date": "2026-12-07",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-07",
+      "disposition_end_date": "2026-12-11"
+    },
+    {
       "stock_id": "7757",
       "stock_name": "金色三麥",
       "type": "earnings_call",
@@ -114574,6 +114604,21 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
+    },
+    {
+      "stock_id": "8996",
+      "stock_name": "高力",
+      "type": "disposition",
+      "title": "8996 高力（處置中，預計出關 2026-12-11）",
+      "date": "2026-12-07",
+      "source": "TWSE",
+      "url": "https://www.twse.com.tw/announcement/punish?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-07",
+      "disposition_end_date": "2026-12-11"
     },
     {
       "stock_id": "9917",
