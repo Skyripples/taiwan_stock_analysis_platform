@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T07:40:01.389875Z",
+  "updated_at": "2026-12-08T10:43:26.480547Z",
   "provider": "TWSE",
   "dataset": "margin_trading",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-04",
+        "trade_date": "2026-12-07",
         "metadata": {
           "market": "TWSE",
           "currency": "TWD",
@@ -18,30 +18,30 @@
         },
         "margin_financing": {
           "amount": {
-            "buy": 26230236,
-            "sell": 26749543,
-            "repayment": 391562,
-            "previous_balance": 437891989,
-            "balance": 436981120,
-            "change": -910869
+            "buy": 15467587,
+            "sell": 24017153,
+            "repayment": 791844,
+            "previous_balance": 436981938,
+            "balance": 427640528,
+            "change": -9341410
           },
           "trading_units": {
-            "buy": 384184,
-            "sell": 493367,
-            "repayment": 6191,
-            "previous_balance": 8595096,
-            "balance": 8479722,
-            "change": -115374
+            "buy": 354123,
+            "sell": 357951,
+            "repayment": 5478,
+            "previous_balance": 8479718,
+            "balance": 8470412,
+            "change": -9306
           }
         },
         "short_selling": {
           "trading_units": {
-            "buy": 20316,
-            "sell": 26910,
-            "repayment": 1532,
-            "previous_balance": 206446,
-            "balance": 211508,
-            "change": 5062
+            "buy": 26014,
+            "sell": 17117,
+            "repayment": 1434,
+            "previous_balance": 211508,
+            "balance": 201177,
+            "change": -10331
           }
         }
       }

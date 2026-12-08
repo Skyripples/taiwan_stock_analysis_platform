@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-06T07:01:50.023182+00:00",
+  "updated_at": "2026-12-08T10:41:44.033821+00:00",
   "provider": "CBC",
   "dataset": "twd_exchange_rates",
   "version": "1.0",
-  "data_date": "2026-12-04",
-  "latest_source_date": "2026-12-04",
-  "fetched_at": "2026-12-06T07:01:50.023182+00:00",
+  "data_date": "2026-12-08",
+  "latest_source_date": "2026-12-08",
+  "fetched_at": "2026-12-08T10:41:44.033821+00:00",
   "source": "https://www.cbc.gov.tw/Public/Data/economic/statistic/fx/%E6%97%A5%E8%B3%87%E6%96%99%20(2002%E5%B9%B4%E8%BF%84%E4%BB%8A).xls",
   "sources": [
     "https://cpx.cbc.gov.tw/API/DataAPI/Get?FileName=BP01D01",
@@ -17,62 +17,62 @@
     {
       "currency": "USD",
       "name": "美元",
-      "twd_rate": 32.981,
-      "source_date": "2026-12-04"
+      "twd_rate": 32.979,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "JPY",
       "name": "日圓",
-      "twd_rate": 0.20494004,
-      "source_date": "2026-12-04"
+      "twd_rate": 0.20542544,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "EUR",
       "name": "歐元",
-      "twd_rate": 35.6326724,
-      "source_date": "2026-12-04"
+      "twd_rate": 35.82343875,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "CNY",
       "name": "人民幣",
-      "twd_rate": 4.94393644,
-      "source_date": "2026-12-04"
+      "twd_rate": 4.94267344,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "GBP",
       "name": "英鎊",
-      "twd_rate": 42.677414,
-      "source_date": "2026-12-04"
+      "twd_rate": 42.8595084,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "AUD",
       "name": "澳幣",
-      "twd_rate": 21.6883056,
-      "source_date": "2026-12-04"
+      "twd_rate": 21.7034799,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "CAD",
       "name": "加拿大幣",
-      "twd_rate": 23.09917355,
-      "source_date": "2026-12-04"
+      "twd_rate": 23.14478209,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "SGD",
       "name": "新加坡幣",
-      "twd_rate": 25.43162278,
-      "source_date": "2026-12-04"
+      "twd_rate": 25.5048142,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "HKD",
       "name": "港幣",
-      "twd_rate": 4.20955225,
-      "source_date": "2026-12-04"
+      "twd_rate": 4.21066743,
+      "source_date": "2026-12-08"
     },
     {
       "currency": "KRW",
       "name": "韓元",
-      "twd_rate": 0.02488569,
-      "source_date": "2026-12-04"
+      "twd_rate": 0.02493686,
+      "source_date": "2026-12-08"
     }
   ]
 }

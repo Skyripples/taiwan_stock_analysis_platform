@@ -1,8 +1,7 @@
 {
-  "checked_at": "2026-12-07T07:41:23.541654+00:00",
+  "checked_at": "2026-12-08T10:43:47.236577+00:00",
   "status": "skipped",
   "ready": false,
-  "reason": "prediction_input_validation_failed",
-  "detail": "Invalid prediction source date for institutional: 2026-12-07 (feature=2026-12-04, target=2026-12-07)",
+  "reason": "required_market_provider_failed",
   "feature_count": 15
 }

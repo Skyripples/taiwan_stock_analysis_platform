@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T07:40:02.308091Z",
+  "updated_at": "2026-12-08T10:43:26.988141Z",
   "provider": "Yahoo",
   "dataset": "nasdaq_index",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-04",
+        "trade_date": "2026-12-07",
         "metadata": {
           "symbol": "^IXIC",
           "security_name": "NASDAQ Composite Index",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/%5EIXIC/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC"
         },
-        "open": 24379.6602,
-        "high": 24531.2207,
-        "low": 24063.1309,
-        "close": 24186.7793,
-        "previous_close": 24773.0195,
-        "change": -586.2402,
-        "change_percent": -2.3664,
-        "volume": 8907170000
+        "open": 23920.1602,
+        "high": 23971.6406,
+        "low": 23720.2891,
+        "close": 23826.0391,
+        "previous_close": 24186.7793,
+        "change": -360.7402,
+        "change_percent": -1.4915,
+        "volume": 8941870000
       }
     ]
   }

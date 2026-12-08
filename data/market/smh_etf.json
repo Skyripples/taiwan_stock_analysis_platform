@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-07T07:40:02.685927Z",
+  "updated_at": "2026-12-08T10:43:27.195193Z",
   "provider": "Yahoo",
   "dataset": "smh_etf",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-04",
+        "trade_date": "2026-12-07",
         "metadata": {
           "symbol": "SMH",
           "security_name": "VanEck Semiconductor ETF",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/SMH/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/SMH"
         },
-        "open": 447.09,
-        "high": 448,
-        "low": 437.07,
-        "close": 440.79,
-        "previous_close": 469.17,
-        "change": -28.38,
-        "change_percent": -6.049,
-        "volume": 10878000
+        "open": 423.78,
+        "high": 426.25,
+        "low": 415.88,
+        "close": 423.32,
+        "previous_close": 440.79,
+        "change": -17.47,
+        "change_percent": -3.9633,
+        "volume": 9032100
       }
     ]
   }
