@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-08T10:43:26.577309Z",
+  "updated_at": "2026-12-09T10:56:16.607138Z",
   "provider": "Yahoo",
   "dataset": "amd_stock",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-07",
+        "trade_date": "2026-12-08",
         "metadata": {
           "symbol": "AMD",
           "security_name": "Advanced Micro Devices, Inc.",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/AMD/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/AMD"
         },
-        "open": 425.52,
-        "high": 431.97,
-        "low": 417.72,
-        "close": 428.69,
-        "previous_close": 451.14,
-        "change": -22.45,
-        "change_percent": -4.9763,
-        "volume": 21992700
+        "open": 433.28,
+        "high": 433.59,
+        "low": 414.68,
+        "close": 418.96,
+        "previous_close": 428.69,
+        "change": -9.73,
+        "change_percent": -2.2697,
+        "volume": 19632300
       }
     ]
   }
