@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T14:07:15.707479+00:00",
-  "fetched_at": "2026-12-10T14:07:15.707479+00:00",
+  "updated_at": "2026-12-11T14:43:02.497935+00:00",
+  "fetched_at": "2026-12-11T14:43:02.497935+00:00",
   "provider": "TPEx / U.S. Treasury",
   "dataset": "government_bond_yields",
   "version": "1.0",
@@ -8,98 +8,98 @@
   "markets": {
     "taiwan": {
       "name": "台灣政府公債",
-      "data_date": "2026-12-10",
+      "data_date": "2026-12-11",
       "source": "https://www.tpex.org.tw/zh-tw/bond/info/statistics-gb/day/yield.html",
-      "download": "https://www.tpex.org.tw/storage/bond_zone/tradeinfo/govbond/2026/202612/Curve.20261210-C.xls",
+      "download": "https://www.tpex.org.tw/storage/bond_zone/tradeinfo/govbond/2026/202612/Curve.20261211-C.xls",
       "yields": [
         {
           "tenor": "2Y",
           "tenor_months": 24,
           "yield": 1.4825,
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "tenor": "5Y",
           "tenor_months": 60,
           "yield": 1.735,
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "tenor": "10Y",
           "tenor_months": 120,
           "yield": 1.8761,
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "tenor": "20Y",
           "tenor_months": 240,
           "yield": 2.0682,
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         },
         {
           "tenor": "30Y",
           "tenor_months": 360,
           "yield": 2.2506,
-          "source_date": "2026-12-10"
+          "source_date": "2026-12-11"
         }
       ],
       "spread_10y_2y": 0.3936
     },
     "united_states": {
       "name": "美國政府公債",
-      "data_date": "2026-12-09",
+      "data_date": "2026-12-10",
       "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/pages/xml",
       "yields": [
         {
           "tenor": "3M",
           "tenor_months": 3,
-          "yield": 4.38,
-          "source_date": "2026-12-09"
+          "yield": 4.36,
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "6M",
           "tenor_months": 6,
           "yield": 4.54,
-          "source_date": "2026-12-09"
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "1Y",
           "tenor_months": 12,
           "yield": 4.7,
-          "source_date": "2026-12-09"
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "2Y",
           "tenor_months": 24,
           "yield": 4.78,
-          "source_date": "2026-12-09"
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "5Y",
           "tenor_months": 60,
           "yield": 4.78,
-          "source_date": "2026-12-09"
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "10Y",
           "tenor_months": 120,
-          "yield": 4.92,
-          "source_date": "2026-12-09"
+          "yield": 4.93,
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "20Y",
           "tenor_months": 240,
           "yield": 5.35,
-          "source_date": "2026-12-09"
+          "source_date": "2026-12-10"
         },
         {
           "tenor": "30Y",
           "tenor_months": 360,
-          "yield": 5.31,
-          "source_date": "2026-12-09"
+          "yield": 5.3,
+          "source_date": "2026-12-10"
         }
       ],
-      "spread_10y_2y": 0.14
+      "spread_10y_2y": 0.15
     }
   }
 }

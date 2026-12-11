@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T14:08:48.125013Z",
+  "updated_at": "2026-12-11T14:45:05.039703Z",
   "provider": "Yahoo",
   "dataset": "avgo_stock",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-09",
+        "trade_date": "2026-12-10",
         "metadata": {
           "symbol": "AVGO",
           "security_name": "Broadcom Inc.",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/AVGO/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/AVGO"
         },
-        "open": 311.56,
-        "high": 318.05,
-        "low": 306.69,
-        "close": 316.37,
-        "previous_close": 312.04,
-        "change": 4.33,
-        "change_percent": 1.3876,
-        "volume": 36999500
+        "open": 323.92,
+        "high": 345.7,
+        "low": 322.03,
+        "close": 322.66,
+        "previous_close": 316.37,
+        "change": 6.29,
+        "change_percent": 1.9882,
+        "volume": 56953700
       }
     ]
   }

@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-10T14:08:42.363753Z",
+  "updated_at": "2026-12-11T14:44:45.346316Z",
   "provider": "TAIFEX",
   "dataset": "night_futures",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-10",
+        "trade_date": "2026-12-11",
         "metadata": {
           "market": "TAIFEX",
           "product_name": "臺股期貨",
@@ -19,13 +19,13 @@
           "change_basis": "previous_regular_session_settlement_price",
           "source": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"
         },
-        "open": 38669,
-        "high": 39702,
-        "low": 38527,
-        "close": 39695,
-        "change": 1071,
-        "change_percent": 2.77,
-        "volume": 48538
+        "open": 39017,
+        "high": 39433,
+        "low": 37650,
+        "close": 37695,
+        "change": -1273,
+        "change_percent": -3.27,
+        "volume": 55421
       }
     ]
   }
