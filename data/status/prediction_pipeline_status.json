@@ -1,7 +1,8 @@
 {
-  "checked_at": "2026-12-11T14:46:05.320036+00:00",
-  "status": "skipped",
-  "ready": false,
-  "reason": "required_market_provider_failed",
+  "checked_at": "2026-12-12T14:35:32.136858+00:00",
+  "status": "ready",
+  "ready": true,
+  "reason": null,
+  "feature_date": "2026-12-11",
   "feature_count": 15
 }

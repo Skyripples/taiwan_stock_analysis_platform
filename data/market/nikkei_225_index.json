@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T14:45:06.169692Z",
+  "updated_at": "2026-12-12T14:33:29.007069Z",
   "provider": "Yahoo",
   "dataset": "nikkei_225_index",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 59814.0391,
         "change": -2249.4297,
         "change_percent": -3.7607,
-        "volume": 0
+        "volume": 191100000
       }
     ]
   }

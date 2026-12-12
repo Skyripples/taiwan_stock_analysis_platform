@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T14:43:57.396524+00:00",
-  "fetched_at": "2026-12-11T14:43:57.396524+00:00",
+  "updated_at": "2026-12-12T14:32:21.513805+00:00",
+  "fetched_at": "2026-12-12T14:32:21.513805+00:00",
   "data_date": "2026-12-11",
   "provider": "TWSE / TPEx",
   "dataset": "taiwan_etf_comparison",
@@ -27,12 +27,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.21,
-      "data_date": "2026-12-10",
+      "price": 10.28,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.7028,
-        "3m": -24.2568,
-        "6m": -19.1198,
+        "1m": -20.8622,
+        "3m": -30.5405,
+        "6m": -25.8297,
         "1y": null
       },
       "return_base_dates": {
@@ -54,12 +54,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.23,
-      "data_date": "2026-12-10",
+      "price": 10.68,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.6444,
-        "3m": -20.1848,
-        "6m": -15.3092,
+        "1m": -15.9717,
+        "3m": -24.0938,
+        "6m": -19.457,
         "1y": null
       },
       "return_base_dates": {
@@ -81,12 +81,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.48,
-      "data_date": "2026-12-10",
+      "price": 8.19,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.1454,
-        "3m": -10.3594,
-        "6m": -9.9788,
+        "1m": -8.3893,
+        "3m": -13.4249,
+        "6m": -13.0573,
         "1y": null
       },
       "return_base_dates": {
@@ -108,12 +108,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.96,
-      "data_date": "2026-12-10",
+      "price": 7.37,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.3841,
-        "3m": -21.7306,
-        "6m": -20.3203,
+        "1m": -19.8041,
+        "3m": -27.532,
+        "6m": -26.2262,
         "1y": null
       },
       "return_base_dates": {
@@ -135,12 +135,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.83,
-      "data_date": "2026-12-10",
+      "price": 7.35,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.0,
-        "3m": -20.2648,
-        "6m": -18.0105,
+        "1m": -15.5172,
+        "3m": -25.1527,
+        "6m": -23.0366,
         "1y": null
       },
       "return_base_dates": {
@@ -162,12 +162,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.45,
-      "data_date": "2026-12-10",
+      "price": 5.92,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -15.2431,
-        "3m": -24.9127,
-        "6m": -27.6094,
+        "1m": -22.2076,
+        "3m": -31.0827,
+        "6m": -33.5578,
         "1y": null
       },
       "return_base_dates": {
@@ -189,12 +189,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.56,
-      "data_date": "2026-12-10",
+      "price": 6.05,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -17.5879,
-        "3m": -30.5085,
-        "6m": -31.9502,
+        "1m": -23.995,
+        "3m": -35.911,
+        "6m": -37.2407,
         "1y": null
       },
       "return_base_dates": {
@@ -216,11 +216,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.27,
-      "data_date": "2026-12-10",
+      "price": 6.65,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.5711,
-        "3m": -23.8743,
+        "1m": -21.8566,
+        "3m": -30.3665,
         "6m": null,
         "1y": null
       },
@@ -243,11 +243,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.45,
-      "data_date": "2026-12-10",
+      "price": 6.93,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.6621,
-        "3m": -27.3879,
+        "1m": -20.6186,
+        "3m": -32.4561,
         "6m": null,
         "1y": null
       },
@@ -270,11 +270,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.92,
-      "data_date": "2026-12-10",
+      "price": 6.62,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.3956,
-        "3m": -28.1412,
+        "1m": -15.2369,
+        "3m": -31.2565,
         "6m": null,
         "1y": null
       },
@@ -297,11 +297,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.91,
-      "data_date": "2026-12-10",
+      "price": 9.16,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.3832,
-        "3m": -16.3007,
+        "1m": -14.3925,
+        "3m": -22.6351,
         "6m": null,
         "1y": null
       },
@@ -351,10 +351,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.08,
-      "data_date": "2026-12-10",
+      "price": 6.62,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.2677,
+        "1m": -17.9678,
         "3m": null,
         "6m": null,
         "1y": null
@@ -378,10 +378,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.29,
-      "data_date": "2026-12-10",
+      "price": 8.52,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.2989,
+        "1m": -21.4022,
         "3m": null,
         "6m": null,
         "1y": null
@@ -405,10 +405,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.06,
-      "data_date": "2026-12-10",
+      "price": 6.44,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -15.8522,
+        "1m": -23.242,
         "3m": null,
         "6m": null,
         "1y": null
@@ -432,10 +432,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.93,
-      "data_date": "2026-12-10",
+      "price": 7.26,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -17.0502,
+        "1m": -24.0586,
         "3m": null,
         "6m": null,
         "1y": null
@@ -459,10 +459,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.5,
-      "data_date": "2026-12-10",
+      "price": 7.74,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -18.3477,
+        "1m": -25.6484,
         "3m": null,
         "6m": null,
         "1y": null
@@ -486,8 +486,8 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.42,
-      "data_date": "2026-12-10",
+      "price": 9.51,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -513,8 +513,8 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.26,
-      "data_date": "2026-12-10",
+      "price": 9.54,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -540,8 +540,8 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.91,
-      "data_date": "2026-12-10",
+      "price": 9.59,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -567,8 +567,62 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.03,
-      "data_date": "2026-12-10",
+      "price": 9.77,
+      "data_date": "2026-12-11",
+      "returns": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "source": "TWSE"
+    },
+    {
+      "symbol": "00423A",
+      "fund_code": "00423A",
+      "name": "主動聯博全球高息",
+      "market": "TWSE",
+      "category": "上市 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.71,
+      "data_date": "2026-12-11",
+      "returns": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "source": "TWSE"
+    },
+    {
+      "symbol": "00425A",
+      "fund_code": "00425A",
+      "name": "主動聯博未來龍頭",
+      "market": "TWSE",
+      "category": "上市 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.65,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -594,13 +648,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 91.1,
-      "data_date": "2026-12-10",
+      "price": 86.15,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.7248,
-        "3m": -15.4132,
-        "6m": -8.7631,
-        "1y": 43.8043
+        "1m": -16.5213,
+        "3m": -20.0093,
+        "6m": -13.7206,
+        "1y": 35.9905
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -621,13 +675,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 115.45,
-      "data_date": "2026-12-10",
+      "price": 110.15,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.8754,
-        "3m": -20.2418,
-        "6m": -15.545,
-        "1y": 27.7102
+        "1m": -17.8292,
+        "3m": -23.9033,
+        "6m": -19.4221,
+        "1y": 21.8473
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -648,13 +702,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 52.8,
-      "data_date": "2026-12-10",
+      "price": 49.72,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.7794,
-        "3m": -15.5875,
-        "6m": -9.2003,
-        "1y": 44.4596
+        "1m": -16.9256,
+        "3m": -20.5116,
+        "6m": -14.497,
+        "1y": 36.0328
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -675,13 +729,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 24.88,
-      "data_date": "2026-12-10",
+      "price": 23.4,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -88.9912,
-        "3m": -89.6828,
-        "6m": -89.0733,
-        "1y": -81.8129
+        "1m": -89.646,
+        "3m": -90.2965,
+        "6m": -89.7233,
+        "1y": -82.8947
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -702,13 +756,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 40.14,
-      "data_date": "2026-12-10",
+      "price": 39.11,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -20.5935,
-        "3m": -18.6131,
-        "6m": 1.2103,
-        "1y": 31.8227
+        "1m": -22.6311,
+        "3m": -20.7015,
+        "6m": -1.3868,
+        "1y": 28.4401
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -729,13 +783,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 46.84,
-      "data_date": "2026-12-10",
+      "price": 45.0,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.8721,
-        "3m": -15.2984,
-        "6m": -5.5455,
-        "1y": 28.9293
+        "1m": -15.334,
+        "3m": -18.6257,
+        "6m": -9.2559,
+        "1y": 23.8646
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -756,13 +810,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 272.8,
-      "data_date": "2026-12-10",
+      "price": 258.65,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.6891,
-        "3m": -15.0817,
-        "6m": -7.6194,
-        "1y": 47.3798
+        "1m": -15.3217,
+        "3m": -19.4864,
+        "6m": -12.4111,
+        "1y": 39.7353
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -783,13 +837,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.23,
-      "data_date": "2026-12-10",
+      "price": 22.15,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.0681,
-        "3m": -7.0652,
-        "6m": -8.4054,
-        "1y": -1.2
+        "1m": -1.4241,
+        "3m": -7.3997,
+        "6m": -8.7351,
+        "1y": -1.5556
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -837,13 +891,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 165.85,
-      "data_date": "2026-12-10",
+      "price": 156.2,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.8094,
-        "3m": -15.4904,
-        "6m": -8.3955,
-        "1y": 43.5931
+        "1m": -15.9989,
+        "3m": -20.4076,
+        "6m": -13.7255,
+        "1y": 35.2381
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -864,13 +918,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 196.95,
-      "data_date": "2026-12-10",
+      "price": 185.45,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.7612,
-        "3m": -15.1626,
-        "6m": -8.8194,
-        "1y": 38.6972
+        "1m": -15.9719,
+        "3m": -20.1163,
+        "6m": -14.1435,
+        "1y": 30.5986
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -891,13 +945,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 39.52,
-      "data_date": "2026-12-10",
+      "price": 39.33,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 1.5416,
-        "3m": -0.3279,
-        "6m": -1.1011,
-        "1y": 3.5639
+        "1m": 1.0534,
+        "3m": -0.8071,
+        "6m": -1.5766,
+        "1y": 3.066
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -918,13 +972,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 37.94,
-      "data_date": "2026-12-10",
+      "price": 37.83,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 2.099,
-        "3m": 2.3745,
-        "6m": 4.7777,
-        "1y": 6.1259
+        "1m": 1.803,
+        "3m": 2.0777,
+        "6m": 4.4739,
+        "1y": 5.8182
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -945,13 +999,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.7,
-      "data_date": "2026-12-10",
+      "price": 29.53,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.967,
-        "3m": -6.3387,
-        "6m": -9.0631,
-        "1y": -0.4692
+        "1m": -1.5338,
+        "3m": -6.8748,
+        "6m": -9.5836,
+        "1y": -1.0389
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -972,13 +1026,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 205.65,
-      "data_date": "2026-12-10",
+      "price": 193.7,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.0811,
-        "3m": -16.4364,
-        "6m": -10.974,
-        "1y": 42.1216
+        "1m": -18.1319,
+        "3m": -21.2922,
+        "6m": -16.1472,
+        "1y": 33.8632
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -999,13 +1053,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 24.57,
-      "data_date": "2026-12-10",
+      "price": 21.6,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -24.4697,
-        "3m": -31.7121,
-        "6m": -26.0608,
-        "1y": -92.8367
+        "1m": -33.5998,
+        "3m": -39.9666,
+        "6m": -34.9985,
+        "1y": -93.7026
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1026,13 +1080,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.27,
-      "data_date": "2026-12-10",
+      "price": 11.99,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 9.8441,
-        "3m": 13.7235,
-        "6m": 4.0628,
-        "1y": -33.5103
+        "1m": 16.8616,
+        "3m": 20.9889,
+        "6m": 10.711,
+        "1y": -29.2625
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1053,13 +1107,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 38.6,
-      "data_date": "2026-12-10",
+      "price": 38.44,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.6561,
-        "3m": -18.2203,
-        "6m": -22.2714,
-        "1y": -20.8692
+        "1m": -2.0637,
+        "3m": -18.5593,
+        "6m": -22.5936,
+        "1y": -21.1972
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1080,13 +1134,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 3.47,
-      "data_date": "2026-12-10",
+      "price": 3.48,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.5797,
-        "3m": 10.1587,
-        "6m": 10.5096,
-        "1y": 6.7692
+        "1m": 0.8696,
+        "3m": 10.4762,
+        "6m": 10.828,
+        "1y": 7.0769
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1107,13 +1161,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 38.88,
-      "data_date": "2026-12-10",
+      "price": 37.34,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.6731,
-        "3m": -13.1367,
-        "6m": -8.7752,
-        "1y": -13.9823
+        "1m": -10.3697,
+        "3m": -16.5773,
+        "6m": -12.3885,
+        "1y": -17.3894
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1134,13 +1188,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 25.13,
-      "data_date": "2026-12-10",
+      "price": 25.03,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.946,
-        "3m": -7.3719,
-        "6m": -11.2014,
-        "1y": -4.8106
+        "1m": -1.3402,
+        "3m": -7.7405,
+        "6m": -11.5548,
+        "1y": -5.1894
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1161,13 +1215,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.66,
-      "data_date": "2026-12-10",
+      "price": 7.57,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.5195,
-        "3m": -10.8265,
-        "6m": -13.2503,
-        "1y": -10.0939
+        "1m": -1.6883,
+        "3m": -11.8743,
+        "6m": -14.2695,
+        "1y": -11.1502
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1188,13 +1242,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 16.17,
-      "data_date": "2026-12-10",
+      "price": 16.08,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.3423,
-        "3m": -16.7353,
-        "6m": -21.2372,
-        "1y": -19.0691
+        "1m": -1.8914,
+        "3m": -17.1988,
+        "6m": -21.6756,
+        "1y": -19.5195
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1216,7 +1270,7 @@
       "expense_ratio": null,
       "management_fee": null,
       "price": 7.54,
-      "data_date": "2026-12-10",
+      "data_date": "2026-12-11",
       "returns": {
         "1m": 1.0724,
         "3m": 12.3696,
@@ -1242,13 +1296,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.01,
-      "data_date": "2026-12-10",
+      "price": 12.83,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.8281,
-        "3m": -18.1761,
-        "6m": -25.9112,
-        "1y": -13.4398
+        "1m": -6.1448,
+        "3m": -19.3082,
+        "6m": -26.9362,
+        "1y": -14.6374
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1269,13 +1323,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 96.95,
-      "data_date": "2026-12-10",
+      "price": 91.7,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.4157,
-        "3m": -6.2832,
-        "6m": 1.4121,
-        "1y": 28.7517
+        "1m": -7.7001,
+        "3m": -11.3581,
+        "6m": -4.0795,
+        "1y": 21.7795
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1296,13 +1350,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 3.81,
-      "data_date": "2026-12-10",
+      "price": 3.91,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 1.3298,
-        "3m": 1.6,
-        "6m": -3.7879,
-        "1y": -18.2403
+        "1m": 3.9894,
+        "3m": 4.2667,
+        "6m": -1.2626,
+        "1y": -16.0944
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1323,13 +1377,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.35,
-      "data_date": "2026-12-10",
+      "price": 28.57,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.3586,
-        "3m": -12.3619,
-        "6m": 0.9285,
-        "1y": 91.9555
+        "1m": -5.9269,
+        "3m": -14.691,
+        "6m": -1.7538,
+        "1y": 86.8542
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1350,13 +1404,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.4,
-      "data_date": "2026-12-10",
+      "price": 15.18,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.3478,
-        "3m": -13.7255,
-        "6m": -19.7499,
-        "1y": -5.1724
+        "1m": -5.7143,
+        "3m": -14.958,
+        "6m": -20.8963,
+        "1y": -6.5271
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1377,13 +1431,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 55.35,
-      "data_date": "2026-12-10",
+      "price": 53.85,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.8065,
-        "3m": -2.7241,
-        "6m": 2.6902,
-        "1y": 17.766
+        "1m": -3.4946,
+        "3m": -5.3603,
+        "6m": -0.0928,
+        "1y": 14.5745
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1404,13 +1458,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 75.1,
-      "data_date": "2026-12-10",
+      "price": 73.25,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.0868,
-        "3m": -0.9888,
-        "6m": 3.2302,
-        "1y": 12.3411
+        "1m": -6.4496,
+        "3m": -3.4278,
+        "6m": 0.6873,
+        "1y": 9.5737
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1431,13 +1485,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 123.15,
-      "data_date": "2026-12-10",
+      "price": 116.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -9.5151,
-        "3m": -8.6424,
-        "6m": -3.6385,
-        "1y": 6.5311
+        "1m": -14.2175,
+        "3m": -13.3902,
+        "6m": -8.6463,
+        "1y": 0.9948
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1458,13 +1512,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 4.21,
-      "data_date": "2026-12-10",
+      "price": 4.31,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 5.25,
-        "3m": 6.3131,
-        "6m": 2.6829,
-        "1y": -3.6613
+        "1m": 7.75,
+        "3m": 8.8384,
+        "6m": 5.122,
+        "1y": -1.373
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1485,13 +1539,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.59,
-      "data_date": "2026-12-10",
+      "price": 13.36,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.9029,
-        "3m": -16.3177,
-        "6m": -11.7532,
-        "1y": -21.4905
+        "1m": -16.3431,
+        "3m": -17.734,
+        "6m": -13.2468,
+        "1y": -22.8192
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1512,13 +1566,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 5.8,
-      "data_date": "2026-12-10",
+      "price": 5.85,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 8.209,
-        "3m": 9.6408,
-        "6m": 5.0725,
-        "1y": 8.209
+        "1m": 9.1418,
+        "3m": 10.586,
+        "6m": 5.9783,
+        "1y": 9.1418
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1539,13 +1593,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 37.63,
-      "data_date": "2026-12-10",
+      "price": 37.34,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 3.6068,
-        "3m": 18.1105,
-        "6m": 19.1577,
-        "1y": 1.9783
+        "1m": 2.8084,
+        "3m": 17.2003,
+        "6m": 18.2394,
+        "1y": 1.1924
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1566,13 +1620,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 52.6,
-      "data_date": "2026-12-10",
+      "price": 51.7,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 3.3399,
-        "3m": 22.0418,
-        "6m": 21.9286,
-        "1y": -8.2825
+        "1m": 1.5717,
+        "3m": 19.9536,
+        "6m": 19.8424,
+        "1y": -9.8518
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1593,13 +1647,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.38,
-      "data_date": "2026-12-10",
+      "price": 6.42,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.2384,
-        "3m": -8.7268,
-        "6m": -9.5035,
-        "1y": 1.4308
+        "1m": -0.6192,
+        "3m": -8.1545,
+        "6m": -8.9362,
+        "1y": 2.0668
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1620,13 +1674,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 26.78,
-      "data_date": "2026-12-10",
+      "price": 26.65,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.2628,
-        "3m": -18.3288,
-        "6m": -22.7797,
-        "1y": -21.3278
+        "1m": -2.7372,
+        "3m": -18.7252,
+        "6m": -23.1546,
+        "1y": -21.7098
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1647,13 +1701,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.63,
-      "data_date": "2026-12-10",
+      "price": 6.66,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.1511,
-        "3m": 11.8044,
-        "6m": 11.6162,
-        "1y": 8.3333
+        "1m": 0.6042,
+        "3m": 12.3103,
+        "6m": 12.1212,
+        "1y": 8.8235
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1674,13 +1728,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 71.2,
-      "data_date": "2026-12-10",
+      "price": 69.05,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.7322,
-        "3m": -6.0066,
-        "6m": -5.1931,
-        "1y": 20.8829
+        "1m": -5.6694,
+        "3m": -8.8449,
+        "6m": -8.0559,
+        "1y": 17.2326
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1701,13 +1755,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 21.63,
-      "data_date": "2026-12-10",
+      "price": 20.94,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.048,
-        "3m": -9.3462,
-        "6m": -8.4638,
-        "1y": 14.505
+        "1m": -6.1407,
+        "3m": -12.2381,
+        "6m": -11.3838,
+        "1y": 10.8523
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1728,13 +1782,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 45.3,
-      "data_date": "2026-12-10",
+      "price": 43.74,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.7897,
-        "3m": -1.1996,
-        "6m": 3.1656,
-        "1y": 9.3675
+        "1m": -6.1373,
+        "3m": -4.602,
+        "6m": -0.3872,
+        "1y": 5.6012
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1755,13 +1809,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 77.7,
-      "data_date": "2026-12-10",
+      "price": 75.0,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.1411,
-        "3m": -6.1594,
-        "6m": -6.2161,
-        "1y": 20.5586
+        "1m": -5.5416,
+        "3m": -9.4203,
+        "6m": -9.475,
+        "1y": 16.3693
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1782,13 +1836,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.53,
-      "data_date": "2026-12-10",
+      "price": 21.85,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
-        "3m": -80.9713,
-        "6m": -80.7518,
-        "1y": -77.9765
+        "3m": -81.5456,
+        "6m": -81.3328,
+        "1y": -78.6413
       },
       "return_base_dates": {
         "1m": null,
@@ -1809,13 +1863,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 69.4,
-      "data_date": "2026-12-10",
+      "price": 60.45,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -24.688,
-        "3m": -32.9792,
-        "6m": -28.1945,
-        "1y": 55.0145
+        "1m": -34.4004,
+        "3m": -41.6224,
+        "6m": -37.4547,
+        "1y": 35.0235
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1836,13 +1890,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 1.81,
-      "data_date": "2026-12-10",
+      "price": 1.93,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 9.0361,
-        "3m": 13.125,
-        "6m": 4.023,
-        "1y": -34.1818
+        "1m": 16.2651,
+        "3m": 20.625,
+        "6m": 10.9195,
+        "1y": -29.8182
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1863,13 +1917,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.65,
-      "data_date": "2026-12-10",
+      "price": 7.6,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.8107,
-        "3m": -14.5251,
-        "6m": -14.1414,
-        "1y": -28.9694
+        "1m": -15.3675,
+        "3m": -15.0838,
+        "6m": -14.7026,
+        "1y": -29.4336
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1890,13 +1944,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.15,
-      "data_date": "2026-12-10",
+      "price": 10.06,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 9.493,
-        "3m": 9.7297,
-        "6m": 7.7495,
-        "1y": 14.3018
+        "1m": 8.5221,
+        "3m": 8.7568,
+        "6m": 6.7941,
+        "1y": 13.2883
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1917,13 +1971,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 60.9,
-      "data_date": "2026-12-10",
+      "price": 59.3,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.9482,
-        "3m": 0.6612,
-        "6m": 4.8193,
-        "1y": 11.7431
+        "1m": -5.498,
+        "3m": -1.9835,
+        "6m": 2.0654,
+        "1y": 8.8073
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1944,13 +1998,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.57,
-      "data_date": "2026-12-10",
+      "price": 18.02,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.7239,
-        "3m": -2.5708,
-        "6m": 1.6977,
-        "1y": 5.812
+        "1m": -5.605,
+        "3m": -5.4565,
+        "6m": -1.3143,
+        "1y": 2.6781
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1971,13 +2025,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 5.59,
-      "data_date": "2026-12-10",
+      "price": 5.73,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 4.0968,
-        "3m": 5.8712,
-        "6m": 2.0073,
-        "1y": -2.6132
+        "1m": 6.7039,
+        "3m": 8.5227,
+        "6m": 4.562,
+        "1y": -0.1742
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -1998,13 +2052,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 155.25,
-      "data_date": "2026-12-10",
+      "price": 146.0,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.0895,
-        "3m": -20.0566,
-        "6m": -21.0125,
-        "1y": -5.7663
+        "1m": -17.3273,
+        "3m": -24.8198,
+        "6m": -25.7186,
+        "1y": -11.3809
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2025,13 +2079,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 2.67,
-      "data_date": "2026-12-10",
+      "price": 2.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 5.5336,
-        "3m": 8.5366,
-        "6m": 5.9524,
-        "1y": -6.3158
+        "1m": 8.6957,
+        "3m": 11.7886,
+        "6m": 9.127,
+        "1y": -3.5088
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2052,13 +2106,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.35,
-      "data_date": "2026-12-10",
+      "price": 11.67,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 2.9946,
-        "3m": 12.8231,
-        "6m": -10.0634,
-        "1y": -59.7089
+        "1m": 5.8984,
+        "3m": 16.004,
+        "6m": -7.5277,
+        "1y": -58.5729
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2079,13 +2133,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 32.23,
-      "data_date": "2026-12-10",
+      "price": 33.51,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 6.5102,
-        "3m": 14.2098,
-        "6m": 6.6159,
-        "1y": 431.8482
+        "1m": 10.7403,
+        "3m": 18.7456,
+        "6m": 10.8501,
+        "1y": 452.9703
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2106,13 +2160,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 208.6,
-      "data_date": "2026-12-10",
+      "price": 181.25,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -25.1256,
-        "3m": -33.5033,
-        "6m": -28.7081,
-        "1y": 53.2697
+        "1m": -34.9426,
+        "3m": -42.2219,
+        "6m": -38.0554,
+        "1y": 33.1741
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2133,13 +2187,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.21,
-      "data_date": "2026-12-10",
+      "price": 6.59,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 9.5238,
-        "3m": 13.5283,
-        "6m": 4.1946,
-        "1y": -33.3691
+        "1m": 16.2257,
+        "3m": 20.4753,
+        "6m": 10.5705,
+        "1y": -29.2918
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2160,13 +2214,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 48.52,
-      "data_date": "2026-12-10",
+      "price": 47.22,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 3.7195,
-        "3m": 15.1673,
-        "6m": 37.1396,
-        "1y": 42.0375
+        "1m": 0.9406,
+        "3m": 12.0817,
+        "6m": 33.4652,
+        "1y": 38.2319
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2214,13 +2268,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.32,
-      "data_date": "2026-12-10",
+      "price": 6.44,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 1.12,
-        "3m": 2.1002,
-        "6m": -7.3314,
-        "1y": -14.479
+        "1m": 3.04,
+        "3m": 4.0388,
+        "6m": -5.5718,
+        "1y": -12.8552
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2241,13 +2295,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.11,
-      "data_date": "2026-12-10",
+      "price": 21.89,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.763,
-        "3m": -0.0452,
-        "6m": 4.0471,
-        "1y": 7.5912
+        "1m": -1.7504,
+        "3m": -1.0398,
+        "6m": 3.0118,
+        "1y": 6.5207
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2268,13 +2322,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 21.63,
-      "data_date": "2026-12-10",
+      "price": 21.9,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
-        "3m": 6.0814,
+        "3m": 7.4056,
         "6m": null,
-        "1y": 7.0792
+        "1y": 8.4158
       },
       "return_base_dates": {
         "1m": null,
@@ -2295,13 +2349,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 23.92,
-      "data_date": "2026-12-10",
+      "price": 24.38,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 5.2817,
-        "3m": 12.4589,
-        "6m": 11.1524,
-        "1y": 14.8344
+        "1m": 7.3063,
+        "3m": 14.6215,
+        "6m": 13.29,
+        "1y": 17.0427
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2322,13 +2376,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 14.4,
-      "data_date": "2026-12-10",
+      "price": 14.23,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.1739,
-        "3m": -5.4498,
+        "1m": -3.3288,
+        "3m": -6.566,
         "6m": null,
-        "1y": -7.7514
+        "1y": -8.8405
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2349,13 +2403,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.01,
-      "data_date": "2026-12-10",
+      "price": 6.98,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -24.0038,
-        "3m": -32.348,
-        "6m": -96.9688,
-        "1y": -93.4398
+        "1m": -33.7761,
+        "3m": -41.0473,
+        "6m": -97.3586,
+        "1y": -94.2834
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2376,13 +2430,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 1.12,
-      "data_date": "2026-12-10",
+      "price": 1.18,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 10.8911,
-        "3m": 15.4639,
-        "6m": 4.6729,
-        "1y": -33.3333
+        "1m": 16.8317,
+        "3m": 21.6495,
+        "6m": 10.2804,
+        "1y": -29.7619
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2457,13 +2511,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.32,
-      "data_date": "2026-12-10",
+      "price": 6.42,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 1.4446,
-        "3m": 2.4311,
-        "6m": -7.0588,
-        "1y": -14.2469
+        "1m": 3.0498,
+        "3m": 4.0519,
+        "6m": -5.5882,
+        "1y": -12.8901
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2484,13 +2538,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 23.24,
-      "data_date": "2026-12-10",
+      "price": 23.06,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.5988,
-        "3m": 0.3888,
-        "6m": 4.7319,
-        "1y": 8.9035
+        "1m": -1.3687,
+        "3m": -0.3888,
+        "6m": 3.9207,
+        "1y": 8.06
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2511,13 +2565,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 61.6,
-      "data_date": "2026-12-10",
+      "price": 57.6,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.9064,
-        "3m": -21.3282,
-        "6m": -19.3717,
-        "1y": 42.0992
+        "1m": -19.4969,
+        "3m": -26.4368,
+        "6m": -24.6073,
+        "1y": 32.872
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2538,13 +2592,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 77.5,
-      "data_date": "2026-12-10",
+      "price": 73.0,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.4562,
-        "3m": -15.9436,
-        "6m": -10.817,
-        "1y": 39.1382
+        "1m": -18.4813,
+        "3m": -20.8243,
+        "6m": -15.9954,
+        "1y": 31.0592
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2565,13 +2619,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 23.14,
-      "data_date": "2026-12-10",
+      "price": 22.88,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 4.2812,
-        "3m": -3.5833,
-        "6m": 11.0365,
-        "1y": 10.3481
+        "1m": 3.1095,
+        "3m": -4.6667,
+        "6m": 9.7889,
+        "1y": 9.1082
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2700,13 +2754,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 16.23,
-      "data_date": "2026-12-10",
+      "price": 16.28,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.574,
-        "3m": -3.5651,
-        "6m": -2.0519,
-        "1y": -10.3315
+        "1m": -7.2893,
+        "3m": -3.268,
+        "6m": -1.7502,
+        "1y": -10.0552
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2727,13 +2781,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 39.07,
-      "data_date": "2026-12-10",
+      "price": 38.57,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.7419,
-        "3m": -4.4042,
-        "6m": 7.6605,
-        "1y": 39.0886
+        "1m": -6.9481,
+        "3m": -5.6276,
+        "6m": 6.2827,
+        "1y": 37.3087
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2754,13 +2808,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 25.9,
-      "data_date": "2026-12-10",
+      "price": 25.52,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.6998,
-        "3m": 6.6722,
-        "6m": 6.1475,
-        "1y": 13.6962
+        "1m": -0.7776,
+        "3m": 5.1071,
+        "6m": 4.5902,
+        "1y": 12.0281
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2782,7 +2836,7 @@
       "expense_ratio": null,
       "management_fee": null,
       "price": 17.55,
-      "data_date": "2026-12-10",
+      "data_date": "2026-12-11",
       "returns": {
         "1m": -7.7772,
         "3m": -6.7977,
@@ -2808,19 +2862,46 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.27,
-      "data_date": "2026-12-10",
+      "price": 18.13,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.1283,
-        "3m": -9.0592,
-        "6m": -3.4355,
-        "1y": -12.2478
+        "1m": -3.8706,
+        "3m": -9.7561,
+        "6m": -4.1755,
+        "1y": -12.9203
       },
       "return_base_dates": {
         "1m": "2026-11-11",
         "3m": "2026-09-11",
         "6m": "2026-06-11",
         "1y": "2025-12-11"
+      },
+      "source": "TWSE"
+    },
+    {
+      "symbol": "00707R",
+      "fund_code": "00707R",
+      "name": "期元大S&P日圓反1",
+      "market": "TWSE",
+      "category": "上市 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 33.02,
+      "data_date": "2026-12-11",
+      "returns": {
+        "1m": null,
+        "3m": 5.664,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": null,
+        "3m": "2026-09-11",
+        "6m": null,
+        "1y": null
       },
       "source": "TWSE"
     },
@@ -2835,13 +2916,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 58.2,
-      "data_date": "2026-12-10",
+      "price": 53.7,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.9053,
-        "3m": -25.7179,
-        "6m": -19.6687,
-        "1y": -32.3649
+        "1m": -20.5621,
+        "3m": -31.4614,
+        "6m": -25.8799,
+        "1y": -37.5944
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2862,13 +2943,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 40.21,
-      "data_date": "2026-12-10",
+      "price": 39.37,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.6156,
-        "3m": 0.525,
-        "6m": 5.3721,
-        "1y": 12.9494
+        "1m": -4.65,
+        "3m": -1.575,
+        "6m": 3.1709,
+        "1y": 10.5899
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2889,13 +2970,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.99,
-      "data_date": "2026-12-10",
+      "price": 18.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.5759,
-        "3m": -0.2626,
-        "6m": -0.1052,
-        "1y": -0.4717
+        "1m": -0.7853,
+        "3m": -0.4727,
+        "6m": -0.3156,
+        "1y": -0.6813
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2916,13 +2997,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.47,
-      "data_date": "2026-12-10",
+      "price": 15.5,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.706,
-        "3m": 0.7818,
-        "6m": -3.8533,
-        "1y": -5.7856
+        "1m": -0.5135,
+        "3m": 0.9772,
+        "6m": -3.6669,
+        "1y": -5.6029
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2943,13 +3024,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.6,
-      "data_date": "2026-12-10",
+      "price": 6.65,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.563,
-        "3m": -21.2411,
-        "6m": -24.7434,
-        "1y": -28.1828
+        "1m": -6.8627,
+        "3m": -20.6444,
+        "6m": -24.1733,
+        "1y": -27.6387
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2970,13 +3051,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 59.9,
-      "data_date": "2026-12-10",
+      "price": 59.1,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.8451,
-        "3m": -6.1864,
-        "6m": 1.1824,
-        "1y": 18.2626
+        "1m": -6.116,
+        "3m": -7.4393,
+        "6m": -0.1689,
+        "1y": 16.6831
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -2997,13 +3078,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.32,
-      "data_date": "2026-12-10",
+      "price": 22.08,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.1077,
-        "3m": 5.5319,
-        "6m": 1.6393,
-        "1y": 12.3867
+        "1m": -2.171,
+        "3m": 4.3972,
+        "6m": 0.5464,
+        "1y": 11.1782
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3024,13 +3105,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 60.35,
-      "data_date": "2026-12-10",
+      "price": 57.5,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.7401,
-        "3m": -14.5789,
-        "6m": 12.5933,
-        "1y": 200.2488
+        "1m": -5.4276,
+        "3m": -18.6129,
+        "6m": 7.2761,
+        "1y": 186.0697
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3051,13 +3132,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.61,
-      "data_date": "2026-12-10",
+      "price": 13.48,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.0627,
-        "3m": -5.7479,
-        "6m": -8.719,
-        "1y": -8.4734
+        "1m": -3.9886,
+        "3m": -6.6482,
+        "6m": -9.5909,
+        "1y": -9.3477
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3294,13 +3375,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 51.95,
-      "data_date": "2026-12-10",
+      "price": 48.91,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.8919,
-        "3m": -24.3263,
-        "6m": -12.9816,
-        "1y": 42.4068
+        "1m": -16.1063,
+        "3m": -28.7546,
+        "6m": -18.0737,
+        "1y": 34.0735
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3321,13 +3402,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 26.2,
-      "data_date": "2026-12-10",
+      "price": 25.28,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.3481,
-        "3m": -7.0922,
-        "6m": -7.0922,
-        "1y": 15.3677
+        "1m": -5.7771,
+        "3m": -10.3546,
+        "6m": -10.3546,
+        "1y": 11.3166
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3348,13 +3429,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 84.9,
-      "data_date": "2026-12-10",
+      "price": 82.5,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.4997,
-        "3m": -13.0123,
-        "6m": -0.7018,
-        "1y": 26.3393
+        "1m": -15.945,
+        "3m": -15.4713,
+        "6m": -3.5088,
+        "1y": 22.7679
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3375,13 +3456,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 54.75,
-      "data_date": "2026-12-10",
+      "price": 49.9,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.4078,
-        "3m": -17.483,
-        "6m": -20.073,
-        "1y": 19.6983
+        "1m": -19.2557,
+        "3m": -24.7928,
+        "6m": -27.1533,
+        "1y": 9.0949
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3429,13 +3510,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 83.8,
-      "data_date": "2026-12-10",
+      "price": 78.05,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.913,
-        "3m": -19.6163,
-        "6m": -19.847,
-        "1y": 69.2587
+        "1m": -15.163,
+        "3m": -25.1319,
+        "6m": -25.3467,
+        "1y": 57.6449
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3456,13 +3537,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.4,
-      "data_date": "2026-12-10",
+      "price": 28.72,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.8296,
-        "3m": -6.548,
-        "6m": -0.339,
-        "1y": 7.5741
+        "1m": -8.0077,
+        "3m": -8.7095,
+        "6m": -2.6441,
+        "1y": 5.086
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3483,13 +3564,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 37.69,
-      "data_date": "2026-12-10",
+      "price": 36.69,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.4129,
-        "3m": -3.5815,
-        "6m": 0.6409,
-        "1y": 3.6864
+        "1m": -6.949,
+        "3m": -6.1397,
+        "6m": -2.0294,
+        "1y": 0.9354
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3510,13 +3591,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 35.95,
-      "data_date": "2026-12-10",
+      "price": 33.42,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.789,
-        "3m": -28.8823,
-        "6m": -29.922,
-        "1y": -29.5788
+        "1m": -19.8561,
+        "3m": -33.8872,
+        "6m": -34.8538,
+        "1y": -34.5348
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3537,13 +3618,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 25.25,
-      "data_date": "2026-12-10",
+      "price": 24.94,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.7582,
-        "3m": -6.8266,
-        "6m": -10.1743,
-        "1y": -1.4826
+        "1m": -0.4789,
+        "3m": -7.9705,
+        "6m": -11.2771,
+        "1y": -2.6922
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3726,13 +3807,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 20.64,
-      "data_date": "2026-12-10",
+      "price": 20.46,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.9144,
-        "3m": -7.1942,
-        "6m": -8.0214,
-        "1y": -20.6764
+        "1m": -9.7087,
+        "3m": -8.0036,
+        "6m": -8.8235,
+        "1y": -21.3682
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3753,13 +3834,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 7.05,
-      "data_date": "2026-12-10",
+      "price": 6.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.7521,
-        "3m": -20.339,
-        "6m": -22.6125,
-        "1y": -42.449
+        "1m": -15.9613,
+        "3m": -21.4689,
+        "6m": -23.7102,
+        "1y": -43.2653
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3861,13 +3942,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 128.1,
-      "data_date": "2026-12-10",
+      "price": 124.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.2515,
-        "3m": -6.6327,
-        "6m": 2.3572,
-        "1y": 5.5189
+        "1m": -7.5814,
+        "3m": -8.9286,
+        "6m": -0.1598,
+        "1y": 2.9242
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -3996,13 +4077,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 92.45,
-      "data_date": "2026-12-10",
+      "price": 88.7,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.3183,
-        "3m": -18.4744,
-        "6m": -15.9545,
-        "1y": 9.6028
+        "1m": -11.0777,
+        "3m": -21.7813,
+        "6m": -19.3636,
+        "1y": 5.1571
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4023,13 +4104,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.14,
-      "data_date": "2026-12-10",
+      "price": 28.36,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.5713,
-        "3m": -14.87,
-        "6m": -12.5975,
-        "1y": -0.8169
+        "1m": -14.9115,
+        "3m": -17.1487,
+        "6m": -14.937,
+        "1y": -3.4717
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4104,13 +4185,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 56.4,
-      "data_date": "2026-12-10",
+      "price": 54.45,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.3691,
-        "3m": -16.568,
-        "6m": -12.963,
-        "1y": -3.5897
+        "1m": -8.6409,
+        "3m": -19.4527,
+        "6m": -15.9722,
+        "1y": -6.9231
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4131,13 +4212,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 14.72,
-      "data_date": "2026-12-10",
+      "price": 14.6,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.2081,
-        "3m": -2.452,
-        "6m": -6.4209,
-        "1y": -7.8849
+        "1m": -2.0134,
+        "3m": -3.2472,
+        "6m": -7.1837,
+        "1y": -8.6358
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4212,13 +4293,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 31.62,
-      "data_date": "2026-12-10",
+      "price": 31.82,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.0632,
-        "3m": 4.2532,
-        "6m": -1.6485,
-        "1y": -3.4504
+        "1m": 0.5689,
+        "3m": 4.9126,
+        "6m": -1.0264,
+        "1y": -2.8397
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4401,13 +4482,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 24.89,
-      "data_date": "2026-12-10",
+      "price": 24.32,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.6387,
-        "3m": -7.2307,
-        "6m": -12.972,
-        "1y": 3.0642
+        "1m": -2.9142,
+        "3m": -9.3552,
+        "6m": -14.965,
+        "1y": 0.7039
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4671,13 +4752,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 66.6,
-      "data_date": "2026-12-10",
+      "price": 63.55,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.495,
-        "3m": -18.1315,
-        "6m": -23.5362,
-        "1y": 12.8814
+        "1m": -15.5482,
+        "3m": -21.8808,
+        "6m": -27.0379,
+        "1y": 7.7119
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4968,13 +5049,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 76.4,
-      "data_date": "2026-12-10",
+      "price": 71.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.6857,
-        "3m": -17.0467,
-        "6m": -11.0594,
-        "1y": 41.4815
+        "1m": -18.0,
+        "3m": -22.0955,
+        "6m": -16.4726,
+        "1y": 32.8704
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -4995,13 +5076,40 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 61.85,
-      "data_date": "2026-12-10",
+      "price": 59.4,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.5725,
-        "3m": -12.0199,
-        "6m": -9.9053,
-        "1y": 10.9417
+        "1m": -9.313,
+        "3m": -15.505,
+        "6m": -13.4741,
+        "1y": 6.5471
+      },
+      "return_base_dates": {
+        "1m": "2026-11-11",
+        "3m": "2026-09-11",
+        "6m": "2026-06-11",
+        "1y": "2025-12-11"
+      },
+      "source": "TWSE"
+    },
+    {
+      "symbol": "00852L",
+      "fund_code": "00852L",
+      "name": "國泰美國道瓊正2",
+      "market": "TWSE",
+      "category": "上市 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.8,
+      "data_date": "2026-12-11",
+      "returns": {
+        "1m": -12.61,
+        "3m": -12.1203,
+        "6m": -6.8459,
+        "1y": -1.1609
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5184,13 +5292,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 74.25,
-      "data_date": "2026-12-10",
+      "price": 71.2,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.2934,
-        "3m": -12.4926,
-        "6m": -15.2397,
-        "1y": 34.0253
+        "1m": -9.1837,
+        "3m": -16.0872,
+        "6m": -18.7215,
+        "1y": 28.5199
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5292,13 +5400,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 51.2,
-      "data_date": "2026-12-10",
+      "price": 51.25,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 1.1858,
-        "3m": 5.4149,
-        "6m": 6.2461,
-        "1y": 9.5187
+        "1m": 1.2846,
+        "3m": 5.5178,
+        "6m": 6.3499,
+        "1y": 9.6257
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5373,13 +5481,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 69.0,
-      "data_date": "2026-12-10",
+      "price": 67.05,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 16.9492,
-        "3m": 30.9298,
-        "6m": 47.8783,
-        "1y": 73.4976
+        "1m": 13.6441,
+        "3m": 27.2296,
+        "6m": 43.6991,
+        "1y": 68.5944
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5400,13 +5508,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 70.15,
-      "data_date": "2026-12-10",
+      "price": 66.5,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -9.4839,
-        "3m": -18.0491,
-        "6m": -22.1852,
-        "1y": 37.2798
+        "1m": -14.1935,
+        "3m": -22.3131,
+        "6m": -26.2341,
+        "1y": 30.137
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5454,13 +5562,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 28.45,
-      "data_date": "2026-12-10",
+      "price": 27.5,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -15.0746,
-        "3m": -16.3235,
-        "6m": -9.9684,
-        "1y": 34.6427
+        "1m": -17.9104,
+        "3m": -19.1176,
+        "6m": -12.9747,
+        "1y": 30.1467
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5481,13 +5589,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 40.1,
-      "data_date": "2026-12-10",
+      "price": 37.53,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.8681,
-        "3m": -19.7358,
-        "6m": -22.6615,
-        "1y": 26.4585
+        "1m": -17.5165,
+        "3m": -24.8799,
+        "6m": -27.6181,
+        "1y": 18.3538
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5509,7 +5617,7 @@
       "expense_ratio": null,
       "management_fee": null,
       "price": 15.25,
-      "data_date": "2026-12-10",
+      "data_date": "2026-12-11",
       "returns": {
         "1m": -2.3688,
         "3m": 3.0405,
@@ -5562,13 +5670,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 17.08,
-      "data_date": "2026-12-10",
+      "price": 17.01,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.0506,
-        "3m": -7.4255,
-        "6m": -6.5646,
-        "1y": 1.365
+        "1m": -6.4356,
+        "3m": -7.8049,
+        "6m": -6.9475,
+        "1y": 0.9496
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5697,13 +5805,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 27.84,
-      "data_date": "2026-12-10",
+      "price": 25.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -15.122,
-        "3m": -20.9989,
-        "6m": -17.4132,
-        "1y": 42.5499
+        "1m": -20.8841,
+        "3m": -26.3621,
+        "6m": -23.0199,
+        "1y": 32.8725
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5724,13 +5832,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.34,
-      "data_date": "2026-12-10",
+      "price": 27.24,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -20.2067,
-        "3m": -29.1475,
-        "6m": -30.1927,
-        "1y": 35.7705
+        "1m": -25.9179,
+        "3m": -34.2188,
+        "6m": -35.1892,
+        "1y": 26.0528
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5751,13 +5859,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 37.03,
-      "data_date": "2026-12-10",
+      "price": 35.58,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.4962,
-        "3m": -12.9525,
-        "6m": -15.0883,
-        "1y": 15.4662
+        "1m": -14.9618,
+        "3m": -16.3611,
+        "6m": -18.4132,
+        "1y": 10.9448
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5778,13 +5886,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 36.65,
-      "data_date": "2026-12-10",
+      "price": 33.86,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.7647,
-        "3m": -21.9715,
-        "6m": -21.2336,
-        "1y": 37.2659
+        "1m": -20.3294,
+        "3m": -27.9114,
+        "6m": -27.2297,
+        "1y": 26.8165
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5805,13 +5913,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 42.02,
-      "data_date": "2026-12-10",
+      "price": 40.33,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.8338,
-        "3m": -15.3676,
-        "6m": -14.2974,
-        "1y": 9.3986
+        "1m": -15.3798,
+        "3m": -18.7714,
+        "6m": -17.7442,
+        "1y": 4.9987
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5832,13 +5940,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.5,
-      "data_date": "2026-12-10",
+      "price": 21.18,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.6788,
-        "3m": -19.4126,
-        "6m": -18.0328,
-        "1y": 15.5031
+        "1m": -15.919,
+        "3m": -24.1404,
+        "6m": -22.8415,
+        "1y": 8.7269
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5859,13 +5967,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 14.13,
-      "data_date": "2026-12-10",
+      "price": 13.71,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.2683,
-        "3m": 12.4105,
-        "6m": 47.341,
-        "1y": 62.788
+        "1m": -7.1138,
+        "3m": 9.0692,
+        "6m": 42.9614,
+        "1y": 57.9493
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5886,13 +5994,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.01,
-      "data_date": "2026-12-10",
+      "price": 10.57,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.9956,
-        "3m": 4.6578,
-        "6m": 34.1048,
-        "1y": 41.5167
+        "1m": -6.8722,
+        "3m": 0.4753,
+        "6m": 28.7454,
+        "1y": 35.8612
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5913,13 +6021,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 20.95,
-      "data_date": "2026-12-10",
+      "price": 20.48,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.9273,
-        "3m": -9.5814,
-        "6m": -20.3119,
-        "1y": 4.3847
+        "1m": -8.0377,
+        "3m": -11.6098,
+        "6m": -22.0997,
+        "1y": 2.0429
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5940,13 +6048,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 16.85,
-      "data_date": "2026-12-10",
+      "price": 16.33,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -9.5545,
-        "3m": -13.6783,
-        "6m": -10.3723,
-        "1y": 25.9342
+        "1m": -12.3457,
+        "3m": -16.3422,
+        "6m": -13.1383,
+        "1y": 22.0478
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5967,13 +6075,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.33,
-      "data_date": "2026-12-10",
+      "price": 27.28,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -29.5291,
-        "3m": -36.0305,
-        "6m": -33.3409,
-        "1y": 20.3035
+        "1m": -34.4546,
+        "3m": -40.5016,
+        "6m": -38.0,
+        "1y": 11.895
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -5994,13 +6102,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.68,
-      "data_date": "2026-12-10",
+      "price": 10.36,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.8976,
-        "3m": -15.7729,
-        "6m": -27.4457,
-        "1y": -19.5783
+        "1m": -7.7471,
+        "3m": -18.2965,
+        "6m": -29.6196,
+        "1y": -21.988
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6021,13 +6129,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 17.2,
-      "data_date": "2026-12-10",
+      "price": 16.69,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.0654,
-        "3m": -17.8213,
-        "6m": -16.9884,
-        "1y": -2.2727
+        "1m": -14.6728,
+        "3m": -20.258,
+        "6m": -19.4498,
+        "1y": -5.1705
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6048,13 +6156,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 31.82,
-      "data_date": "2026-12-10",
+      "price": 29.71,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.5128,
-        "3m": -22.3524,
-        "6m": -18.4103,
-        "1y": 43.9168
+        "1m": -17.3804,
+        "3m": -27.5012,
+        "6m": -23.8205,
+        "1y": 34.3736
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6075,13 +6183,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 21.15,
-      "data_date": "2026-12-10",
+      "price": 19.8,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.875,
-        "3m": -19.7343,
-        "6m": -19.5512,
-        "1y": 25.3705
+        "1m": -17.5,
+        "3m": -24.8577,
+        "6m": -24.6862,
+        "1y": 17.3681
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6102,13 +6210,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 16.45,
-      "data_date": "2026-12-10",
+      "price": 16.05,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.1006,
-        "3m": -7.0621,
-        "6m": 1.8576,
-        "1y": 8.8683
+        "1m": -10.3352,
+        "3m": -9.322,
+        "6m": -0.6192,
+        "1y": 6.221
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6129,13 +6237,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 14.89,
-      "data_date": "2026-12-10",
+      "price": 14.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.6797,
-        "3m": -0.3347,
-        "6m": -0.7333,
-        "1y": 10.4599
+        "1m": -3.5948,
+        "3m": -1.2718,
+        "6m": -1.6667,
+        "1y": 9.4214
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6156,13 +6264,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.73,
-      "data_date": "2026-12-10",
+      "price": 28.11,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -19.9084,
-        "3m": -36.188,
-        "6m": -36.037,
-        "1y": -28.5337
+        "1m": -24.2726,
+        "3m": -39.6652,
+        "6m": -39.5224,
+        "1y": -32.4279
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6183,13 +6291,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 49.19,
-      "data_date": "2026-12-10",
+      "price": 47.98,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.1553,
-        "3m": -11.2094,
-        "6m": -27.1259,
-        "1y": 19.1618
+        "1m": -12.3653,
+        "3m": -13.3935,
+        "6m": -28.9185,
+        "1y": 16.2306
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6210,13 +6318,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 41.93,
-      "data_date": "2026-12-10",
+      "price": 39.86,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.2526,
-        "3m": -18.9758,
-        "6m": -28.9322,
-        "1y": 24.9032
+        "1m": -14.6832,
+        "3m": -22.9758,
+        "6m": -32.4407,
+        "1y": 18.737
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6237,13 +6345,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 26.79,
-      "data_date": "2026-12-10",
+      "price": 25.29,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.3077,
-        "3m": -23.3696,
-        "6m": -16.6459,
-        "1y": 26.6667
+        "1m": -17.2177,
+        "3m": -27.6602,
+        "6m": -21.313,
+        "1y": 19.5745
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6264,13 +6372,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 37.66,
-      "data_date": "2026-12-10",
+      "price": 35.17,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.5132,
-        "3m": -22.3665,
-        "6m": -19.4783,
-        "1y": 55.363
+        "1m": -17.3637,
+        "3m": -27.4995,
+        "6m": -24.8022,
+        "1y": 45.0908
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6291,13 +6399,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 28.51,
-      "data_date": "2026-12-10",
+      "price": 27.64,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.5148,
-        "3m": -13.3961,
-        "6m": -5.596,
-        "1y": 26.9933
+        "1m": -13.2454,
+        "3m": -16.0389,
+        "6m": -8.4768,
+        "1y": 23.118
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6318,13 +6426,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 27.26,
-      "data_date": "2026-12-10",
+      "price": 26.67,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.5727,
-        "3m": 2.4427,
-        "6m": -0.0733,
-        "1y": 1.527
+        "1m": -5.6597,
+        "3m": 0.2255,
+        "6m": -2.2361,
+        "1y": -0.6704
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6345,13 +6453,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 23.05,
-      "data_date": "2026-12-10",
+      "price": 22.54,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.3171,
-        "3m": -2.537,
-        "6m": 5.1551,
-        "1y": -5.9951
+        "1m": -6.4342,
+        "3m": -4.6934,
+        "6m": 2.8285,
+        "1y": -8.075
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6372,13 +6480,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 29.48,
-      "data_date": "2026-12-10",
+      "price": 28.6,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.9903,
-        "3m": -16.5818,
-        "6m": -2.7063,
-        "1y": 29.8107
+        "1m": -13.6473,
+        "3m": -19.0719,
+        "6m": -5.6106,
+        "1y": 25.9357
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6399,13 +6507,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 27.31,
-      "data_date": "2026-12-10",
+      "price": 26.49,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.524,
-        "3m": -15.9175,
-        "6m": -9.5396,
-        "1y": 24.3625
+        "1m": -15.1505,
+        "3m": -18.4421,
+        "6m": -12.2557,
+        "1y": 20.6284
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6426,13 +6534,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 21.34,
-      "data_date": "2026-12-10",
+      "price": 20.45,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.3383,
-        "3m": -12.2533,
-        "6m": -14.8104,
-        "1y": 16.2309
+        "1m": -11.2028,
+        "3m": -15.9128,
+        "6m": -18.3633,
+        "1y": 11.3834
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6453,13 +6561,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 20.65,
-      "data_date": "2026-12-10",
+      "price": 19.82,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.6063,
-        "3m": -15.1602,
-        "6m": -8.1814,
-        "1y": 17.3962
+        "1m": -11.3199,
+        "3m": -18.5703,
+        "6m": -11.8719,
+        "1y": 12.6777
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6480,13 +6588,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 33.25,
-      "data_date": "2026-12-10",
+      "price": 31.25,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.7569,
-        "3m": -20.5116,
-        "6m": -12.8897,
-        "1y": 32.312
+        "1m": -17.0648,
+        "3m": -25.2929,
+        "6m": -18.1294,
+        "1y": 24.3534
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6507,13 +6615,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 32.92,
-      "data_date": "2026-12-10",
+      "price": 30.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.2668,
-        "3m": -17.3902,
-        "6m": -18.1705,
-        "1y": 30.17
+        "1m": -16.5768,
+        "3m": -22.3338,
+        "6m": -23.0674,
+        "1y": 22.3804
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6534,13 +6642,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 30.62,
-      "data_date": "2026-12-10",
+      "price": 29.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.3322,
-        "3m": -5.9004,
-        "6m": -2.4841,
-        "1y": 6.0984
+        "1m": -8.9936,
+        "3m": -8.5741,
+        "6m": -5.2548,
+        "1y": 3.0839
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6561,13 +6669,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 26.0,
-      "data_date": "2026-12-10",
+      "price": 25.4,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.8664,
-        "3m": -0.1153,
-        "6m": 6.3395,
-        "1y": 6.3395
+        "1m": -7.0618,
+        "3m": -2.4203,
+        "6m": 3.8855,
+        "1y": 3.8855
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6588,13 +6696,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 28.72,
-      "data_date": "2026-12-10",
+      "price": 26.88,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -9.372,
-        "3m": -22.525,
-        "6m": -22.5667,
-        "1y": 36.5668
+        "1m": -15.1783,
+        "3m": -27.4885,
+        "6m": -27.5276,
+        "1y": 27.8174
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6642,13 +6750,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 23.19,
-      "data_date": "2026-12-10",
+      "price": 22.13,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.1859,
-        "3m": -18.9727,
-        "6m": -18.6316,
-        "1y": 30.8691
+        "1m": -14.2912,
+        "3m": -22.6765,
+        "6m": -22.3509,
+        "1y": 24.8871
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6669,13 +6777,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 20.86,
-      "data_date": "2026-12-10",
+      "price": 20.14,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.5254,
-        "3m": -12.7562,
-        "6m": -12.0573,
-        "1y": 22.7059
+        "1m": -8.7862,
+        "3m": -15.7675,
+        "6m": -15.0927,
+        "1y": 18.4706
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6723,13 +6831,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.37,
-      "data_date": "2026-12-10",
+      "price": 14.94,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.4154,
-        "3m": -10.6395,
-        "6m": -11.8187,
-        "1y": 8.6219
+        "1m": -8.0615,
+        "3m": -13.1395,
+        "6m": -14.2857,
+        "1y": 5.583
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6777,13 +6885,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 25.68,
-      "data_date": "2026-12-10",
+      "price": 24.8,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.1584,
-        "3m": -14.1137,
-        "6m": -6.3799,
-        "1y": 25.2072
+        "1m": -10.3398,
+        "3m": -17.0569,
+        "6m": -9.588,
+        "1y": 20.9166
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6804,13 +6912,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 45.19,
-      "data_date": "2026-12-10",
+      "price": 41.61,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.9961,
-        "3m": -22.8181,
-        "6m": -20.58,
-        "1y": 53.4986
+        "1m": -18.9679,
+        "3m": -28.9325,
+        "6m": -26.8717,
+        "1y": 41.3383
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6831,13 +6939,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.46,
-      "data_date": "2026-12-10",
+      "price": 17.74,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.5754,
-        "3m": -13.2519,
-        "6m": -9.3765,
-        "1y": 17.2808
+        "1m": -9.2583,
+        "3m": -16.6353,
+        "6m": -12.9111,
+        "1y": 12.7065
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6885,13 +6993,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.87,
-      "data_date": "2026-12-10",
+      "price": 21.92,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.4407,
-        "3m": -13.7307,
-        "6m": -0.4354,
-        "1y": 36.5373
+        "1m": -17.9948,
+        "3m": -17.3142,
+        "6m": -4.5712,
+        "1y": 30.8657
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6912,13 +7020,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 20.97,
-      "data_date": "2026-12-10",
+      "price": 20.36,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.0597,
-        "3m": -11.8167,
-        "6m": 1.2066,
-        "1y": 47.3647
+        "1m": -15.5887,
+        "3m": -14.3818,
+        "6m": -1.7375,
+        "1y": 43.078
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6939,13 +7047,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.27,
-      "data_date": "2026-12-10",
+      "price": 10.84,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.8188,
-        "3m": -11.8843,
-        "6m": -6.5506,
-        "1y": 22.5
+        "1m": -12.2977,
+        "3m": -15.2463,
+        "6m": -10.1161,
+        "1y": 17.8261
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -6966,13 +7074,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.4,
-      "data_date": "2026-12-10",
+      "price": 21.3,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.6669,
-        "3m": -9.0909,
-        "6m": -13.4801,
-        "1y": 30.7647
+        "1m": -12.2012,
+        "3m": -13.5552,
+        "6m": -17.7289,
+        "1y": 24.3433
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7020,13 +7128,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.07,
-      "data_date": "2026-12-10",
+      "price": 17.54,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.9834,
-        "3m": -13.2917,
-        "6m": -13.8704,
-        "1y": 24.6207
+        "1m": -8.7409,
+        "3m": -15.8349,
+        "6m": -16.3966,
+        "1y": 20.9655
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7047,13 +7155,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.6,
-      "data_date": "2026-12-10",
+      "price": 17.97,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.2317,
-        "3m": -13.1653,
-        "6m": -9.8837,
-        "1y": 28.8981
+        "1m": -13.2722,
+        "3m": -16.1064,
+        "6m": -12.936,
+        "1y": 24.5322
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7074,13 +7182,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 14.6,
-      "data_date": "2026-12-10",
+      "price": 14.56,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.2732,
-        "3m": 1.8842,
-        "6m": 0.8287,
-        "1y": 1.2483
+        "1m": -0.5464,
+        "3m": 1.605,
+        "6m": 0.5525,
+        "1y": 0.9709
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7101,13 +7209,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.62,
-      "data_date": "2026-12-10",
+      "price": 12.14,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.4329,
-        "3m": -15.9227,
-        "6m": -13.9154,
-        "1y": 30.5067
+        "1m": -13.8396,
+        "3m": -19.1206,
+        "6m": -17.1896,
+        "1y": 25.5429
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7128,13 +7236,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 28.42,
-      "data_date": "2026-12-10",
+      "price": 25.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -9.6343,
-        "3m": -23.1476,
-        "6m": -19.6267,
-        "1y": 60.565
+        "1m": -17.4881,
+        "3m": -29.8269,
+        "6m": -26.612,
+        "1y": 46.6102
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7182,13 +7290,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 19.43,
-      "data_date": "2026-12-10",
+      "price": 18.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.8741,
-        "3m": -10.0463,
-        "6m": -2.3127,
-        "1y": 7.1704
+        "1m": -16.0018,
+        "3m": -12.2685,
+        "6m": -4.726,
+        "1y": 4.5229
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7236,13 +7344,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.85,
-      "data_date": "2026-12-10",
+      "price": 10.35,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -23.213,
-        "3m": -34.8739,
-        "6m": -37.1743,
-        "1y": -3.6412
+        "1m": -26.7516,
+        "3m": -37.8752,
+        "6m": -40.0695,
+        "1y": -8.0817
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7263,13 +7371,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.76,
-      "data_date": "2026-12-10",
+      "price": 12.93,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.9642,
-        "3m": -22.6966,
-        "6m": -22.87,
-        "1y": 17.4061
+        "1m": -17.2745,
+        "3m": -27.3596,
+        "6m": -27.5224,
+        "1y": 10.3242
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7290,13 +7398,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.58,
-      "data_date": "2026-12-10",
+      "price": 9.56,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -1.1352,
-        "3m": 0.7361,
-        "6m": 0.0,
-        "1y": -0.5192
+        "1m": -1.3416,
+        "3m": 0.5258,
+        "6m": -0.2088,
+        "1y": -0.7269
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7317,13 +7425,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.72,
-      "data_date": "2026-12-10",
+      "price": 13.03,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.166,
-        "3m": -22.8346,
-        "6m": -25.6369,
-        "1y": 13.6703
+        "1m": -12.7845,
+        "3m": -26.7154,
+        "6m": -29.3767,
+        "1y": 7.9536
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7371,13 +7479,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.43,
-      "data_date": "2026-12-10",
+      "price": 13.18,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.2239,
-        "3m": -1.0317,
-        "6m": 12.1035,
-        "1y": 20.1252
+        "1m": -1.6418,
+        "3m": -2.874,
+        "6m": 10.0167,
+        "1y": 17.8891
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7479,13 +7587,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.19,
-      "data_date": "2026-12-10",
+      "price": 21.58,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 6.1722,
-        "3m": 1.1395,
-        "6m": 25.0141,
-        "1y": 57.2644
+        "1m": 3.2536,
+        "3m": -1.6408,
+        "6m": 21.5775,
+        "1y": 52.9412
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7506,13 +7614,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.77,
-      "data_date": "2026-12-10",
+      "price": 11.41,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.1903,
-        "3m": -11.9012,
-        "6m": -8.3333,
-        "1y": 26.0171
+        "1m": -10.9984,
+        "3m": -14.5958,
+        "6m": -11.1371,
+        "1y": 22.1627
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7533,13 +7641,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.64,
-      "data_date": "2026-12-10",
+      "price": 11.16,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.1852,
-        "3m": -22.4517,
-        "6m": -19.3347,
-        "1y": 8.1784
+        "1m": -13.8889,
+        "3m": -25.6496,
+        "6m": -22.6611,
+        "1y": 3.7175
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7560,13 +7668,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.27,
-      "data_date": "2026-12-10",
+      "price": 12.11,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.2334,
-        "3m": -5.977,
-        "6m": -2.9272,
-        "1y": 10.0448
+        "1m": -4.4953,
+        "3m": -7.2031,
+        "6m": -4.193,
+        "1y": 8.6099
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7587,13 +7695,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.06,
-      "data_date": "2026-12-10",
+      "price": 12.85,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.3799,
-        "3m": -12.1131,
-        "6m": -7.9634,
-        "1y": 15.9858
+        "1m": -7.8853,
+        "3m": -13.5262,
+        "6m": -9.4433,
+        "1y": 14.1208
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7614,13 +7722,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 23.63,
-      "data_date": "2026-12-10",
+      "price": 22.9,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 2.383,
-        "3m": -5.4422,
-        "6m": -1.4595,
-        "1y": 5.303
+        "1m": -0.7799,
+        "3m": -8.3633,
+        "6m": -4.5038,
+        "1y": 2.0499
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7776,13 +7884,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 16.81,
-      "data_date": "2026-12-10",
+      "price": 16.35,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.9317,
-        "3m": -2.0396,
-        "6m": 2.7506,
-        "1y": -0.7088
+        "1m": -8.5059,
+        "3m": -4.7203,
+        "6m": -0.0611,
+        "1y": -3.4259
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7803,13 +7911,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 22.37,
-      "data_date": "2026-12-10",
+      "price": 22.01,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 1.2675,
-        "3m": 2.4267,
-        "6m": 16.2078,
-        "1y": 26.8141
+        "1m": -0.3622,
+        "3m": 0.7784,
+        "6m": 14.3377,
+        "1y": 24.7732
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7830,13 +7938,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.22,
-      "data_date": "2026-12-10",
+      "price": 11.86,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.8287,
-        "3m": -4.6058,
-        "6m": -3.5517,
-        "1y": 10.3884
+        "1m": -7.6324,
+        "3m": -7.4161,
+        "6m": -6.3931,
+        "1y": 7.1364
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7857,13 +7965,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.17,
-      "data_date": "2026-12-10",
+      "price": 9.88,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.2673,
-        "3m": -8.4608,
-        "6m": -13.9594,
-        "1y": -9.2774
+        "1m": -8.9401,
+        "3m": -11.0711,
+        "6m": -16.4129,
+        "1y": -11.8644
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7884,13 +7992,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.72,
-      "data_date": "2026-12-10",
+      "price": 15.02,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.1012,
-        "3m": -21.0843,
-        "6m": -17.2632,
-        "1y": 43.0391
+        "1m": -16.9707,
+        "3m": -24.5984,
+        "6m": -20.9474,
+        "1y": 36.6697
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7911,13 +8019,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 17.27,
-      "data_date": "2026-12-10",
+      "price": 16.26,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.4813,
-        "3m": -20.6342,
-        "6m": -17.801,
-        "1y": 34.8165
+        "1m": -16.6581,
+        "3m": -25.2757,
+        "6m": -22.6083,
+        "1y": 26.9321
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7938,13 +8046,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 18.91,
-      "data_date": "2026-12-10",
+      "price": 17.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.6559,
-        "3m": -17.6035,
-        "6m": -15.7684,
-        "1y": 32.6087
+        "1m": -18.0139,
+        "3m": -22.658,
+        "6m": -20.9354,
+        "1y": 24.4741
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -7965,13 +8073,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 14.0,
-      "data_date": "2026-12-10",
+      "price": 13.48,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.3029,
-        "3m": -6.1662,
-        "6m": -10.9981,
-        "1y": 10.5845
+        "1m": -5.9316,
+        "3m": -9.6515,
+        "6m": -14.3039,
+        "1y": 6.4771
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8046,13 +8154,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 25.74,
-      "data_date": "2026-12-10",
+      "price": 24.33,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -13.2457,
-        "3m": -17.0747,
-        "6m": -13.3333,
-        "1y": 34.3424
+        "1m": -17.998,
+        "3m": -21.6173,
+        "6m": -18.0808,
+        "1y": 26.9833
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8073,13 +8181,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.45,
-      "data_date": "2026-12-10",
+      "price": 14.75,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.5385,
-        "3m": -14.9229,
-        "6m": -6.4204,
-        "1y": 48.7007
+        "1m": -14.5918,
+        "3m": -18.7775,
+        "6m": -10.6602,
+        "1y": 41.9634
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8100,13 +8208,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 17.87,
-      "data_date": "2026-12-10",
+      "price": 16.44,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -17.3833,
-        "3m": -26.5214,
-        "6m": -23.2388,
-        "1y": 20.7432
+        "1m": -23.9945,
+        "3m": -32.4013,
+        "6m": -29.3814,
+        "1y": 11.0811
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8208,13 +8316,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 20.12,
-      "data_date": "2026-12-10",
+      "price": 19.63,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.0691,
-        "3m": -4.1448,
-        "6m": 0.0497,
-        "1y": 9.5861
+        "1m": -8.3567,
+        "3m": -6.4793,
+        "6m": -2.3869,
+        "1y": 6.9172
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8235,13 +8343,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.54,
-      "data_date": "2026-12-10",
+      "price": 12.22,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.8559,
-        "3m": -4.5662,
-        "6m": -0.2387,
-        "1y": 7.8246
+        "1m": -8.2583,
+        "3m": -7.0015,
+        "6m": -2.7844,
+        "1y": 5.0731
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8262,13 +8370,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.6,
-      "data_date": "2026-12-10",
+      "price": 12.26,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.0979,
-        "3m": -2.6275,
-        "6m": 6.4189,
-        "1y": 20.3438
+        "1m": -4.7397,
+        "3m": -5.255,
+        "6m": 3.5473,
+        "1y": 17.0965
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8289,13 +8397,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.71,
-      "data_date": "2026-12-10",
+      "price": 10.41,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.9701,
-        "3m": -4.375,
-        "6m": -2.1918,
-        "1y": 2.5862
+        "1m": -8.604,
+        "3m": -7.0536,
+        "6m": -4.9315,
+        "1y": -0.2874
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8370,12 +8478,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 13.42,
-      "data_date": "2026-12-10",
+      "price": 12.71,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.5733,
-        "3m": -15.4912,
-        "6m": -7.6394,
+        "1m": -17.1987,
+        "3m": -19.9622,
+        "6m": -12.5258,
         "1y": null
       },
       "return_base_dates": {
@@ -8398,7 +8506,7 @@
       "expense_ratio": null,
       "management_fee": null,
       "price": 8.23,
-      "data_date": "2026-12-10",
+      "data_date": "2026-12-11",
       "returns": {
         "1m": -4.3023,
         "3m": -9.1611,
@@ -8424,12 +8532,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 17.86,
-      "data_date": "2026-12-10",
+      "price": 17.18,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.5091,
-        "3m": -9.798,
-        "6m": -4.594,
+        "1m": -11.0306,
+        "3m": -13.2323,
+        "6m": -8.2265,
         "1y": null
       },
       "return_base_dates": {
@@ -8451,12 +8559,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.82,
-      "data_date": "2026-12-10",
+      "price": 8.55,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.3648,
-        "3m": -9.2593,
-        "6m": -12.0638,
+        "1m": -8.2618,
+        "3m": -12.037,
+        "6m": -14.7557,
         "1y": null
       },
       "return_base_dates": {
@@ -8478,13 +8586,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 21.58,
-      "data_date": "2026-12-10",
+      "price": 19.65,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.8046,
-        "3m": -26.6984,
-        "6m": -27.3645,
-        "1y": 32.1494
+        "1m": -22.424,
+        "3m": -33.2541,
+        "6m": -33.8607,
+        "1y": 20.3307
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8559,13 +8667,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.17,
-      "data_date": "2026-12-10",
+      "price": 11.03,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.7069,
-        "3m": -4.8552,
-        "6m": -6.839,
-        "1y": 6.7878
+        "1m": -4.9138,
+        "3m": -6.0477,
+        "6m": -8.0067,
+        "1y": 5.4493
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8586,12 +8694,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.05,
-      "data_date": "2026-12-10",
+      "price": 8.76,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.2356,
-        "3m": -7.3695,
-        "6m": -8.7702,
+        "1m": -8.2723,
+        "3m": -10.3378,
+        "6m": -11.6935,
         "1y": null
       },
       "return_base_dates": {
@@ -8613,11 +8721,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 11.22,
-      "data_date": "2026-12-10",
+      "price": 10.67,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.6319,
-        "3m": -22.5138,
+        "1m": -13.1107,
+        "3m": -26.3122,
         "6m": null,
         "1y": null
       },
@@ -8694,11 +8802,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.94,
-      "data_date": "2026-12-10",
+      "price": 8.64,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.0686,
-        "3m": -10.7784,
+        "1m": -10.1871,
+        "3m": -13.7725,
         "6m": null,
         "1y": null
       },
@@ -8748,11 +8856,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.77,
-      "data_date": "2026-12-10",
+      "price": 9.57,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -3.6489,
-        "3m": -2.006,
+        "1m": -5.6213,
+        "3m": -4.012,
         "6m": null,
         "1y": null
       },
@@ -8775,11 +8883,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.93,
-      "data_date": "2026-12-10",
+      "price": 8.73,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.8431,
-        "3m": -10.9671,
+        "1m": -9.9071,
+        "3m": -12.9611,
         "6m": null,
         "1y": null
       },
@@ -8802,11 +8910,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 6.89,
-      "data_date": "2026-12-10",
+      "price": 6.26,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -16.2819,
-        "3m": -27.0899,
+        "1m": -23.9368,
+        "3m": -33.7566,
         "6m": null,
         "1y": null
       },
@@ -8829,11 +8937,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.71,
-      "data_date": "2026-12-10",
+      "price": 8.14,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.3456,
-        "3m": -19.7235,
+        "1m": -6.2212,
+        "3m": -24.977,
         "6m": null,
         "1y": null
       },
@@ -8856,13 +8964,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 16.28,
-      "data_date": "2026-12-10",
+      "price": 14.93,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -16.5128,
-        "3m": -27.224,
-        "6m": -27.7408,
-        "1y": 15.9544
+        "1m": -23.4359,
+        "3m": -33.2588,
+        "6m": -33.7328,
+        "1y": 6.339
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8910,13 +9018,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.63,
-      "data_date": "2026-12-10",
+      "price": 9.67,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.104,
-        "3m": 1.1555,
-        "6m": -3.2161,
-        "1y": -4.9358
+        "1m": 0.5198,
+        "3m": 1.5756,
+        "6m": -2.8141,
+        "1y": -4.541
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -8937,18 +9045,45 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.72,
-      "data_date": "2026-12-10",
+      "price": 12.46,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -7.4236,
-        "3m": -20.0503,
-        "6m": -15.7616,
+        "1m": -9.3159,
+        "3m": -21.6845,
+        "6m": -17.4834,
         "1y": null
       },
       "return_base_dates": {
         "1m": "2026-11-11",
         "3m": "2026-09-11",
         "6m": "2026-06-11",
+        "1y": null
+      },
+      "source": "TWSE"
+    },
+    {
+      "symbol": "009830",
+      "fund_code": "009830",
+      "name": "中信金屬及礦業",
+      "market": "TWSE",
+      "category": "上市 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.42,
+      "data_date": "2026-12-11",
+      "returns": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
         "1y": null
       },
       "source": "TWSE"
@@ -8964,10 +9099,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.56,
-      "data_date": "2026-12-10",
+      "price": 8.22,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.6521,
+        "1m": -10.3599,
         "3m": null,
         "6m": null,
         "1y": null
@@ -8991,10 +9126,10 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.96,
-      "data_date": "2026-12-10",
+      "price": 9.32,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.7711,
+        "1m": -11.8259,
         "3m": null,
         "6m": null,
         "1y": null
@@ -9018,8 +9153,8 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.73,
-      "data_date": "2026-12-10",
+      "price": 10.05,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -9045,8 +9180,8 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.88,
-      "data_date": "2026-12-10",
+      "price": 14.98,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -9072,8 +9207,8 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.37,
-      "data_date": "2026-12-10",
+      "price": 14.75,
+      "data_date": "2026-12-11",
       "returns": {
         "1m": null,
         "3m": null,
@@ -9099,13 +9234,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.92,
-      "data_date": "2026-12-10",
+      "price": 10.51,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -8.4661,
-        "3m": -9.6774,
-        "6m": -1.087,
-        "1y": -11.0749
+        "1m": -11.9028,
+        "3m": -13.0687,
+        "6m": -4.8007,
+        "1y": -14.4137
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9153,13 +9288,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.93,
-      "data_date": "2026-12-10",
+      "price": 9.95,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -0.201,
-        "3m": 1.7418,
-        "6m": -1.7804,
-        "1y": -2.7424
+        "1m": 0.0,
+        "3m": 1.9467,
+        "6m": -1.5826,
+        "1y": -2.5465
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9180,13 +9315,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.3,
-      "data_date": "2026-12-10",
+      "price": 11.46,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -11.8911,
-        "3m": -19.974,
-        "6m": -21.0526,
-        "1y": 15.6015
+        "1m": -17.9083,
+        "3m": -25.4392,
+        "6m": -26.4442,
+        "1y": 7.7068
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9234,12 +9369,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.56,
-      "data_date": "2026-12-10",
+      "price": 9.51,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -2.0492,
-        "3m": -2.3493,
-        "6m": -4.7809,
+        "1m": -2.5615,
+        "3m": -2.8601,
+        "6m": -5.2789,
         "1y": null
       },
       "return_base_dates": {
@@ -9261,13 +9396,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 17.12,
-      "data_date": "2026-12-10",
+      "price": 15.89,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -10.5538,
-        "3m": -24.5815,
-        "6m": -18.6698,
-        "1y": 32.0988
+        "1m": -16.9801,
+        "3m": -30.0,
+        "6m": -24.5131,
+        "1y": 22.608
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9288,13 +9423,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 10.39,
-      "data_date": "2026-12-10",
+      "price": 10.41,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.3865,
-        "3m": 3.0754,
-        "6m": 2.0629,
-        "1y": 1.763
+        "1m": 0.5797,
+        "3m": 3.2738,
+        "6m": 2.2593,
+        "1y": 1.9589
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9342,13 +9477,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.56,
-      "data_date": "2026-12-10",
+      "price": 12.09,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -5.3504,
-        "3m": -11.6115,
-        "6m": -12.4739,
-        "1y": 9.3124
+        "1m": -8.8922,
+        "3m": -14.9191,
+        "6m": -15.7491,
+        "1y": 5.2219
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9423,12 +9558,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.09,
-      "data_date": "2026-12-10",
+      "price": 11.0,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -16.2742,
-        "3m": -25.2781,
-        "6m": -25.0929,
+        "1m": -23.8227,
+        "3m": -32.0148,
+        "6m": -31.8463,
         "1y": null
       },
       "return_base_dates": {
@@ -9504,13 +9639,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.66,
-      "data_date": "2026-12-10",
+      "price": 12.02,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.0831,
-        "3m": -20.6767,
-        "6m": -36.2217,
-        "1y": 24.7291
+        "1m": -10.8309,
+        "3m": -24.6867,
+        "6m": -39.4458,
+        "1y": 18.4236
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9558,13 +9693,13 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.25,
-      "data_date": "2026-12-10",
+      "price": 14.74,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -4.6279,
-        "3m": -8.5731,
-        "6m": -10.2413,
-        "1y": 0.263
+        "1m": -7.8174,
+        "3m": -11.6307,
+        "6m": -13.2431,
+        "1y": -3.0901
       },
       "return_base_dates": {
         "1m": "2026-11-11",
@@ -9612,12 +9747,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.47,
-      "data_date": "2026-12-10",
+      "price": 11.97,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.7315,
-        "3m": -15.857,
-        "6m": -31.9323,
+        "1m": -10.4712,
+        "3m": -19.2308,
+        "6m": -34.6616,
         "1y": null
       },
       "return_base_dates": {
@@ -9666,12 +9801,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.23,
-      "data_date": "2026-12-10",
+      "price": 11.09,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -18.4123,
-        "3m": -29.5507,
-        "6m": -34.2119,
+        "1m": -26.0173,
+        "3m": -36.1175,
+        "6m": -40.3443,
         "1y": null
       },
       "return_base_dates": {
@@ -9693,11 +9828,11 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 15.22,
-      "data_date": "2026-12-10",
+      "price": 15.32,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": 0.5948,
-        "3m": 4.6768,
+        "1m": 1.2558,
+        "3m": 5.3645,
         "6m": null,
         "1y": null
       },
@@ -9720,12 +9855,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.58,
-      "data_date": "2026-12-10",
+      "price": 11.44,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -16.8539,
-        "3m": -29.6027,
-        "6m": -27.0725,
+        "1m": -24.3886,
+        "3m": -35.9821,
+        "6m": -33.6812,
         "1y": null
       },
       "return_base_dates": {
@@ -9774,12 +9909,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.53,
-      "data_date": "2026-12-10",
+      "price": 8.73,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -17.1304,
-        "3m": -27.4734,
-        "6m": -26.466,
+        "1m": -24.087,
+        "3m": -33.5616,
+        "6m": -32.6389,
         "1y": null
       },
       "return_base_dates": {
@@ -9801,12 +9936,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.04,
-      "data_date": "2026-12-10",
+      "price": 11.07,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -16.9082,
-        "3m": -27.861,
-        "6m": -29.714,
+        "1m": -23.6025,
+        "3m": -33.6729,
+        "6m": -35.3765,
         "1y": null
       },
       "return_base_dates": {
@@ -9828,12 +9963,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 12.27,
-      "data_date": "2026-12-10",
+      "price": 11.25,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -14.2558,
-        "3m": -28.0774,
-        "6m": -27.6106,
+        "1m": -21.3836,
+        "3m": -34.0563,
+        "6m": -33.6283,
         "1y": null
       },
       "return_base_dates": {
@@ -9855,12 +9990,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 9.52,
-      "data_date": "2026-12-10",
+      "price": 8.69,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -18.702,
-        "3m": -30.6628,
-        "6m": -33.7509,
+        "1m": -25.7899,
+        "3m": -36.7079,
+        "6m": -39.5268,
         "1y": null
       },
       "return_base_dates": {
@@ -9882,12 +10017,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.88,
-      "data_date": "2026-12-10",
+      "price": 8.51,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -6.5263,
-        "3m": -18.3824,
-        "6m": -29.0735,
+        "1m": -10.4211,
+        "3m": -21.7831,
+        "6m": -32.0288,
         "1y": null
       },
       "return_base_dates": {
@@ -9936,12 +10071,12 @@
       "nav": null,
       "expense_ratio": null,
       "management_fee": null,
-      "price": 8.51,
-      "data_date": "2026-12-10",
+      "price": 7.96,
+      "data_date": "2026-12-11",
       "returns": {
-        "1m": -12.9857,
-        "3m": -25.088,
-        "6m": -21.8549,
+        "1m": -18.6094,
+        "3m": -29.9296,
+        "6m": -26.9054,
         "1y": null
       },
       "return_base_dates": {
