@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:19:35.324848Z",
+  "updated_at": "2026-12-16T11:38:47.099513Z",
   "provider": "Yahoo",
   "dataset": "nvda_stock",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 127.53,
         "change": -3.91,
         "change_percent": -3.0659,
-        "volume": 211739500
+        "volume": 213261600
       }
     ]
   }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:19:33.643633Z",
+  "updated_at": "2026-12-16T11:38:46.549806Z",
   "provider": "Yahoo",
   "dataset": "amd_stock",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 420.28,
         "change": -11.78,
         "change_percent": -2.8029,
-        "volume": 22492400
+        "volume": 22595600
       }
     ]
   }

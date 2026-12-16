@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:19:35.518730Z",
+  "updated_at": "2026-12-16T11:38:47.201239Z",
   "provider": "Yahoo",
   "dataset": "smh_etf",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 427.03,
         "change": -12.15,
         "change_percent": -2.8452,
-        "volume": 11489300
+        "volume": 11564900
       }
     ]
   }

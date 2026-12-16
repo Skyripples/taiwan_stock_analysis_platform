@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:19:36.215553Z",
+  "updated_at": "2026-12-16T11:38:47.326345Z",
   "provider": "Yahoo",
   "dataset": "soxx_etf",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 133.75,
         "change": -4.39,
         "change_percent": -3.2822,
-        "volume": 38330900
+        "volume": 38463700
       }
     ]
   }

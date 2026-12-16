@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:19:36.572465Z",
+  "updated_at": "2026-12-16T11:38:47.451021Z",
   "provider": "Yahoo",
   "dataset": "tsm_adr",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 330.97,
         "change": -7.77,
         "change_percent": -2.3476,
-        "volume": 10648100
+        "volume": 10676800
       }
     ]
   }

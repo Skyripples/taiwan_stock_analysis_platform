@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:19:33.874553Z",
+  "updated_at": "2026-12-16T11:38:46.655353Z",
   "provider": "Yahoo",
   "dataset": "avgo_stock",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 350.8,
         "change": -2.68,
         "change_percent": -0.764,
-        "volume": 36407100
+        "volume": 36486300
       }
     ]
   }
