@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-15T11:15:02+00:00",
+  "updated_at": "2026-12-16T06:55:28+00:00",
   "version": "1.0",
-  "trade_date": "2026-12-14",
-  "sample_count": 331,
+  "trade_date": "2026-12-15",
+  "sample_count": 332,
   "units": {
     "institutional_amount": "TWD",
     "futures_position": "contracts",
@@ -11,37 +11,37 @@
   },
   "institutional": {
     "foreign_streak": {
-      "direction": "buy",
+      "direction": "sell",
       "days": 1
     },
     "investment_trust_streak": {
       "direction": "sell",
-      "days": 2
+      "days": 3
     },
-    "foreign_5d_sum": -94255024790,
-    "foreign_20d_sum": -506337333090,
-    "investment_trust_5d_sum": -12890380098,
-    "investment_trust_20d_sum": 139167859551,
-    "foreign_20d_zscore": 1.381878
+    "foreign_5d_sum": -78285833209,
+    "foreign_20d_sum": -477220470104,
+    "investment_trust_5d_sum": -27677510579,
+    "investment_trust_20d_sum": 123118366462,
+    "foreign_20d_zscore": 0.409054
   },
   "futures": {
-    "current_net_position": -91932,
-    "net_change_1d": 4721,
-    "net_change_5d": 5046,
-    "net_change_20d": 4855,
+    "current_net_position": -93429,
+    "net_change_1d": -1497,
+    "net_change_5d": 3656,
+    "net_change_20d": 4467,
     "position_action": "covering_shorts",
-    "net_position_20d_zscore": 1.976254
+    "net_position_20d_zscore": 1.556462
   },
   "margin": {
-    "current_margin_balance": 419654018,
-    "current_short_balance": 215368,
-    "margin_change_1d": -4170079,
-    "margin_change_5d": -7986510,
-    "margin_change_20d": -104843975,
-    "short_change_1d": 12233,
-    "short_change_5d": 14191,
-    "short_change_20d": -2016,
-    "margin_balance_20d_zscore": -0.921103
+    "current_margin_balance": 418046497,
+    "current_short_balance": 203620,
+    "margin_change_1d": -1607521,
+    "margin_change_5d": -11048316,
+    "margin_change_20d": -90674736,
+    "short_change_1d": -11748,
+    "short_change_5d": 16282,
+    "short_change_20d": -4339,
+    "margin_balance_20d_zscore": -0.977462
   },
   "statuses": {
     "institutional_status": "bearish",
@@ -67,19 +67,6 @@
   },
   "history": {
     "last_20": [
-      {
-        "trade_date": "2026-11-17",
-        "foreign_net": -38093637437,
-        "investment_trust_net": -3820722349,
-        "dealer_net": -15696229125,
-        "foreign_futures_long": 17052,
-        "foreign_futures_short": 114948,
-        "foreign_futures_net": -97896,
-        "margin_balance": 508721233,
-        "margin_change": -15776760,
-        "short_balance": 207959,
-        "short_change": -9425
-      },
       {
         "trade_date": "2026-11-18",
         "foreign_net": -76563675949,
@@ -326,22 +313,22 @@
         "margin_change": -4170079,
         "short_balance": 215368,
         "short_change": 12233
+      },
+      {
+        "trade_date": "2026-12-15",
+        "foreign_net": -8976774451,
+        "investment_trust_net": -19870215438,
+        "dealer_net": 533154576,
+        "foreign_futures_long": 13557,
+        "foreign_futures_short": 106986,
+        "foreign_futures_net": -93429,
+        "margin_balance": 418046497,
+        "margin_change": -1607521,
+        "short_balance": 203620,
+        "short_change": -11748
       }
     ],
     "last_60": [
-      {
-        "trade_date": "2026-09-15",
-        "foreign_net": -62698898366,
-        "investment_trust_net": -1991151348,
-        "dealer_net": -14206165859,
-        "foreign_futures_long": 10863,
-        "foreign_futures_short": 94086,
-        "foreign_futures_net": -83223,
-        "margin_balance": 582240465,
-        "margin_change": -1637144,
-        "short_balance": 198052,
-        "short_change": -3434
-      },
       {
         "trade_date": "2026-09-16",
         "foreign_net": -17980479320,
@@ -1108,6 +1095,19 @@
         "margin_change": -4170079,
         "short_balance": 215368,
         "short_change": 12233
+      },
+      {
+        "trade_date": "2026-12-15",
+        "foreign_net": -8976774451,
+        "investment_trust_net": -19870215438,
+        "dealer_net": 533154576,
+        "foreign_futures_long": 13557,
+        "foreign_futures_short": 106986,
+        "foreign_futures_net": -93429,
+        "margin_balance": 418046497,
+        "margin_change": -1607521,
+        "short_balance": 203620,
+        "short_change": -11748
       }
     ]
   }
