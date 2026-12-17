@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-16 11:36:35 UTC",
-  "updated_at_taipei": "2026-12-16 19:36:35 UTC+8",
+  "updated_at_utc": "2026-12-17 05:31:46 UTC",
+  "updated_at_taipei": "2026-12-17 13:31:46 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -114805,21 +114805,6 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
-    },
-    {
-      "stock_id": "6213",
-      "stock_name": "聯茂",
-      "type": "disposition",
-      "title": "6213 聯茂（處置中，預計出關 2026-12-16）",
-      "date": "2026-12-08",
-      "source": "TWSE",
-      "url": "https://www.twse.com.tw/announcement/punish?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-08",
-      "disposition_end_date": "2026-12-16"
     },
     {
       "stock_id": "6275",
