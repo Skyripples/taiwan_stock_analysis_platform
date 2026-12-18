@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T11:38:35.659969Z",
+  "updated_at": "2026-12-18T04:58:14.204230Z",
   "provider": "TAIFEX",
   "dataset": "foreign_futures_position",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-16",
+        "trade_date": "2026-12-17",
         "metadata": {
           "market": "TAIFEX",
           "product_name": "臺股期貨",
@@ -18,16 +18,16 @@
           "source": "https://www.taifex.com.tw/cht/3/futContractsDate"
         },
         "long_position": {
-          "open_interest": 6211,
-          "contract_amount": 45857334
+          "open_interest": 4781,
+          "contract_amount": 36851539
         },
         "short_position": {
-          "open_interest": 105782,
-          "contract_amount": 780986613
+          "open_interest": 106716,
+          "contract_amount": 822522056
         },
         "net_position": {
-          "open_interest": -99571,
-          "contract_amount": -735129279
+          "open_interest": -101935,
+          "contract_amount": -785670517
         }
       }
     ]
