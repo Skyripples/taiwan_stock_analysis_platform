@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T04:58:21.381731Z",
+  "updated_at": "2026-12-19T04:50:23.097969Z",
   "provider": "Yahoo",
   "dataset": "sp500_index",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-17",
+        "trade_date": "2026-12-18",
         "metadata": {
           "symbol": "^GSPC",
           "security_name": "S&P 500 Index",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/%5EGSPC/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC"
         },
-        "open": 7055.4702,
-        "high": 7198.5,
-        "low": 7055.4702,
-        "close": 7196.6001,
-        "previous_close": 6974.0801,
-        "change": 222.52,
-        "change_percent": 3.1907,
-        "volume": 3752076000
+        "open": 7199.2598,
+        "high": 7317.1299,
+        "low": 7181.0601,
+        "close": 7301.3301,
+        "previous_close": 7196.6001,
+        "change": 104.73,
+        "change_percent": 1.4553,
+        "volume": 6803049000
       }
     ]
   }

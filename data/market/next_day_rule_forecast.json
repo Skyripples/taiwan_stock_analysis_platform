@@ -1,85 +1,85 @@
 {
-  "updated_at": "2026-12-13T13:02:16.637455Z",
+  "updated_at": "2026-12-19T04:50:48.147114Z",
   "version": "1.0",
   "forecast_type": "statistical_next_day_rule_forecast",
-  "feature_date": "2026-12-11",
-  "target_date": "2026-12-14",
-  "feature_close": 36814.39,
-  "score": 74.88554792874955,
+  "feature_date": "2026-12-18",
+  "target_date": "2026-12-21",
+  "feature_close": 38437.38,
+  "score": 100.0,
   "max_score": 100,
-  "direction": "Neutral",
-  "confidence_status": "low_confidence",
+  "direction": "Strong Bullish",
+  "confidence_status": "extreme",
   "training": {
-    "sample_size": 757,
-    "latest_completed_target_date": "2026-12-04",
+    "sample_size": 758,
+    "latest_completed_target_date": "2026-12-18",
     "weight_method": "expanding history only; accuracy edge adjusted by yearly stability",
     "rule_quality": {
       "night_futures_direction": {
-        "sample_size": 754,
-        "accuracy": 0.7387267904509284,
-        "stability": 0.9255609959436885,
-        "raw_weight": 0.22095620592820148
+        "sample_size": 755,
+        "accuracy": 0.7390728476821192,
+        "stability": 0.9248420604834515,
+        "raw_weight": 0.2211046250559775
       },
       "us_market_direction": {
-        "sample_size": 535,
-        "accuracy": 0.7495327102803738,
-        "stability": 0.9718606723290838,
-        "raw_weight": 0.2425110275811826
+        "sample_size": 536,
+        "accuracy": 0.75,
+        "stability": 0.9717228069617525,
+        "raw_weight": 0.24293070174043813
       },
       "sox_tsm_adr_resonance": {
-        "sample_size": 525,
-        "accuracy": 0.7447619047619047,
-        "stability": 0.9387191210120147,
-        "raw_weight": 0.22976268009532166
+        "sample_size": 526,
+        "accuracy": 0.7452471482889734,
+        "stability": 0.9385451454464672,
+        "raw_weight": 0.23017552046120587
       },
       "vix_risk_off": {
-        "sample_size": 534,
-        "accuracy": 0.700374531835206,
-        "stability": 0.931092013836086,
-        "raw_weight": 0.1865671263679049
+        "sample_size": 535,
+        "accuracy": 0.7009345794392523,
+        "stability": 0.9332182508603332,
+        "raw_weight": 0.18751581676165568
       }
     }
   },
   "weights": {
-    "night_futures_direction": 25.114452071250447,
-    "us_market_direction": 27.56442867649706,
-    "sox_tsm_adr_resonance": 26.11541863137827,
-    "vix_risk_off": 21.205700620874218
+    "night_futures_direction": 25.07632286496709,
+    "us_market_direction": 27.551701865639277,
+    "sox_tsm_adr_resonance": 26.105087875189128,
+    "vix_risk_off": 21.26688739420452
   },
   "contributions": {
     "night_futures_direction": {
-      "signal": -1,
-      "weight": 25.114452071250447,
-      "weighted_vote": -25.114452071250447,
+      "signal": 1,
+      "weight": 25.07632286496709,
+      "weighted_vote": 25.07632286496709,
       "display_name": "夜盤方向"
     },
     "us_market_direction": {
       "signal": 1,
-      "weight": 27.56442867649706,
-      "weighted_vote": 27.56442867649706,
+      "weight": 27.551701865639277,
+      "weighted_vote": 27.551701865639277,
       "display_name": "美國市場方向"
     },
     "sox_tsm_adr_resonance": {
-      "signal": 1,
-      "weight": 26.11541863137827,
-      "weighted_vote": 26.11541863137827,
+      "signal": 0,
+      "weight": 26.105087875189128,
+      "weighted_vote": 0.0,
       "display_name": "SOX + TSM ADR 共振"
     },
     "vix_risk_off": {
       "signal": 1,
-      "weight": 21.205700620874218,
-      "weighted_vote": 21.205700620874218,
+      "weight": 21.26688739420452,
+      "weighted_vote": 21.26688739420452,
       "display_name": "VIX risk-off"
     }
   },
   "source_dates": {
-    "market": "2026-12-11",
-    "night": "2026-12-11",
-    "sp500": "2026-12-11",
-    "nasdaq": "2026-12-11",
-    "sox": "2026-12-11",
-    "tsm": "2026-12-11",
-    "vix": "2026-12-11"
+    "market": "2026-12-18",
+    "night": "2026-12-18",
+    "sp500": "2026-12-18",
+    "nasdaq": "2026-12-18",
+    "sox": "2026-12-18",
+    "tsm": "2026-12-18",
+    "vix": "2026-12-18"
   },
   "historical_validation": {
     "oos_samples": 472,

@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-18T05:01:55+00:00",
+  "updated_at": "2026-12-19T04:50:47+00:00",
   "version": "2.0",
-  "active_count": 2423,
-  "company_count": 1994,
+  "active_count": 2429,
+  "company_count": 2001,
   "stocks": [
     {
       "symbol": "00400A",
@@ -652,7 +652,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00657",
@@ -742,7 +742,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "00668",
@@ -1092,7 +1092,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00708L",
@@ -1702,7 +1702,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "00787B",
@@ -2062,7 +2062,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "00875",
@@ -3372,7 +3372,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "00982D",
@@ -3560,7 +3560,7 @@
       "market": "TPEx",
       "industry": "ETF／其他",
       "instrument_type": "ETF",
-      "active": true,
+      "active": false,
       "cached": true,
       "cache_status": "partial"
     },
@@ -3842,7 +3842,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020000",
@@ -3862,7 +3862,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020011",
@@ -3882,7 +3882,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "02001L",
@@ -3902,7 +3902,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020025",
@@ -3922,7 +3922,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020029",
@@ -3942,7 +3942,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020031",
@@ -3962,7 +3962,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020033",
@@ -3972,7 +3972,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020034",
@@ -4002,7 +4002,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020037",
@@ -4022,7 +4022,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020039",
@@ -9452,7 +9452,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "2838",
@@ -9622,7 +9622,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "2883",
@@ -9782,7 +9782,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "2891C",
@@ -14275,6 +14275,16 @@
       "cache_status": "partial"
     },
     {
+      "symbol": "4565",
+      "name": "宏偉",
+      "market": "TPEx",
+      "industry": "電機機械",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
       "symbol": "4566",
       "name": "時碩工業",
       "market": "TWSE",
@@ -16910,7 +16920,7 @@
       "market": "TWSE",
       "industry": "電子零組件業",
       "instrument_type": "company",
-      "active": false,
+      "active": true,
       "cached": true,
       "cache_status": "partial"
     },
@@ -19322,7 +19332,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "6592B",
@@ -21142,7 +21152,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "6961",
@@ -21855,6 +21865,16 @@
       "cache_status": "partial"
     },
     {
+      "symbol": "7801",
+      "name": "華芸科技",
+      "market": "TPEx",
+      "industry": "資訊服務業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
       "symbol": "7803",
       "name": "雲象科技-創",
       "market": "TWSE",
@@ -22045,6 +22065,16 @@
       "cache_status": "partial"
     },
     {
+      "symbol": "7843",
+      "name": "英柏得",
+      "market": "TWSE",
+      "industry": "半導體業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
       "symbol": "7848",
       "name": "騏億鑫",
       "market": "TPEx",
@@ -22075,6 +22105,16 @@
       "cache_status": "partial"
     },
     {
+      "symbol": "7861",
+      "name": "貝爾威勒",
+      "market": "TWSE",
+      "industry": "電子零組件業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
       "symbol": "7867",
       "name": "特力屋",
       "market": "TWSE",
@@ -22095,10 +22135,30 @@
       "cache_status": "partial"
     },
     {
+      "symbol": "7872",
+      "name": "登豐",
+      "market": "TPEx",
+      "industry": "半導體業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
       "symbol": "7889",
       "name": "騰勢",
       "market": "TPEx",
       "industry": "食品工業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
+      "symbol": "7901",
+      "name": "大大寬頻",
+      "market": "TWSE",
+      "industry": "通信網路業",
       "instrument_type": "company",
       "active": true,
       "cached": true,

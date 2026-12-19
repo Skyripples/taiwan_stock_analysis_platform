@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-18T04:58:20.794348Z",
+  "updated_at": "2026-12-19T04:50:21.610549Z",
   "provider": "Yahoo",
   "dataset": "dxy_index",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-16",
+        "trade_date": "2026-12-17",
         "metadata": {
           "symbol": "DX-Y.NYB",
           "security_name": "U.S. Dollar Index",
@@ -17,13 +17,13 @@
           "source": "https://finance.yahoo.com/quote/DX-Y.NYB/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB"
         },
-        "open": 105.82,
-        "high": 106.65,
-        "low": 105.8,
-        "close": 106.62,
-        "previous_close": 105.72,
-        "change": 0.9,
-        "change_percent": 0.8513,
+        "open": 106.55,
+        "high": 106.57,
+        "low": 106.01,
+        "close": 106.05,
+        "previous_close": 106.62,
+        "change": -0.57,
+        "change_percent": -0.5346,
         "volume": 0
       }
     ]

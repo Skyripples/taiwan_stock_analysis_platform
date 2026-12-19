@@ -1,15 +1,15 @@
 {
-  "feature_date": "2026-12-17",
-  "target_date": "2026-12-18",
-  "raw_up_probability": 0.999998,
-  "calibrated_up_probability": 0.999942,
-  "calibrated_down_probability": 5.8e-05,
-  "up_probability": 0.999942,
-  "down_probability": 5.8e-05,
+  "feature_date": "2026-12-18",
+  "target_date": "2026-12-21",
+  "raw_up_probability": 0.999999,
+  "calibrated_up_probability": 0.999959,
+  "calibrated_down_probability": 4.1e-05,
+  "up_probability": 0.999959,
+  "down_probability": 4.1e-05,
   "direction": "up",
-  "confidence": 0.999942,
+  "confidence": 0.999959,
   "calibration_method": "platt",
   "calibration_status": "calibrated",
   "model_version": "3.4",
-  "generated_at": "2026-12-18T05:01:59.182512Z"
+  "generated_at": "2026-12-19T04:50:49.806870Z"
 }
