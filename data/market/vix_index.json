@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:50:23.573467Z",
+  "updated_at": "2026-12-20T04:40:28.340499Z",
   "provider": "Yahoo",
   "dataset": "vix_index",
   "version": "1.0",
@@ -10,9 +10,9 @@
         "metadata": {
           "symbol": "^VIX",
           "security_name": "CBOE Volatility Index",
-          "market": "Chicago Options",
+          "market": "Cboe Indices",
           "currency": "USD",
-          "market_timezone": "America/New_York",
+          "market_timezone": "America/Chicago",
           "interval": "1d",
           "source": "https://finance.yahoo.com/quote/%5EVIX/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX"

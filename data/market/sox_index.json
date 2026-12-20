@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:50:22.788636Z",
+  "updated_at": "2026-12-20T04:40:27.936877Z",
   "provider": "Yahoo",
   "dataset": "sox_index",
   "version": "1.0",
@@ -17,12 +17,12 @@
           "source": "https://finance.yahoo.com/quote/%5ESOX/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX"
         },
-        "open": 9993.874,
-        "high": 10210.6426,
+        "open": 9993.8701,
+        "high": 10210.6396,
         "low": 9844.5,
-        "close": 10194.4121,
+        "close": 10194.4102,
         "previous_close": 10180.0303,
-        "change": 14.3818,
+        "change": 14.3799,
         "change_percent": 0.1413,
         "volume": 0
       }

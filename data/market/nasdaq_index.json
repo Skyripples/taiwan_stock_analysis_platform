@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:50:22.174308Z",
+  "updated_at": "2026-12-20T04:40:27.697489Z",
   "provider": "Yahoo",
   "dataset": "nasdaq_index",
   "version": "1.0",
@@ -18,13 +18,13 @@
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC"
         },
         "open": 24399.7695,
-        "high": 24897.0273,
-        "low": 24312.7441,
+        "high": 24897.0293,
+        "low": 24312.7402,
         "close": 24888.1797,
         "previous_close": 24420.1797,
         "change": 468.0,
         "change_percent": 1.9164,
-        "volume": 12719463000
+        "volume": 13357710000
       }
     ]
   }

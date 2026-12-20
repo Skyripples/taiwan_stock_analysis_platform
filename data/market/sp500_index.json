@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:50:23.097969Z",
+  "updated_at": "2026-12-20T04:40:28.091574Z",
   "provider": "Yahoo",
   "dataset": "sp500_index",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 7196.6001,
         "change": 104.73,
         "change_percent": 1.4553,
-        "volume": 6803049000
+        "volume": 8882850000
       }
     ]
   }
