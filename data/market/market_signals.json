@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:40:52.559532Z",
+  "updated_at": "2026-12-21T05:13:00.096532Z",
   "version": "2.0",
   "signals": {
     "foreign_cash_flow": {
@@ -19,7 +19,7 @@
       "weighted_score": -1
     },
     "night_futures": {
-      "value": 1538,
+      "value": 842,
       "status": "bullish",
       "score": 1,
       "enabled": true,
@@ -118,15 +118,15 @@
       "rule_id": "night_futures",
       "category": "futures",
       "display_name": "台指期夜盤",
-      "value": 3.99,
+      "value": 2.17,
       "score": 2,
       "weight": 100.0,
       "status": "strong_bullish",
-      "rationale": "台指期夜盤=3.99，依設定門檻評為 strong_bullish（+2）；門檻={'strong_bearish_max': -1.0, 'bearish_max': -0.3, 'bullish_min': 0.3, 'strong_bullish_min': 1.0}",
+      "rationale": "台指期夜盤=2.17，依設定門檻評為 strong_bullish（+2）；門檻={'strong_bearish_max': -1.0, 'bearish_max': -0.3, 'bullish_min': 0.3, 'strong_bullish_min': 1.0}",
       "enabled": true,
       "available": true,
       "stale": false,
-      "source_trade_date": "2026-12-18"
+      "source_trade_date": "2026-12-21"
     },
     "tsm_adr": {
       "rule_id": "tsm_adr",

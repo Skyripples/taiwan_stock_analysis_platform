@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-20 04:39:01 UTC",
-  "updated_at_taipei": "2026-12-20 12:39:01 UTC+8",
+  "updated_at_utc": "2026-12-21 05:04:21 UTC",
+  "updated_at_taipei": "2026-12-21 13:04:21 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -120120,6 +120120,21 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "6614",
+      "stock_name": "資拓宏宇",
+      "type": "disposition",
+      "title": "6614 資拓宏宇（處置中，預計出關 2026-12-30）",
+      "date": "2026-12-21",
+      "source": "TWSE",
+      "url": "https://www.twse.com.tw/announcement/punish?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-21",
+      "disposition_end_date": "2026-12-30"
+    },
+    {
       "stock_id": "6666",
       "stock_name": "羅麗芬-KY",
       "type": "earnings_call",
@@ -120159,6 +120174,21 @@
       "cash_dividend": ""
     },
     {
+      "stock_id": "8272",
+      "stock_name": "全景軟體",
+      "type": "disposition",
+      "title": "8272 全景軟體（處置中，預計出關 2026-12-28）",
+      "date": "2026-12-21",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-21",
+      "disposition_end_date": "2026-12-28"
+    },
+    {
       "stock_id": "8462",
       "stock_name": "柏文",
       "type": "earnings_call",
@@ -120183,6 +120213,21 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
+    },
+    {
+      "stock_id": "8932",
+      "stock_name": "智通*",
+      "type": "disposition",
+      "title": "8932 智通*（處置中，預計出關 2026-12-28）",
+      "date": "2026-12-21",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-21",
+      "disposition_end_date": "2026-12-28"
     },
     {
       "stock_id": "009817",
