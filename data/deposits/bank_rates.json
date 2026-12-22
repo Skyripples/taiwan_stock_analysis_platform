@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T05:04:25+00:00",
+  "updated_at": "2026-12-22T06:22:49+00:00",
   "provider": "CBC",
   "dataset": "bank_deposit_rates",
   "version": "1.0",
   "status": "success",
-  "source_date": "2026-12-21",
-  "fetched_at": "2026-12-21T05:04:25+00:00",
+  "source_date": "2026-12-22",
+  "fetched_at": "2026-12-22T06:22:49+00:00",
   "source": "https://cpx.cbc.gov.tw/BIRWEB/",
   "unit": "percent_per_annum",
   "banks": [
@@ -70,7 +70,7 @@
       },
       "time_deposit": {
         "1M": {
-          "fixed": 0.07,
+          "fixed": 1.58,
           "variable": null
         },
         "3M": {
@@ -273,51 +273,51 @@
       "bank_name": "中國信託",
       "bank_code": "822",
       "demand": {
-        "demand_deposit": 0.645,
-        "savings_deposit": 0.725
+        "demand_deposit": 0.705,
+        "savings_deposit": 0.795
       },
       "time_deposit": {
         "1M": {
-          "fixed": 1.215,
-          "variable": 1.225
+          "fixed": 1.35,
+          "variable": 1.35
         },
         "3M": {
-          "fixed": 1.245,
-          "variable": 1.285
+          "fixed": 1.41,
+          "variable": 1.41
         },
         "6M": {
-          "fixed": 1.375,
-          "variable": 1.435
+          "fixed": 1.56,
+          "variable": 1.56
         },
         "9M": {
-          "fixed": 1.495,
-          "variable": 1.545
+          "fixed": 1.67,
+          "variable": 1.67
         },
         "1Y": {
-          "fixed": 1.65,
-          "variable": 1.69
+          "fixed": 1.815,
+          "variable": 1.815
         },
         "2Y": {
-          "fixed": 1.655,
-          "variable": 1.695
+          "fixed": 1.82,
+          "variable": 1.82
         },
         "3Y": {
-          "fixed": 1.655,
-          "variable": 1.695
+          "fixed": 1.82,
+          "variable": 1.82
         }
       },
       "time_savings_deposit": {
         "1Y": {
-          "fixed": 1.675,
-          "variable": 1.715
+          "fixed": 1.85,
+          "variable": 1.84
         },
         "2Y": {
-          "fixed": 1.68,
-          "variable": 1.72
+          "fixed": 1.855,
+          "variable": 1.845
         },
         "3Y": {
-          "fixed": 1.68,
-          "variable": 1.72
+          "fixed": 1.855,
+          "variable": 1.845
         }
       }
     },
@@ -481,36 +481,36 @@
       "bank_name": "交銀台北",
       "bank_code": "381",
       "demand": {
-        "demand_deposit": 0.705,
+        "demand_deposit": 0.785,
         "savings_deposit": null
       },
       "time_deposit": {
         "1M": {
-          "fixed": 1.225,
+          "fixed": 1.35,
           "variable": null
         },
         "3M": {
-          "fixed": 1.285,
+          "fixed": 1.41,
           "variable": null
         },
         "6M": {
-          "fixed": 1.435,
+          "fixed": 1.56,
           "variable": null
         },
         "9M": {
-          "fixed": 1.545,
+          "fixed": 1.67,
           "variable": null
         },
         "1Y": {
-          "fixed": 1.7,
+          "fixed": 1.825,
           "variable": null
         },
         "2Y": {
-          "fixed": 1.7,
+          "fixed": 1.825,
           "variable": null
         },
         "3Y": {
-          "fixed": 1.705,
+          "fixed": 1.83,
           "variable": null
         }
       },
@@ -1001,51 +1001,51 @@
       "bank_name": "台北富邦",
       "bank_code": "012",
       "demand": {
-        "demand_deposit": 0.635,
-        "savings_deposit": 0.695
+        "demand_deposit": 0.695,
+        "savings_deposit": 0.78
       },
       "time_deposit": {
         "1M": {
-          "fixed": 1.195,
-          "variable": 1.225
+          "fixed": 1.32,
+          "variable": 1.35
         },
         "3M": {
-          "fixed": 1.255,
-          "variable": 1.285
+          "fixed": 1.38,
+          "variable": 1.41
         },
         "6M": {
-          "fixed": 1.415,
-          "variable": 1.455
+          "fixed": 1.54,
+          "variable": 1.58
         },
         "9M": {
-          "fixed": 1.545,
-          "variable": 1.585
+          "fixed": 1.67,
+          "variable": 1.71
         },
         "1Y": {
-          "fixed": 1.65,
-          "variable": 1.69
+          "fixed": 1.775,
+          "variable": 1.815
         },
         "2Y": {
-          "fixed": 1.65,
-          "variable": 1.69
+          "fixed": 1.78,
+          "variable": 1.82
         },
         "3Y": {
-          "fixed": 1.65,
-          "variable": 1.69
+          "fixed": 1.78,
+          "variable": 1.82
         }
       },
       "time_savings_deposit": {
         "1Y": {
-          "fixed": 1.675,
-          "variable": 1.715
+          "fixed": 1.8,
+          "variable": 1.84
         },
         "2Y": {
-          "fixed": 1.675,
-          "variable": 1.715
+          "fixed": 1.805,
+          "variable": 1.845
         },
         "3Y": {
-          "fixed": 1.675,
-          "variable": 1.715
+          "fixed": 1.805,
+          "variable": 1.845
         }
       }
     },
@@ -1261,51 +1261,51 @@
       "bank_name": "國泰世華",
       "bank_code": "013",
       "demand": {
-        "demand_deposit": 0.635,
-        "savings_deposit": 0.695
+        "demand_deposit": 0.77,
+        "savings_deposit": 0.85
       },
       "time_deposit": {
         "1M": {
-          "fixed": 1.205,
-          "variable": 1.225
+          "fixed": 1.35,
+          "variable": 1.35
         },
         "3M": {
-          "fixed": 1.245,
-          "variable": 1.285
+          "fixed": 1.405,
+          "variable": 1.41
         },
         "6M": {
-          "fixed": 1.375,
-          "variable": 1.425
+          "fixed": 1.57,
+          "variable": 1.55
         },
         "9M": {
-          "fixed": 1.495,
-          "variable": 1.56
+          "fixed": 1.71,
+          "variable": 1.685
         },
         "1Y": {
-          "fixed": 1.645,
-          "variable": 1.69
+          "fixed": 1.83,
+          "variable": 1.815
         },
         "2Y": {
-          "fixed": 1.645,
-          "variable": 1.69
+          "fixed": 1.83,
+          "variable": 1.815
         },
         "3Y": {
-          "fixed": 1.645,
-          "variable": 1.69
+          "fixed": 1.83,
+          "variable": 1.815
         }
       },
       "time_savings_deposit": {
         "1Y": {
-          "fixed": 1.665,
-          "variable": 1.715
+          "fixed": 1.86,
+          "variable": 1.84
         },
         "2Y": {
-          "fixed": 1.665,
-          "variable": 1.715
+          "fixed": 1.86,
+          "variable": 1.84
         },
         "3Y": {
-          "fixed": 1.665,
-          "variable": 1.715
+          "fixed": 1.86,
+          "variable": 1.84
         }
       }
     },
@@ -3081,51 +3081,51 @@
       "bank_name": "玉山銀",
       "bank_code": "808",
       "demand": {
-        "demand_deposit": 0.635,
-        "savings_deposit": 0.715
+        "demand_deposit": 0.715,
+        "savings_deposit": 0.8
       },
       "time_deposit": {
         "1M": {
-          "fixed": 1.225,
-          "variable": 1.225
+          "fixed": 1.35,
+          "variable": 1.35
         },
         "3M": {
-          "fixed": 1.28,
-          "variable": 1.28
+          "fixed": 1.405,
+          "variable": 1.405
         },
         "6M": {
-          "fixed": 1.445,
-          "variable": 1.425
+          "fixed": 1.57,
+          "variable": 1.55
         },
         "9M": {
-          "fixed": 1.585,
-          "variable": 1.565
+          "fixed": 1.71,
+          "variable": 1.69
         },
         "1Y": {
-          "fixed": 1.705,
-          "variable": 1.685
+          "fixed": 1.83,
+          "variable": 1.81
         },
         "2Y": {
-          "fixed": 1.705,
-          "variable": 1.685
+          "fixed": 1.83,
+          "variable": 1.81
         },
         "3Y": {
-          "fixed": 1.705,
-          "variable": 1.685
+          "fixed": 1.83,
+          "variable": 1.81
         }
       },
       "time_savings_deposit": {
         "1Y": {
-          "fixed": 1.735,
-          "variable": 1.715
+          "fixed": 1.86,
+          "variable": 1.84
         },
         "2Y": {
-          "fixed": 1.735,
-          "variable": 1.715
+          "fixed": 1.86,
+          "variable": 1.84
         },
         "3Y": {
-          "fixed": 1.735,
-          "variable": 1.715
+          "fixed": 1.86,
+          "variable": 1.84
         }
       }
     },
@@ -3601,7 +3601,7 @@
       "bank_name": "興業銀",
       "bank_code": "037",
       "demand": {
-        "demand_deposit": 0.94,
+        "demand_deposit": 0.93,
         "savings_deposit": null
       },
       "time_deposit": {
