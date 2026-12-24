@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-23T05:44:26.773749Z",
+  "updated_at": "2026-12-24T05:48:23.818057Z",
   "provider": "Yahoo",
   "dataset": "hang_seng_index",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-21",
+        "trade_date": "2026-12-24",
         "metadata": {
           "symbol": "^HSI",
           "security_name": "Hang Seng Index",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/%5EHSI/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EHSI"
         },
-        "open": 22037.5293,
-        "high": 22242.0703,
-        "low": 22037.5293,
-        "close": 22214.8008,
-        "previous_close": 22006.6406,
-        "change": 208.1602,
-        "change_percent": 0.9459,
-        "volume": 2662200000
+        "open": 22512.2891,
+        "high": 22697.4102,
+        "low": 22512.2891,
+        "close": 22697.4102,
+        "previous_close": 22593.4902,
+        "change": 103.92,
+        "change_percent": 0.46,
+        "volume": 0
       }
     ]
   }

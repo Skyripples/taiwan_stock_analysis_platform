@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-23 05:42:46 UTC",
-  "updated_at_taipei": "2026-12-23 13:42:46 UTC+8",
+  "updated_at_utc": "2026-12-24 05:45:48 UTC",
+  "updated_at_taipei": "2026-12-24 13:45:48 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -118033,21 +118033,6 @@
       "cash_dividend": ""
     },
     {
-      "stock_id": "6423",
-      "stock_name": "億而得",
-      "type": "disposition",
-      "title": "6423 億而得（處置中，預計出關 2026-12-23）",
-      "date": "2026-12-17",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-17",
-      "disposition_end_date": "2026-12-23"
-    },
-    {
       "stock_id": "6512",
       "stock_name": "啟發電",
       "type": "earnings_call",
@@ -120898,6 +120883,36 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
+    },
+    {
+      "stock_id": "3259",
+      "stock_name": "鑫創",
+      "type": "disposition",
+      "title": "3259 鑫創（處置中，預計出關 2026-12-31）",
+      "date": "2026-12-24",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-24",
+      "disposition_end_date": "2026-12-31"
+    },
+    {
+      "stock_id": "7819",
+      "stock_name": "精誠金融",
+      "type": "disposition",
+      "title": "7819 精誠金融（處置中，預計出關 2026-12-31）",
+      "date": "2026-12-24",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-24",
+      "disposition_end_date": "2026-12-31"
     },
     {
       "stock_id": "2543",
