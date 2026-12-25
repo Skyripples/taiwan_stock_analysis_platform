@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T05:48:23.818057Z",
+  "updated_at": "2026-12-25T05:37:51.671640Z",
   "provider": "Yahoo",
   "dataset": "hang_seng_index",
   "version": "1.0",
@@ -24,7 +24,7 @@
         "previous_close": 22593.4902,
         "change": 103.92,
         "change_percent": 0.46,
-        "volume": 0
+        "volume": 1288400000
       }
     ]
   }

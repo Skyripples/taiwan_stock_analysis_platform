@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T05:48:24.388191Z",
+  "updated_at": "2026-12-25T05:37:52.260637Z",
   "provider": "Yahoo",
   "dataset": "tsm_adr",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-23",
+        "trade_date": "2026-12-24",
         "metadata": {
           "symbol": "TSM",
           "security_name": "Taiwan Semiconductor Manufacturing Company Limited ADR",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/TSM/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/TSM"
         },
-        "open": 339.53,
-        "high": 350.35,
-        "low": 338.97,
-        "close": 349.85,
-        "previous_close": 347.09,
-        "change": 2.76,
-        "change_percent": 0.7952,
-        "volume": 8130100
+        "open": 349.85,
+        "high": 352.81,
+        "low": 346.88,
+        "close": 348.11,
+        "previous_close": 349.85,
+        "change": -1.74,
+        "change_percent": -0.4974,
+        "volume": 4008900
       }
     ]
   }

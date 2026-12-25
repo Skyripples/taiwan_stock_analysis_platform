@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T05:48:24.267940Z",
+  "updated_at": "2026-12-25T05:37:52.131773Z",
   "provider": "Yahoo",
   "dataset": "soxx_etf",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-23",
+        "trade_date": "2026-12-24",
         "metadata": {
           "symbol": "SOXX",
           "security_name": "iShares Semiconductor ETF",
@@ -17,14 +17,14 @@
           "source": "https://finance.yahoo.com/quote/SOXX/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX"
         },
-        "open": 138.77,
-        "high": 143.63,
-        "low": 138.18,
-        "close": 143.13,
-        "previous_close": 140.61,
-        "change": 2.52,
-        "change_percent": 1.7922,
-        "volume": 19030400
+        "open": 142.51,
+        "high": 143.83,
+        "low": 140.67,
+        "close": 141.76,
+        "previous_close": 143.13,
+        "change": -1.37,
+        "change_percent": -0.9572,
+        "volume": 11293100
       }
     ]
   }

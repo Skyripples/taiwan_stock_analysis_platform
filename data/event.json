@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-24 05:45:48 UTC",
-  "updated_at_taipei": "2026-12-24 13:45:48 UTC+8",
+  "updated_at_utc": "2026-12-25 05:35:40 UTC",
+  "updated_at_taipei": "2026-12-25 13:35:40 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -118462,21 +118462,6 @@
       "cash_dividend": ""
     },
     {
-      "stock_id": "1795",
-      "stock_name": "美時",
-      "type": "disposition",
-      "title": "1795 美時（處置中，預計出關 2026-12-24）",
-      "date": "2026-12-18",
-      "source": "TWSE",
-      "url": "https://www.twse.com.tw/announcement/punish?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-18",
-      "disposition_end_date": "2026-12-24"
-    },
-    {
       "stock_id": "1806",
       "stock_name": "冠軍",
       "type": "earnings_call",
@@ -119034,21 +119019,6 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
-    },
-    {
-      "stock_id": "6241",
-      "stock_name": "鑫永洋",
-      "type": "disposition",
-      "title": "6241 鑫永洋（處置中，預計出關 2026-12-24）",
-      "date": "2026-12-18",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-18",
-      "disposition_end_date": "2026-12-24"
     },
     {
       "stock_id": "6278",
@@ -121300,6 +121270,19 @@
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/holders-meeting",
       "time": "09:00",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": ""
+    },
+    {
+      "stock_id": "3027",
+      "stock_name": "盛達",
+      "type": "earnings_call",
+      "title": "3027 盛達(法說會)",
+      "date": "2026-12-31",
+      "source": "Yahoo",
+      "url": "https://tw.stock.yahoo.com/calendar/earnings-call",
+      "time": "15:00",
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
