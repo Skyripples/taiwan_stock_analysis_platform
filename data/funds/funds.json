@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T05:31:40.739643+00:00",
-  "fetched_at": "2026-12-26T05:31:40.739643+00:00",
+  "updated_at": "2026-12-27T05:20:50.013275+00:00",
+  "fetched_at": "2026-12-27T05:20:50.013275+00:00",
   "data_date": "2026-12-24",
   "provider": "TWSE / TPEx",
   "dataset": "taiwan_etf_comparison",
@@ -312,6 +312,33 @@
         "1y": null
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00411A",
+      "fund_code": "00411A",
+      "name": "主動統一前沿科技",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.81,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 16.7857,
+        "3m": -6.3037,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00412A",
@@ -825,6 +852,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "006201",
+      "fund_code": "006201",
+      "name": "元大富櫃50",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 28.9,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -3.5702,
+        "3m": -37.4052,
+        "6m": -41.0445,
+        "1y": 17.1938
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "006203",
@@ -2150,6 +2204,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00679B",
+      "fund_code": "00679B",
+      "name": "元大美債20年",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 26.29,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.68,
+        "3m": 3.9953,
+        "6m": -2.5574,
+        "1y": -3.4521
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00680L",
       "fund_code": "00680L",
       "name": "元大美債20正2",
@@ -2285,6 +2366,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00687B",
+      "fund_code": "00687B",
+      "name": "國泰20年美債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 27.27,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -2.0122,
+        "3m": 3.7671,
+        "6m": -2.8154,
+        "1y": -3.5714
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00687C",
+      "fund_code": "00687C",
+      "name": "國泰20年美債+櫃U",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.0,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.4239,
+        "3m": 1.1236,
+        "6m": -4.661,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00688L",
       "fund_code": "00688L",
       "name": "國泰20年美債正2",
@@ -2418,6 +2553,114 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00694B",
+      "fund_code": "00694B",
+      "name": "富邦美債1-3",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 43.34,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.8611,
+        "3m": 4.0826,
+        "6m": 3.709,
+        "1y": 4.0826
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00695B",
+      "fund_code": "00695B",
+      "name": "富邦美債7-10",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 35.6,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5934,
+        "3m": 4.891,
+        "6m": 1.0216,
+        "1y": -0.1962
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00696B",
+      "fund_code": "00696B",
+      "name": "富邦美債20年",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 28.61,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.7287,
+        "3m": 3.8853,
+        "6m": -2.6871,
+        "1y": -3.4099
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00697B",
+      "fund_code": "00697B",
+      "name": "元大美債7-10",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 35.95,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.222,
+        "3m": 5.24,
+        "6m": 1.3818,
+        "1y": -0.0556
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00700",
@@ -2798,6 +3041,222 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00719B",
+      "fund_code": "00719B",
+      "name": "元大美債1-3",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.31,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.9057,
+        "3m": 4.3942,
+        "6m": 4.0245,
+        "1y": 3.8907
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00720B",
+      "fund_code": "00720B",
+      "name": "元大投資級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.23,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.3737,
+        "3m": 2.2201,
+        "6m": -3.9917,
+        "1y": -4.2768
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00722B",
+      "fund_code": "00722B",
+      "name": "群益投資級電信債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 34.19,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5588,
+        "3m": 1.0343,
+        "6m": -6.2517,
+        "1y": -7.2939
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00723B",
+      "fund_code": "00723B",
+      "name": "群益投資級科技債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 28.95,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.2412,
+        "3m": -0.1724,
+        "6m": -7.36,
+        "1y": -8.5597
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00724B",
+      "fund_code": "00724B",
+      "name": "群益投資級金融債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 33.06,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.0908,
+        "3m": 2.6071,
+        "6m": -3.3616,
+        "1y": -4.8907
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00725B",
+      "fund_code": "00725B",
+      "name": "國泰投資級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 34.16,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.2347,
+        "3m": 1.6969,
+        "6m": -4.0449,
+        "1y": -4.3673
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00726B",
+      "fund_code": "00726B",
+      "name": "國泰新興投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.06,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1249,
+        "3m": 1.0719,
+        "6m": -3.1712,
+        "1y": -5.0074
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00727B",
+      "fund_code": "00727B",
+      "name": "國泰優選非投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 39.89,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.8597,
+        "3m": 2.0466,
+        "6m": 0.4533,
+        "1y": -0.5981
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00728",
       "fund_code": "00728",
       "name": "第一金工業30",
@@ -2904,6 +3363,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00734B",
+      "fund_code": "00734B",
+      "name": "台新JPM新興債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.36,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": null,
+        "3m": 0.8536,
+        "6m": -3.5782,
+        "1y": -3.7594
+      },
+      "return_base_dates": {
+        "1m": null,
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00735",
@@ -3041,6 +3527,168 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00740B",
+      "fund_code": "00740B",
+      "name": "富邦全球投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 37.22,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.1877,
+        "3m": 1.4999,
+        "6m": -4.4906,
+        "1y": -5.0268
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00741B",
+      "fund_code": "00741B",
+      "name": "富邦全球非投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 37.43,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.3216,
+        "3m": 1.3265,
+        "6m": 0.6995,
+        "1y": -0.5051
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00746B",
+      "fund_code": "00746B",
+      "name": "富邦A級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 35.08,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5446,
+        "3m": 3.5419,
+        "6m": -2.2841,
+        "1y": -3.3343
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00749B",
+      "fund_code": "00749B",
+      "name": "凱基新興債10+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 30.49,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.781,
+        "3m": 0.0656,
+        "6m": -4.689,
+        "1y": -5.6621
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00750B",
+      "fund_code": "00750B",
+      "name": "凱基科技債10+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 31.55,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.0,
+        "3m": 0.8309,
+        "6m": -6.0173,
+        "1y": -6.712
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00751B",
+      "fund_code": "00751B",
+      "name": "元大AAA至A公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 30.47,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.8783,
+        "3m": 3.0785,
+        "6m": -4.1824,
+        "1y": -5.196
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00752",
       "fund_code": "00752",
       "name": "中信中國50",
@@ -3095,6 +3743,87 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00754B",
+      "fund_code": "00754B",
+      "name": "群益AAA-AA公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 31.76,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1261,
+        "3m": 2.3856,
+        "6m": -6.0077,
+        "1y": -7.6476
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00755B",
+      "fund_code": "00755B",
+      "name": "群益投資級公用債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.15,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.0932,
+        "3m": 3.3098,
+        "6m": -3.1335,
+        "1y": -3.3664
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00756B",
+      "fund_code": "00756B",
+      "name": "群益投等新興公債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.6,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.4038,
+        "3m": -0.4373,
+        "6m": -7.1518,
+        "1y": -7.8743
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00757",
       "fund_code": "00757",
       "name": "統一FANG+",
@@ -3120,6 +3849,60 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00760B",
+      "fund_code": "00760B",
+      "name": "復華新興企業債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 51.2,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.7752,
+        "3m": -0.5825,
+        "6m": -5.709,
+        "1y": -7.4977
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00761B",
+      "fund_code": "00761B",
+      "name": "國泰A級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 33.62,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5082,
+        "3m": 3.3825,
+        "6m": -3.474,
+        "1y": -4.2165
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00762",
@@ -3176,6 +3959,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00764B",
+      "fund_code": "00764B",
+      "name": "群益25年美債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 27.22,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.9099,
+        "3m": 3.7348,
+        "6m": -2.751,
+        "1y": -3.7823
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00768B",
+      "fund_code": "00768B",
+      "name": "復華20年美債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 48.65,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.6129,
+        "3m": 3.2909,
+        "6m": -3.8538,
+        "1y": -5.8994
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00770",
       "fund_code": "00770",
       "name": "國泰北美科技",
@@ -3230,6 +4067,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00772B",
+      "fund_code": "00772B",
+      "name": "中信高評級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.94,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.0304,
+        "3m": 3.4548,
+        "6m": -2.7745,
+        "1y": -3.7686
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00773B",
+      "fund_code": "00773B",
+      "name": "中信優先金融債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 35.09,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.3125,
+        "3m": 3.2362,
+        "6m": -2.9591,
+        "1y": -4.413
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00775B",
       "fund_code": "00775B",
       "name": "台新投等債15+",
@@ -3255,6 +4146,168 @@
         "1y": null
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00777B",
+      "fund_code": "00777B",
+      "name": "凱基AAA至A公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 31.61,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.3154,
+        "3m": 2.8637,
+        "6m": -4.154,
+        "1y": -4.9895
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00778B",
+      "fund_code": "00778B",
+      "name": "凱基金融債20+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 33.31,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.8631,
+        "3m": 2.3034,
+        "6m": -4.7197,
+        "1y": -5.8508
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00779B",
+      "fund_code": "00779B",
+      "name": "凱基美債25+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 27.48,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.8221,
+        "3m": 3.8156,
+        "6m": -3.2394,
+        "1y": -4.0503
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00780B",
+      "fund_code": "00780B",
+      "name": "國泰A級金融債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 37.04,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.2707,
+        "3m": 3.6374,
+        "6m": -1.0419,
+        "1y": -2.5776
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00781B",
+      "fund_code": "00781B",
+      "name": "國泰A級科技債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 26.75,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.7628,
+        "3m": 1.7497,
+        "6m": -6.0744,
+        "1y": -9.0445
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00782B",
+      "fund_code": "00782B",
+      "name": "國泰A級公用債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.83,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.2352,
+        "3m": 2.9331,
+        "6m": -3.1494,
+        "1y": -4.7573
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00783",
@@ -3284,6 +4337,249 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00785B",
+      "fund_code": "00785B",
+      "name": "富邦金融投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 34.49,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.029,
+        "3m": 3.2635,
+        "6m": -2.5706,
+        "1y": -4.0879
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00786B",
+      "fund_code": "00786B",
+      "name": "元大10年IG銀行債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.2,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.0622,
+        "3m": 3.007,
+        "6m": -2.5424,
+        "1y": -3.6505
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00787B",
+      "fund_code": "00787B",
+      "name": "元大10年IG醫療債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 31.99,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.021,
+        "3m": 3.5275,
+        "6m": -2.2908,
+        "1y": -2.618
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00788B",
+      "fund_code": "00788B",
+      "name": "元大10年IG電能債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.75,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1684,
+        "3m": 3.6585,
+        "6m": -2.0737,
+        "1y": -2.491
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00789B",
+      "fund_code": "00789B",
+      "name": "復華公司債A3",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 46.84,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1283,
+        "3m": 2.8772,
+        "6m": -4.5251,
+        "1y": -5.3928
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00791B",
+      "fund_code": "00791B",
+      "name": "復華信用債1-5",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 58.35,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.8643,
+        "3m": 3.3658,
+        "6m": 2.4583,
+        "1y": 2.4583
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00792B",
+      "fund_code": "00792B",
+      "name": "群益A級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 30.85,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.1218,
+        "3m": 3.3501,
+        "6m": -3.3824,
+        "1y": -4.1628
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00795B",
+      "fund_code": "00795B",
+      "name": "中信美國公債20年",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 26.37,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.7901,
+        "3m": 3.778,
+        "6m": -2.9801,
+        "1y": -3.7591
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00799B",
+      "fund_code": "00799B",
+      "name": "國泰A級醫療債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.06,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.0689,
+        "3m": 3.3796,
+        "6m": -2.8419,
+        "1y": -4.6901
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00830",
       "fund_code": "00830",
       "name": "國泰費城半導體",
@@ -3309,6 +4605,276 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00834B",
+      "fund_code": "00834B",
+      "name": "第一金金融債10+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 33.54,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1194,
+        "3m": 2.6002,
+        "6m": -2.4149,
+        "1y": -4.3354
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00836B",
+      "fund_code": "00836B",
+      "name": "永豐10年A公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 27.91,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.0635,
+        "3m": 2.7993,
+        "6m": -3.8581,
+        "1y": -4.3523
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00840B",
+      "fund_code": "00840B",
+      "name": "凱基IG精選15+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.05,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.4455,
+        "3m": 2.7591,
+        "6m": -4.2518,
+        "1y": -5.1893
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00841B",
+      "fund_code": "00841B",
+      "name": "凱基AAA-AA公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 27.68,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.0361,
+        "3m": 2.2912,
+        "6m": -5.4968,
+        "1y": -7.2075
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00842B",
+      "fund_code": "00842B",
+      "name": "台新美元銀行債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.32,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.4798,
+        "3m": 1.4884,
+        "6m": -4.6814,
+        "1y": -8.9724
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00844B",
+      "fund_code": "00844B",
+      "name": "台新15年IG金融債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 30.72,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.0976,
+        "3m": 2.5367,
+        "6m": -4.0,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00845B",
+      "fund_code": "00845B",
+      "name": "富邦新興投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 32.76,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.9553,
+        "3m": 2.2791,
+        "6m": -1.6512,
+        "1y": -3.6471
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00846B",
+      "fund_code": "00846B",
+      "name": "富邦歐洲銀行債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 35.52,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1692,
+        "3m": 2.8671,
+        "6m": -1.1411,
+        "1y": -2.9508
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00848B",
+      "fund_code": "00848B",
+      "name": "中信新興亞洲債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 33.31,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.4185,
+        "3m": 1.0006,
+        "6m": -3.1404,
+        "1y": -5.2077
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00849B",
+      "fund_code": "00849B",
+      "name": "中信EM主權債0-5",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 38.7,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5456,
+        "3m": 3.9205,
+        "6m": 3.5867,
+        "1y": 3.559
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00850",
@@ -3392,6 +4958,168 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00853B",
+      "fund_code": "00853B",
+      "name": "統一美債10年Aa-A",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 26.97,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.6996,
+        "3m": 3.4522,
+        "6m": -3.368,
+        "1y": -4.0555
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00856B",
+      "fund_code": "00856B",
+      "name": "永豐1-3年美公債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 38.76,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.2317,
+        "3m": 4.5307,
+        "6m": null,
+        "1y": 3.36
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": null,
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00857B",
+      "fund_code": "00857B",
+      "name": "永豐20年美公債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 22.7,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.8166,
+        "3m": 3.8426,
+        "6m": -2.7837,
+        "1y": -3.6503
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00858",
+      "fund_code": "00858",
+      "name": "永豐美國500大",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 35.8,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 2.6376,
+        "3m": -0.8859,
+        "6m": 0.0839,
+        "1y": 5.1395
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00859B",
+      "fund_code": "00859B",
+      "name": "群益0-1年美債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 42.16,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.213,
+        "3m": 3.7657,
+        "6m": 3.4347,
+        "1y": 3.0807
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00860B",
+      "fund_code": "00860B",
+      "name": "群益1-5Y投資級債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 39.01,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.077,
+        "3m": 3.3651,
+        "6m": 2.4691,
+        "1y": 2.2543
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00861",
       "fund_code": "00861",
       "name": "元大全球未來通訊",
@@ -3419,6 +5147,87 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00862B",
+      "fund_code": "00862B",
+      "name": "中信投資級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 30.48,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.1032,
+        "3m": 1.8717,
+        "6m": -4.6606,
+        "1y": -4.7202
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00863B",
+      "fund_code": "00863B",
+      "name": "中信全球電信債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 30.64,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.8093,
+        "3m": 1.9634,
+        "6m": -5.1687,
+        "1y": -5.6941
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00864B",
+      "fund_code": "00864B",
+      "name": "中信美國公債0-1",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 47.96,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 1.2028,
+        "3m": 3.877,
+        "6m": 3.9445,
+        "1y": 3.9445
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00865B",
       "fund_code": "00865B",
       "name": "國泰US短期公債",
@@ -3444,6 +5253,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00867B",
+      "fund_code": "00867B",
+      "name": "台新A-BBB電信債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 29.56,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 1.0253,
+        "3m": 1.7206,
+        "6m": -6.2183,
+        "1y": -6.9855
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00875",
@@ -3498,6 +5334,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00877",
+      "fund_code": "00877",
+      "name": "復華中國5G",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 22.22,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -4.8801,
+        "3m": -41.4184,
+        "6m": -54.3268,
+        "1y": -14.7025
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00878",
@@ -3581,6 +5444,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00884B",
+      "fund_code": "00884B",
+      "name": "中信低碳新興債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 28.24,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.7381,
+        "3m": -0.1414,
+        "6m": -5.8353,
+        "1y": -7.3795
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00885",
       "fund_code": "00885",
       "name": "富邦越南",
@@ -3606,6 +5496,114 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00886",
+      "fund_code": "00886",
+      "name": "永豐美國科技",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 49.39,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 8.7885,
+        "3m": -0.5437,
+        "6m": 12.557,
+        "1y": 30.8344
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00887",
+      "fund_code": "00887",
+      "name": "永豐中國科技50大",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 12.22,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -4.6802,
+        "3m": -23.0963,
+        "6m": -36.7822,
+        "1y": 0.9917
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00888",
+      "fund_code": "00888",
+      "name": "永豐台灣ESG",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 25.45,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -7.9566,
+        "3m": -29.3056,
+        "6m": -33.5336,
+        "1y": 27.8894
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00890B",
+      "fund_code": "00890B",
+      "name": "凱基ESG BBB債15+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 31.18,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.1281,
+        "3m": 1.6297,
+        "6m": -4.6191,
+        "1y": -4.852
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00891",
@@ -4526,6 +6524,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00928",
+      "fund_code": "00928",
+      "name": "中信上櫃ESG 30",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 21.17,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -4.7683,
+        "3m": -36.4836,
+        "6m": -45.9121,
+        "1y": 9.2363
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00929",
       "fund_code": "00929",
       "name": "復華台灣科技優息",
@@ -4580,6 +6605,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00931B",
+      "fund_code": "00931B",
+      "name": "統一美債20年",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 13.3,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.7463,
+        "3m": 4.0689,
+        "6m": -2.5641,
+        "1y": -3.4833
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00932",
       "fund_code": "00932",
       "name": "兆豐永續高息等權",
@@ -4605,6 +6657,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00933B",
+      "fund_code": "00933B",
+      "name": "國泰10Y+金融債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.68,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.3812,
+        "3m": 2.8871,
+        "6m": -2.8501,
+        "1y": -4.5648
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00934",
@@ -4686,6 +6765,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00937B",
+      "fund_code": "00937B",
+      "name": "群益ESG投等債20+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 14.27,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.2098,
+        "3m": 1.1339,
+        "6m": -4.8032,
+        "1y": -5.3086
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00938",
@@ -4794,6 +6900,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00942B",
+      "fund_code": "00942B",
+      "name": "台新美A公司債20+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 13.94,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.0717,
+        "3m": 3.0303,
+        "6m": -3.7293,
+        "1y": -4.2582
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00943",
@@ -4931,6 +7064,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00948B",
+      "fund_code": "00948B",
+      "name": "中信優息投資級債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.19,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.1087,
+        "3m": 1.9978,
+        "6m": -3.8703,
+        "1y": -4.071
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00949",
       "fund_code": "00949",
       "name": "復華日本龍頭",
@@ -4956,6 +7116,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00950B",
+      "fund_code": "00950B",
+      "name": "凱基A級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 13.89,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.072,
+        "3m": 3.5022,
+        "6m": -2.1142,
+        "1y": -3.0705
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00951",
@@ -5066,6 +7253,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00955",
+      "fund_code": "00955",
+      "name": "中信日本商社",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 14.9,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -3.871,
+        "3m": -7.3383,
+        "6m": 7.5036,
+        "1y": 14.0888
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00956",
       "fund_code": "00956",
       "name": "中信日經高股息",
@@ -5091,6 +7305,87 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00957B",
+      "fund_code": "00957B",
+      "name": "兆豐US優選投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 13.05,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.153,
+        "3m": 2.1127,
+        "6m": -4.185,
+        "1y": -5.0909
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00958B",
+      "fund_code": "00958B",
+      "name": "永豐ESG銀行債15+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.03,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.3311,
+        "3m": 2.265,
+        "6m": -3.6286,
+        "1y": -4.6463
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00959B",
+      "fund_code": "00959B",
+      "name": "大華投等美債15Y+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.07,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.0,
+        "3m": 1.0022,
+        "6m": -4.2239,
+        "1y": -5.0262
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00960",
@@ -5253,6 +7548,141 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00966B",
+      "fund_code": "00966B",
+      "name": "統一ESG投等債15+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 13.56,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.1473,
+        "3m": 1.8018,
+        "6m": -4.1018,
+        "1y": -4.3724
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00967B",
+      "fund_code": "00967B",
+      "name": "元大優息美債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.06,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.6579,
+        "3m": 4.3779,
+        "6m": -1.5217,
+        "1y": -2.2654
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00968B",
+      "fund_code": "00968B",
+      "name": "元大優息投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.03,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1109,
+        "3m": 2.265,
+        "6m": -3.4225,
+        "1y": -3.8339
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00969B",
+      "fund_code": "00969B",
+      "name": "元大零息超長美債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 8.19,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.7986,
+        "3m": 4.5977,
+        "6m": -3.9859,
+        "1y": -3.4198
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00970B",
+      "fund_code": "00970B",
+      "name": "台新BBB投等債20+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.02,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.5513,
+        "3m": 1.1211,
+        "6m": -4.8523,
+        "1y": -4.9526
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00971",
@@ -5471,6 +7901,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "009806",
+      "fund_code": "009806",
+      "name": "台新標普500",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 13.24,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 2.0031,
+        "3m": -3.639,
+        "6m": 1.5337,
+        "1y": 9.3311
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "009807",
+      "fund_code": "009807",
+      "name": "台新標普科技精選",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.11,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 3.0696,
+        "3m": -15.16,
+        "6m": -8.9759,
+        "1y": 14.9049
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "009808",
       "fund_code": "009808",
       "name": "華南永昌優選50",
@@ -5550,6 +8034,87 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00980B",
+      "fund_code": "00980B",
+      "name": "台新特選IG債10+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.17,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.1089,
+        "3m": 1.4381,
+        "6m": -4.0795,
+        "1y": -4.2797
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00980D",
+      "fund_code": "00980D",
+      "name": "主動聯博投等入息",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 19.46,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.6636,
+        "3m": -1.3685,
+        "6m": -4.7945,
+        "1y": -6.7561
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00980T",
+      "fund_code": "00980T",
+      "name": "平衡凱基美國TOP",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 11.33,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -1.9048,
+        "3m": -5.8188,
+        "6m": 1.0705,
+        "1y": 3.1876
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "009810",
@@ -5658,6 +8223,60 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "009814",
+      "fund_code": "009814",
+      "name": "富邦標普500",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 11.33,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 2.0721,
+        "3m": -0.7011,
+        "6m": 3.8497,
+        "1y": 12.2894
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "009815",
+      "fund_code": "009815",
+      "name": "大華美國MAG7+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 11.05,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 1.4692,
+        "3m": -7.3764,
+        "6m": 0.546,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "009816",
@@ -5795,6 +8414,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00981B",
+      "fund_code": "00981B",
+      "name": "第一金優選非投債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 8.95,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.1116,
+        "3m": -0.7761,
+        "6m": -2.7174,
+        "1y": -4.0729
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00981D",
+      "fund_code": "00981D",
+      "name": "主動中信非投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 10.09,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.398,
+        "3m": -0.689,
+        "6m": -2.7001,
+        "1y": -3.9048
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00981T",
       "fund_code": "00981T",
       "name": "平衡凱基雙核收息",
@@ -5876,6 +8549,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "009822",
+      "fund_code": "009822",
+      "name": "華南永昌未來金融",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 8.01,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 2.9563,
+        "3m": -18.9271,
+        "6m": -18.9271,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "009823",
+      "fund_code": "009823",
+      "name": "群益S&P500",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 10.4,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 2.3622,
+        "3m": -0.5736,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "009824",
       "fund_code": "009824",
       "name": "群益美國科技巨頭",
@@ -5901,6 +8628,33 @@
         "1y": null
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "009825",
+      "fund_code": "009825",
+      "name": "聯邦美國金融創新",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.11,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 1.9016,
+        "3m": -8.1653,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "009826",
@@ -6036,6 +8790,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00982B",
+      "fund_code": "00982B",
+      "name": "FT投資級債20+",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.52,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.4219,
+        "3m": 2.2556,
+        "6m": -4.4177,
+        "1y": -4.7047
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00982D",
@@ -6308,6 +9089,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00983B",
+      "fund_code": "00983B",
+      "name": "大華優利美公債20",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.4,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.9646,
+        "3m": 3.9136,
+        "6m": -2.6549,
+        "1y": -4.703
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00983D",
       "fund_code": "00983D",
       "name": "主動富邦複合收益",
@@ -6360,6 +9168,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00984B",
+      "fund_code": "00984B",
+      "name": "大華優利美A債15",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.95,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.2502,
+        "3m": 2.3092,
+        "6m": -3.5671,
+        "1y": -5.5095
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": "2025-12-24"
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00984D",
@@ -6443,6 +9278,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00985D",
+      "fund_code": "00985D",
+      "name": "主動貝萊德優投等",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.89,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.101,
+        "3m": 2.487,
+        "6m": -3.418,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00986A",
       "fund_code": "00986A",
       "name": "主動台新龍頭成長",
@@ -6468,6 +9330,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00986D",
+      "fund_code": "00986D",
+      "name": "主動復華金融債息",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 14.2,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.838,
+        "3m": 0.8523,
+        "6m": -4.0541,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00987A",
@@ -6497,6 +9386,60 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00987B",
+      "fund_code": "00987B",
+      "name": "野村10+澳洲公債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.52,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.1937,
+        "3m": 0.5181,
+        "6m": -2.082,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
+      "symbol": "00987D",
+      "fund_code": "00987D",
+      "name": "主動統一美債量化",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.89,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -2.7532,
+        "3m": 1.8538,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00988A",
       "fund_code": "00988A",
       "name": "主動統一全球創新",
@@ -6522,6 +9465,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00988B",
+      "fund_code": "00988B",
+      "name": "玉山嚴選非投債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 18.63,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -0.0536,
+        "3m": -3.5215,
+        "6m": -6.0514,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00989A",
@@ -6551,6 +9521,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00989B",
+      "fund_code": "00989B",
+      "name": "台新美國非投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.87,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.4069,
+        "3m": -0.6042,
+        "6m": -2.4704,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00990A",
       "fund_code": "00990A",
       "name": "主動元大AI新經濟",
@@ -6576,6 +9573,33 @@
         "1y": "2025-12-24"
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00990B",
+      "fund_code": "00990B",
+      "name": "國泰收益非投等債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.88,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5086,
+        "3m": 0.0,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00991A",
@@ -6659,6 +9683,33 @@
       "source": "TWSE"
     },
     {
+      "symbol": "00992B",
+      "fund_code": "00992B",
+      "name": "街口優息非投債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.95,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": 0.5051,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
+    },
+    {
       "symbol": "00993A",
       "fund_code": "00993A",
       "name": "主動安聯台灣",
@@ -6684,6 +9735,33 @@
         "1y": null
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00993B",
+      "fund_code": "00993B",
+      "name": "匯理A級公司債",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 9.85,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": null,
+        "3m": null,
+        "6m": null,
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00994A",
@@ -6792,6 +9870,33 @@
         "1y": null
       },
       "source": "TWSE"
+    },
+    {
+      "symbol": "00998A",
+      "fund_code": "00998A",
+      "name": "主動復華金融股息",
+      "market": "TPEx",
+      "category": "上櫃 ETF",
+      "asset_type": "ETF",
+      "issuer": null,
+      "nav": null,
+      "expense_ratio": null,
+      "management_fee": null,
+      "price": 15.31,
+      "data_date": "2026-12-24",
+      "returns": {
+        "1m": -3.7107,
+        "3m": -7.9375,
+        "6m": -9.3546,
+        "1y": null
+      },
+      "return_base_dates": {
+        "1m": "2026-11-24",
+        "3m": "2026-09-24",
+        "6m": "2026-06-24",
+        "1y": null
+      },
+      "source": "TPEx"
     },
     {
       "symbol": "00999A",
