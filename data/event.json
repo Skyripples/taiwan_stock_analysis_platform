@@ -1,7 +1,7 @@
 {
   "year": 2026,
-  "updated_at_utc": "2026-12-28 05:50:56 UTC",
-  "updated_at_taipei": "2026-12-28 13:50:56 UTC+8",
+  "updated_at_utc": "2026-12-29 06:50:17 UTC",
+  "updated_at_taipei": "2026-12-29 14:50:17 UTC+8",
   "events": [
     {
       "stock_id": "00939",
@@ -63900,9 +63900,9 @@
     },
     {
       "stock_id": "6870",
-      "stock_name": "騰雲",
+      "stock_name": "騰雲*",
       "type": "dividend",
-      "title": "6870 騰雲(除權息)",
+      "title": "6870 騰雲*(除權息)",
       "date": "2026-07-21",
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/dividend",
@@ -65746,9 +65746,9 @@
     },
     {
       "stock_id": "6870",
-      "stock_name": "騰雲",
+      "stock_name": "騰雲*",
       "type": "dividend_payment",
-      "title": "6870 騰雲 股票股利",
+      "title": "6870 騰雲* 股票股利",
       "date": "2026-07-27",
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/dividend",
@@ -75509,9 +75509,9 @@
     },
     {
       "stock_id": "6870",
-      "stock_name": "騰雲",
+      "stock_name": "騰雲*",
       "type": "dividend_payment",
-      "title": "6870 騰雲 現金股利3.21",
+      "title": "6870 騰雲* 現金股利3.21",
       "date": "2026-08-14",
       "source": "Yahoo",
       "url": "https://tw.stock.yahoo.com/calendar/dividend",
@@ -117849,21 +117849,6 @@
       "cash_dividend": ""
     },
     {
-      "stock_id": "3564",
-      "stock_name": "其陽",
-      "type": "disposition",
-      "title": "3564 其陽（處置中，預計出關 2026-12-28）",
-      "date": "2026-12-17",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-17",
-      "disposition_end_date": "2026-12-28"
-    },
-    {
       "stock_id": "3580",
       "stock_name": "友威科",
       "type": "earnings_call",
@@ -120078,21 +120063,6 @@
       "cash_dividend": ""
     },
     {
-      "stock_id": "8272",
-      "stock_name": "全景軟體",
-      "type": "disposition",
-      "title": "8272 全景軟體（處置中，預計出關 2026-12-28）",
-      "date": "2026-12-21",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-21",
-      "disposition_end_date": "2026-12-28"
-    },
-    {
       "stock_id": "8462",
       "stock_name": "柏文",
       "type": "earnings_call",
@@ -120117,21 +120087,6 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
-    },
-    {
-      "stock_id": "8932",
-      "stock_name": "智通*",
-      "type": "disposition",
-      "title": "8932 智通*（處置中，預計出關 2026-12-28）",
-      "date": "2026-12-21",
-      "source": "TPEx",
-      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
-      "time": "",
-      "ex_date": "",
-      "pay_date": "",
-      "cash_dividend": "",
-      "disposition_start_date": "2026-12-21",
-      "disposition_end_date": "2026-12-28"
     },
     {
       "stock_id": "009817",
@@ -121013,6 +120968,36 @@
       "ex_date": "",
       "pay_date": "",
       "cash_dividend": ""
+    },
+    {
+      "stock_id": "4198",
+      "stock_name": "欣大健康",
+      "type": "disposition",
+      "title": "4198 欣大健康（處置中，預計出關 2027-01-05）",
+      "date": "2026-12-29",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-29",
+      "disposition_end_date": "2027-01-05"
+    },
+    {
+      "stock_id": "5212",
+      "stock_name": "凌網",
+      "type": "disposition",
+      "title": "5212 凌網（處置中，預計出關 2027-01-05）",
+      "date": "2026-12-29",
+      "source": "TPEx",
+      "url": "https://www.tpex.org.tw/www/zh-tw/bulletin/disposal?response=json",
+      "time": "",
+      "ex_date": "",
+      "pay_date": "",
+      "cash_dividend": "",
+      "disposition_start_date": "2026-12-29",
+      "disposition_end_date": "2027-01-05"
     },
     {
       "stock_id": "6222",
