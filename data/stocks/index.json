@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-29T06:57:50+00:00",
+  "updated_at": "2026-12-30T05:59:31+00:00",
   "version": "2.0",
-  "active_count": 2431,
-  "company_count": 2002,
+  "active_count": 2434,
+  "company_count": 2005,
   "stocks": [
     {
       "symbol": "00400A",
@@ -652,7 +652,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00657",
@@ -742,7 +742,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "00668",
@@ -872,7 +872,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00682U",
@@ -882,7 +882,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00683L",
@@ -1092,7 +1092,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00708L",
@@ -1712,7 +1712,7 @@
       "instrument_type": "ETF",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "00788B",
@@ -3802,7 +3802,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "01002T",
@@ -3852,7 +3852,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020000",
@@ -3892,7 +3892,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "02001L",
@@ -3942,7 +3942,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020030",
@@ -3952,7 +3952,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020031",
@@ -3982,7 +3982,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020034",
@@ -4002,7 +4002,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020036",
@@ -4012,7 +4012,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "020037",
@@ -4022,7 +4022,7 @@
       "instrument_type": "ETN",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "020038",
@@ -19352,7 +19352,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "6593",
@@ -19389,6 +19389,16 @@
       "name": "ABC-KY",
       "market": "TWSE",
       "industry": "生技醫療業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
+      "symbol": "6599",
+      "name": "普達系統",
+      "market": "TPEx",
+      "industry": "電腦及週邊設備業",
       "instrument_type": "company",
       "active": true,
       "cached": true,
@@ -21715,6 +21725,16 @@
       "cache_status": "partial"
     },
     {
+      "symbol": "7762",
+      "name": "吉晟生",
+      "market": "TPEx",
+      "industry": "生技醫療業",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
       "symbol": "7765",
       "name": "中華資安",
       "market": "TWSE",
@@ -22159,6 +22179,16 @@
       "name": "禾碩康-KY",
       "market": "TWSE",
       "industry": "其他",
+      "instrument_type": "company",
+      "active": true,
+      "cached": true,
+      "cache_status": "partial"
+    },
+    {
+      "symbol": "7881",
+      "name": "科明",
+      "market": "TPEx",
+      "industry": "生技醫療業",
       "instrument_type": "company",
       "active": true,
       "cached": true,
@@ -22792,7 +22822,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "partial"
+      "cache_status": "complete"
     },
     {
       "symbol": "8114",
@@ -23142,7 +23172,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "8354",
@@ -24312,7 +24342,7 @@
       "instrument_type": "warrant",
       "active": true,
       "cached": true,
-      "cache_status": "complete"
+      "cache_status": "partial"
     },
     {
       "symbol": "9942",
