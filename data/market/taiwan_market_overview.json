@@ -1,26 +1,26 @@
 {
-  "updated_at": "2026-12-30T05:56:38.631751Z",
+  "updated_at": "2026-12-31T05:58:07.199750Z",
   "provider": "TWSE/TPEx",
   "dataset": "taiwan_market_overview",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-29",
+        "trade_date": "2026-12-30",
         "taiex": {
-          "close": 38774.44,
-          "change": 904.1,
-          "change_percent": 2.39
+          "close": 39075.91,
+          "change": 301.47,
+          "change_percent": 0.78
         },
         "tpex": {
-          "close": 300.75,
-          "change": 11.88,
-          "change_percent": 4.1126
+          "close": 299.96,
+          "change": -0.79,
+          "change_percent": -0.2627
         },
-        "turnover": 684234991871,
-        "advancing": 1456,
-        "declining": 351,
-        "unchanged": 142,
+        "turnover": 628620850192,
+        "advancing": 941,
+        "declining": 793,
+        "unchanged": 196,
         "metadata": {
           "currency": "TWD",
           "turnover_unit": "元",
