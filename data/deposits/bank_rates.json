@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T05:55:30+00:00",
+  "updated_at": "2027-01-01T06:21:16+00:00",
   "provider": "CBC",
   "dataset": "bank_deposit_rates",
   "version": "1.0",
   "status": "success",
-  "source_date": "2026-12-31",
-  "fetched_at": "2026-12-31T05:55:30+00:00",
+  "source_date": "2027-01-01",
+  "fetched_at": "2027-01-01T06:21:16+00:00",
   "source": "https://cpx.cbc.gov.tw/BIRWEB/",
   "unit": "percent_per_annum",
   "banks": [
@@ -526,58 +526,6 @@
         "3Y": {
           "fixed": null,
           "variable": null
-        }
-      }
-    },
-    {
-      "bank_name": "京城銀",
-      "bank_code": "054",
-      "demand": {
-        "demand_deposit": 0.69,
-        "savings_deposit": 0.795
-      },
-      "time_deposit": {
-        "1M": {
-          "fixed": 1.325,
-          "variable": 1.34
-        },
-        "3M": {
-          "fixed": 1.375,
-          "variable": 1.4
-        },
-        "6M": {
-          "fixed": 1.545,
-          "variable": 1.54
-        },
-        "9M": {
-          "fixed": 1.655,
-          "variable": 1.62
-        },
-        "1Y": {
-          "fixed": 1.805,
-          "variable": 1.78
-        },
-        "2Y": {
-          "fixed": 1.825,
-          "variable": 1.8
-        },
-        "3Y": {
-          "fixed": 1.85,
-          "variable": 1.825
-        }
-      },
-      "time_savings_deposit": {
-        "1Y": {
-          "fixed": 1.845,
-          "variable": 1.82
-        },
-        "2Y": {
-          "fixed": 1.86,
-          "variable": 1.835
-        },
-        "3Y": {
-          "fixed": 1.87,
-          "variable": 1.845
         }
       }
     },
@@ -2138,58 +2086,6 @@
         "3Y": {
           "fixed": null,
           "variable": null
-        }
-      }
-    },
-    {
-      "bank_name": "新光銀",
-      "bank_code": "103",
-      "demand": {
-        "demand_deposit": 0.715,
-        "savings_deposit": 0.8
-      },
-      "time_deposit": {
-        "1M": {
-          "fixed": 1.35,
-          "variable": 1.35
-        },
-        "3M": {
-          "fixed": 1.415,
-          "variable": 1.41
-        },
-        "6M": {
-          "fixed": 1.59,
-          "variable": 1.585
-        },
-        "9M": {
-          "fixed": 1.705,
-          "variable": 1.7
-        },
-        "1Y": {
-          "fixed": 1.825,
-          "variable": 1.815
-        },
-        "2Y": {
-          "fixed": 1.865,
-          "variable": 1.855
-        },
-        "3Y": {
-          "fixed": 1.88,
-          "variable": 1.87
-        }
-      },
-      "time_savings_deposit": {
-        "1Y": {
-          "fixed": 1.88,
-          "variable": 1.84
-        },
-        "2Y": {
-          "fixed": 1.87,
-          "variable": 1.875
-        },
-        "3Y": {
-          "fixed": 1.9,
-          "variable": 1.9
         }
       }
     },

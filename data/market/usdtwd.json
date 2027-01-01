@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-31T05:58:09.276169Z",
+  "updated_at": "2027-01-01T06:22:52.830924Z",
   "provider": "Yahoo",
   "dataset": "usdtwd",
   "version": "1.0",
   "data": {
     "records": [
       {
-        "trade_date": "2026-12-30",
+        "trade_date": "2026-12-31",
         "metadata": {
           "symbol": "TWD=X",
           "security_name": "USD/TWD Exchange Rate",
@@ -17,13 +17,13 @@
           "source": "https://finance.yahoo.com/quote/TWD%3DX/history/",
           "api_source": "https://query1.finance.yahoo.com/v8/finance/chart/TWD%3DX"
         },
-        "open": 33.006,
-        "high": 33.106,
-        "low": 33.0002,
-        "close": 33.006,
-        "previous_close": 33.0607,
-        "change": -0.0547,
-        "change_percent": -0.1655,
+        "open": 33.0668,
+        "high": 33.153,
+        "low": 33.0295,
+        "close": 33.0668,
+        "previous_close": 33.006,
+        "change": 0.0608,
+        "change_percent": 0.1842,
         "volume": 0
       }
     ]
